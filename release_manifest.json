@@ -770,11 +770,6 @@
       "sha256": "f01afbc292ceb1ff4f6484ab5ac576b6f13c42d109875c5a230bb48d0b9b9684"
     },
     {
-      "path": "research/gold_002/report_evidence_blocks.json",
-      "bytes": 125294,
-      "sha256": "426b774a38106071c3ad3b1c21a44dd32f2205ffcad559b96c2117649e55a9d5"
-    },
-    {
       "path": "research/gold_002/source_manifest.json",
       "bytes": 20678,
       "sha256": "284c946e7f856c53ad1ebb2343d2ee6f3d96f61fa0ace9b4bd6ddbaf626c6871"
@@ -915,5 +910,6 @@
       "sha256": "d836c82911189e9d100b5a2f2b6761c65e2e9dd56b97664d17cd31347cbac042"
     }
   ],
-  "scope": "PDF, aggregate test results, research figures, source code and methodological records only"
+  "scope": "PDF, aggregate test results, research figures, source code and methodological records only",
+  "privacy_reviewed_utc": "2026-11-28T19:37:48.451753+00:00"
 }
