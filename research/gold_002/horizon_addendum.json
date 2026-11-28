@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-21T13:24:36.687415+00:00",
+  "classification": "Retrospective horizon extension requested after earlier one-month and trading results were known. Not an untouched holdout.",
+  "question": "Do the five existing predictors forecast next 3 and 6 month cumulative gold returns above compounded cash?",
+  "horizons_months": [
+    1,
+    3,
+    6
+  ],
+  "families": [
+    "momentum",
+    "volatility",
+    "policy",
+    "reserves",
+    "inflation"
+  ],
+  "primary_sample": "spot_release_verified",
+  "secondary_samples": [
+    "gld",
+    "spot_long"
+  ],
+  "target": "price(t+h)/price(t)-1 minus product(1+rf(t+j),j=1..h)+1. Difference of compounded gold and compounded cash simple returns, not compounding monthly excess returns.",
+  "last_outcome_month": "2025-10",
+  "matching": "Within each sample use identical signal dates for all horizons and all five families. Retain only dates with all five features and all 1,3,6 month targets fully observed by October 2025.",
+  "sample_signal_starts": {
+    "spot_release_verified": "1994-02",
+    "gld": "2004-12",
+    "spot_long": "1976-12"
+  },
+  "standardization": "Initial 120 eligible common signal observations, fixed within sample. Compare with original scale. Cumulative coefficient per one initial training standard deviation, not annualized or divided by horizon.",
+  "inference": "OLS intercept and one predictor. Two-sided HAC normal tests, primary 12 monthly lags, sensitivities 6 and 24. These are approximate dependence adjustments, not a cure for persistent-regressor bias.",
+  "multiplicity": "Holm across all 15 factor by horizon tests within each sample and each disclosed HAC lag. Original primary five-family tests unchanged. Secondary samples do not constitute separate opportunities to redefine the primary outcome.",
+  "bootstrap": "4999 circular paired blocks of 24 consecutive monthly signal rows, common indices across all factors and horizons. Studentized slope bootstrap centered at fitted slope, HAC12 studentizer reestimated per draw. Two-sided tail probability with plus-one correction. Holm across15 within each sample. Conditional stationary-block sensitivity, not an exact persistent-predictor correction.",
+  "nonoverlap": "For each horizon retain every h-th signal from each of its h starting phases. Targets do not overlap within phase. HAC3 tests, Holm across all50 factor by horizon by phase comparisons within sample. Report every phase, never choose the best one. Small phase samples are descriptive checks.",
+  "not_done": "No new trading simulations, no rolling-window search, no horizon chosen by smallest p value, no claim of causation or demonstrated future profits.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "input_manifest_sha256": "5252a428781c25bd8fd3ff2c0ab7079ee40244a04a2d146cec34d8ed940be2dd",
+  "references": [
+    "https://www.federalreserve.gov/pubs/ifdp/2006/853/revision/ifdp853r.htm",
+    "https://www.nber.org/papers/w11841"
+  ]
+}

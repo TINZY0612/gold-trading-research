@@ -1,0 +1,500 @@
+[
+  {
+    "name": "goldprice_history.csv",
+    "url": "https://www.goldprice.com/gold-price-history.csv",
+    "final_url": "https://www.goldprice.com/gold-price-history.csv",
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 256154,
+    "sha256": "fe669dc0a7335285ccfea695fa895ec12a601375e79d4d10f043be9b1f8b60ad",
+    "retrieved_utc": "2026-11-20T08:07:44.902304+00:00",
+    "tls_certificate_verified": false,
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "gold_lbma_mirror.csv",
+    "url": "https://raw.githubusercontent.com/allprojam/gold_macro/main/data/gold_lbma.csv",
+    "final_url": "https://raw.githubusercontent.com/allprojam/gold_macro/main/data/gold_lbma.csv",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 232950,
+    "sha256": "103dc1087790e5b8fe33abc314b667cb29fb4b15d29e6ae48e0b1f5895f15126",
+    "retrieved_utc": "2026-11-20T08:05:33.062172+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "fed_treasury_daily.csv",
+    "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn",
+    "final_url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn",
+    "content_type": "text/csv",
+    "bytes": 1010074,
+    "sha256": "0029dedea16afb033ae84c5a73ea0b16c97d4e694c05e8768751031e72c07045",
+    "retrieved_utc": "2026-11-20T08:06:17.002032+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "dbnomics_dgs2.json",
+    "url": "https://api.db.nomics.world/v22/series/FED/H15/RIFLGFCY02_N.B?observations=1",
+    "final_url": "https://api.db.nomics.world/v22/series/FED/H15/RIFLGFCY02_N.B?observations=1",
+    "content_type": "application/json",
+    "bytes": 465111,
+    "sha256": "6bb7a8d6bb3bcd5f838e061d2e9cdfd6b6d0ba5482f18e5f52eb7824b6fab04a",
+    "retrieved_utc": "2026-11-20T08:05:35.766489+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "dbnomics_dff.json",
+    "url": "https://api.db.nomics.world/v22/series/FED/H15/RIFSPFF_N.D?observations=1",
+    "final_url": "https://api.db.nomics.world/v22/series/FED/H15/RIFSPFF_N.D?observations=1",
+    "content_type": "application/json",
+    "bytes": 819530,
+    "sha256": "9b04c744e35f12dca4b50953e87e54f36a0f3b9496a4e12c48e8ffae302ab468",
+    "retrieved_utc": "2026-11-20T08:05:36.042074+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "fama_french_monthly.zip",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+    "final_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+    "content_type": "application/x-zip-compressed",
+    "bytes": 13078,
+    "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+    "retrieved_utc": "2026-11-20T08:04:00.449775+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "gld_yahoo_explicit_daily.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=0&period2=1795132800&interval=1d&events=div%2Csplits",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=0&period2=1795132800&interval=1d&events=div%2Csplits",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 604876,
+    "sha256": "e118273e35afd9cb0606d5c9054137c65551a3dd0616fb8ad247b3bbff08281c",
+    "retrieved_utc": "2026-11-20T08:06:19.007217+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "ief_yahoo_explicit_daily.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=0&period2=1795132800&interval=1d&events=div%2Csplits",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=0&period2=1795132800&interval=1d&events=div%2Csplits",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 671459,
+    "sha256": "85920863b1707d6f711816f49c8c4a2aafa45984965a4b812d1a8f9b0e4b22ed",
+    "retrieved_utc": "2026-11-20T08:06:17.987927+00:00",
+    "inherited_from": "GOLD001 immutable original archive"
+  },
+  {
+    "name": "bls_cpi_allitems.txt",
+    "url": "https://download.bls.gov/pub/time.series/cu/cu.data.1.AllItems",
+    "retrieved_utc": "2026-11-21T06:51:05.820616+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "wgc_changes_Nov2026.xlsx",
+    "url": "https://www.gold.org/download/file/7741/Changes_latest_as_of_Nov2026_IFS.xlsx",
+    "retrieved_utc": "2026-11-21T06:51:05.823028+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "wgc_quarterly_Q32026.xlsx",
+    "url": "https://www.gold.org/download/file/8052/Quarterly_gold_and_FX_Reserves_Q3_2026.xlsx",
+    "retrieved_utc": "2026-11-21T06:51:05.825524+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "wgc_latest_Nov2026.xlsx",
+    "url": "https://www.gold.org/download/file/7739/World_official_gold_holdings_as_of_Nov2026_IFS.xlsx",
+    "retrieved_utc": "2026-11-21T06:51:05.832994+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "wgc_source_page.html",
+    "url": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
+    "retrieved_utc": "2026-11-21T06:51:08.789765+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "wgc_methodology.pdf",
+    "url": "https://www.gold.org/sites/default/files/downloads/2018-09/central-bank-data-methodology.pdf",
+    "retrieved_utc": "2026-11-21T06:51:08.863127+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "bls_schedule_2003.html",
+    "url": "https://www.bls.gov/schedule/2003/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:09.445302+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2004.html",
+    "url": "https://www.bls.gov/schedule/2004/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:09.486980+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2005.html",
+    "url": "https://www.bls.gov/schedule/2005/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:09.690502+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2006.html",
+    "url": "https://www.bls.gov/schedule/2006/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:09.724317+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2007.html",
+    "url": "https://www.bls.gov/schedule/2007/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:11.702233+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2008.html",
+    "url": "https://www.bls.gov/schedule/2008/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:11.721202+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2009.html",
+    "url": "https://www.bls.gov/schedule/2009/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:11.727835+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2010.html",
+    "url": "https://www.bls.gov/schedule/2010/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:11.805165+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2011.html",
+    "url": "https://www.bls.gov/schedule/2011/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:12.679048+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2012.html",
+    "url": "https://www.bls.gov/schedule/2012/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:12.718424+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2013.html",
+    "url": "https://www.bls.gov/schedule/2013/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:12.721083+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2014.html",
+    "url": "https://www.bls.gov/schedule/2014/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:12.771908+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2015.html",
+    "url": "https://www.bls.gov/schedule/2015/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:13.793296+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2016.html",
+    "url": "https://www.bls.gov/schedule/2016/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:13.798621+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2017.html",
+    "url": "https://www.bls.gov/schedule/2017/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:13.800951+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2018.html",
+    "url": "https://www.bls.gov/schedule/2018/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:13.845117+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2019.html",
+    "url": "https://www.bls.gov/schedule/2019/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:14.785682+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2020.html",
+    "url": "https://www.bls.gov/schedule/2020/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:14.799379+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2021.html",
+    "url": "https://www.bls.gov/schedule/2021/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:14.809802+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2022.html",
+    "url": "https://www.bls.gov/schedule/2022/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:14.834129+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2023.html",
+    "url": "https://www.bls.gov/schedule/2023/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:15.766918+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2024.html",
+    "url": "https://www.bls.gov/schedule/2024/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:15.794440+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2025.html",
+    "url": "https://www.bls.gov/schedule/2025/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:15.811063+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_schedule_2026.html",
+    "url": "https://www.bls.gov/schedule/2026/home.htm",
+    "retrieved_utc": "2026-11-21T06:51:15.833862+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "bls_cpi_api_1990.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1990&endyear=1999",
+    "retrieved_utc": "2026-11-21T06:52:29.303397+00:00",
+    "tls_certificate_verified": true,
+    "content_type": "application/json",
+    "bytes": 10463,
+    "sha256": "88e476b8bd29228e65c31ecdc08fba21b8906127ff18dd7ee97948424624019c"
+  },
+  {
+    "name": "bls_cpi_api_2000.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2000&endyear=2009",
+    "retrieved_utc": "2026-11-21T06:52:29.305313+00:00",
+    "tls_certificate_verified": true,
+    "content_type": "application/json",
+    "bytes": 10535,
+    "sha256": "cca5fbb290b0a99ca75360998b5f36a1ca573ac7124be04b32a691a659552f24"
+  },
+  {
+    "name": "bls_cpi_api_2010.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2010&endyear=2019",
+    "retrieved_utc": "2026-11-21T06:52:29.307709+00:00",
+    "tls_certificate_verified": true,
+    "content_type": "application/json",
+    "bytes": 10703,
+    "sha256": "cc2c4afa2155cb96159d0ba20d9e364bab101b90a84605c783efcaf546bc3023"
+  },
+  {
+    "name": "bls_cpi_api_2020.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2020&endyear=2026",
+    "retrieved_utc": "2026-11-21T06:52:29.316995+00:00",
+    "tls_certificate_verified": true,
+    "content_type": "application/json",
+    "bytes": 7435,
+    "sha256": "ed3812a08e84784034120f1873ba19f4546014e727e9b31387cb115afba99eee"
+  },
+  {
+    "name": "wgc_changes_Nov2026.xlsx",
+    "url": "https://www.gold.org/download/file/7741/Changes_latest_as_of_Nov2026_IFS.xlsx",
+    "retrieved_utc": "2026-11-21T06:52:32.341044+00:00",
+    "tls_certificate_verified": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "wgc_quarterly_Q32026.xlsx",
+    "url": "https://www.gold.org/download/file/8052/Quarterly_gold_and_FX_Reserves_Q3_2026.xlsx",
+    "retrieved_utc": "2026-11-21T06:52:32.372204+00:00",
+    "tls_certificate_verified": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "dbnomics_cpi.json",
+    "url": "https://api.db.nomics.world/v22/series/BLS/CU/CUUR0000SA0?observations=1",
+    "retrieved_utc": "2026-11-21T06:52:32.384151+00:00",
+    "tls_certificate_verified": true,
+    "error": "HTTP Error 404: NOT FOUND"
+  },
+  {
+    "name": "imf_ifs_metadata.json",
+    "url": "https://api.db.nomics.world/v22/series/IMF/IFS?limit=1&metadata=1",
+    "retrieved_utc": "2026-11-21T07:04:59.625979+00:00",
+    "tls_certificate_verified": true,
+    "final_url": "https://api.db.nomics.world/v22/series/IMF/IFS?limit=1&metadata=1",
+    "content_type": "application/json",
+    "bytes": 228115,
+    "sha256": "901f85861f862cc217700587c3c775df61efccfab979a3b4b49f3d609cba21d6"
+  },
+  {
+    "name": "imf_irfcl_metadata.json",
+    "url": "https://api.db.nomics.world/v22/series/IMF/IRFCL?limit=1&metadata=1",
+    "retrieved_utc": "2026-11-21T07:04:59.627393+00:00",
+    "tls_certificate_verified": true,
+    "final_url": "https://api.db.nomics.world/v22/series/IMF/IRFCL?limit=1&metadata=1",
+    "content_type": "application/json",
+    "bytes": 204939,
+    "sha256": "40fba7653a3b3b499bea8e82e46ae5e03b3df702f2ed38aea437efb36b4835b9"
+  },
+  {
+    "name": "imf_world_gold_monthly.json",
+    "url": "https://api.db.nomics.world/v22/series/IMF/IFS/M.W0.RAFAGOLDV_OZT?observations=1",
+    "retrieved_utc": "2026-11-21T07:05:34.182807+00:00",
+    "tls_certificate_verified": true,
+    "final_url": "https://api.db.nomics.world/v22/series/IMF/IFS/M.W0.RAFAGOLDV_OZT?observations=1",
+    "content_type": "application/json",
+    "bytes": 261358,
+    "sha256": "0a375be0e2964d44e7957fc45832432ba1e47d0882b6ffd5c7050ac97c58d5f7"
+  },
+  {
+    "name": "bls_cpi_api_1970.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1970&endyear=1979",
+    "retrieved_utc": "2026-11-21T07:07:38.657653+00:00",
+    "tls_certificate_verified": true,
+    "final_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1970&endyear=1979",
+    "content_type": "application/json",
+    "bytes": 10343,
+    "sha256": "80c6e292bf3de826ecdb532ecfeea80dbefbe78632355f74bdcf3fc02586fe42"
+  },
+  {
+    "name": "bls_cpi_api_1980.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1980&endyear=1989",
+    "retrieved_utc": "2026-11-21T07:07:41.367841+00:00",
+    "tls_certificate_verified": true,
+    "final_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1980&endyear=1989",
+    "content_type": "application/json",
+    "bytes": 10420,
+    "sha256": "3581b37a3a550035620ce56ebb769a31c975df42083b48e99d8345b53960d54a"
+  },
+  {
+    "name": "licensed/world_gold_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "world gold reserves",
+      "top": 50
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:09:19.434674+00:00",
+    "rows": 50,
+    "sha256": "c75e932702f1d209a8319a0606dc0c80d6140b1df764076fcde36cdad71ce704",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "licensed/official_gold_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "gold holdings fine troy ounces",
+      "top": 50
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:09:20.543638+00:00",
+    "rows": 0,
+    "sha256": "d3a8126ffd730e1eea095841475c39ef65ff258639cc0adae165d9c7cff2988f",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "licensed/gold_fix_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "London gold fixing",
+      "top": 20
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:09:21.791682+00:00",
+    "rows": 20,
+    "sha256": "98e2911bf8bb174d50a41331359c86e9b8188da0db5371d96cc4636b56115a6b",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "lbma_pm_daily",
+    "request": {
+      "universe": "XAUFIXPM=",
+      "interval": "1D",
+      "start": "1975-01-01",
+      "end": "2026-11-20"
+    },
+    "error": "No data to return, please check errors: ERROR: No successful response.\n(TS.Interday.UserNotPermission.70112, User does not have permission for this universe)"
+  },
+  {
+    "name": "licensed/gld_daily.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "universe": "GLD.P",
+      "interval": "1D",
+      "start": "2004-11-01",
+      "end": "2026-11-20"
+    },
+    "action": "get_history",
+    "retrieved_utc": "2026-11-21T07:10:23.321577+00:00",
+    "rows": 5468,
+    "sha256": "a819b0920906a5864096f28c874ae4583642f552078d349248816631e02cbf58",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "world_physical_discovery",
+    "request": {
+      "query": "gold",
+      "filter": "startswith(DocumentTitle,'World,')",
+      "top": 100
+    },
+    "error": "Error code 400 | Invalid filter: startswith only accepts properties supporting exact match; DocumentTitle does not"
+  },
+  {
+    "name": "licensed/world_official_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "official gold reserves",
+      "top": 100
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:10:30.191979+00:00",
+    "rows": 39,
+    "sha256": "f7e9e9270f685f25b5a60d88b829949551fc5d03274a1fc4ad1abb59e9f03cad",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "licensed/global_gold_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "\"World\" AND \"gold\" NOT \"World Bank\"",
+      "top": 100
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:12:34.256577+00:00",
+    "rows": 100,
+    "sha256": "cff04dfede4e6d222d455b7ce40a4644650bff647ba308a462e085b78fe83005",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "licensed/gold_ounce_discovery.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "query": "gold ounces",
+      "top": 100
+    },
+    "action": "search",
+    "retrieved_utc": "2026-11-21T07:12:35.445815+00:00",
+    "rows": 100,
+    "sha256": "d5fd9eb0054b2f06fc4a84686971f6373a58d1bafd2e10819e6ad23354c22216",
+    "redistribution": "Do not include raw licensed data in public repository"
+  },
+  {
+    "name": "licensed/gold_spot_daily.json",
+    "source": "Refinitiv Workspace Desktop API",
+    "request": {
+      "universe": "XAU=",
+      "fields": [
+        "BID"
+      ],
+      "interval": "1D",
+      "start": "1975-01-01",
+      "end": "2026-11-20"
+    },
+    "action": "get_history",
+    "retrieved_utc": "2026-11-21T07:12:43.027088+00:00",
+    "rows": 13363,
+    "sha256": "4ae54973c64d871f0107e46484171c3abb2f489e4e3b47dd7bf3956645679a56",
+    "redistribution": "Do not include raw licensed data in public repository"
+  }
+]

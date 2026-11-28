@@ -1,0 +1,5 @@
+{
+  "created_utc": "2026-11-22T06:17:09.503665+00:00",
+  "classification": "Post hoc sensitivity after seeing 27 corrected HAC3 asymptotic phase tests below 0.05, all with 16 annual observations. Not a fresh preregistration.",
+  "tests": "For all 168 phase rows, report conventional OLS F under iid Gaussian errors, HAC3 small sample n/(n-k) covariance adjustment with F(q,n-k) reference, and HC3 heteroskedasticity covariance with F(q,n-k) reference. Correct across 84 rows per asset separately for each diagnostic. No selection of a favourable method."
+}

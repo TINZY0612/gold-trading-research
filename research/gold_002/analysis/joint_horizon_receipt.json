@@ -1,0 +1,27 @@
+{
+  "completed_utc": "2026-11-22T06:15:07.499307+00:00",
+  "classification": "Retrospective extension requested after GVZ three and six month outcomes were known. No untouched holdout and no correction for the complete adaptive research history.",
+  "samples": [
+    {
+      "asset": "gld",
+      "n": 195,
+      "first_signal": "2008-08-29",
+      "last_signal": "2024-10-31",
+      "last_twelve_month_outcome": "2025-10-31"
+    },
+    {
+      "asset": "spot",
+      "n": 195,
+      "first_signal": "2008-08-29",
+      "last_signal": "2024-10-31",
+      "last_twelve_month_outcome": "2025-10-31"
+    }
+  ],
+  "one_month_rows": 24,
+  "joint_rows": 72,
+  "nonoverlap_rows": 168,
+  "original_protocol_unchanged": true,
+  "original_gvz_horizon_estimates_reconciled": true,
+  "code_sha256": "de62455132124a2c67d7b0e829c305aab315b7db1e61a7de311026d73d1b4702",
+  "plan_sha256": "d0f4a8a429ee339c78c7f6eb3339b808cc98004d6757c4ddcbdfcc13e576e462"
+}

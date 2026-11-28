@@ -1,0 +1,5 @@
+[
+  {"output_name": "world_gold_discovery", "action": "search", "query": "world gold reserves", "top": 50},
+  {"output_name": "official_gold_discovery", "action": "search", "query": "gold holdings fine troy ounces", "top": 50},
+  {"output_name": "gold_fix_discovery", "action": "search", "query": "London gold fixing", "top": 20}
+]

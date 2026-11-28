@@ -1,0 +1,40 @@
+[
+  {
+    "name": "gvz_cboe.csv",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/GVZ_History.csv",
+    "retrieved_utc": "2026-11-22T05:47:11.570907+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "name": "gvz_fred.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GVZCLS&cosd=2008-06-01&coed=2025-10-31",
+    "retrieved_utc": "2026-11-22T05:47:11.775044+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "name": "gvz_fred_text.txt",
+    "url": "https://fred.stlouisfed.org/data/GVZCLS.txt",
+    "retrieved_utc": "2026-11-22T05:48:38.662164+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://fred.stlouisfed.org/data/GVZCLS",
+    "bytes": 295223,
+    "sha256": "d4334fb1bdc9605e7b26df35f5bd6f8f4165813b989f0ca86e35ed508fbbb1a1",
+    "tls_certificate_verified": true
+  },
+  {
+    "name": "gvz_fred_table.html",
+    "url": "https://fred.stlouisfed.org/data/GVZCLS",
+    "retrieved_utc": "2026-11-22T05:48:39.552418+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://fred.stlouisfed.org/data/GVZCLS",
+    "bytes": 295223,
+    "sha256": "d4334fb1bdc9605e7b26df35f5bd6f8f4165813b989f0ca86e35ed508fbbb1a1",
+    "tls_certificate_verified": true
+  },
+  {
+    "name": "gvz_dbnomics.json",
+    "url": "https://api.db.nomics.world/v22/series/FRED/GVZCLS?observations=1",
+    "retrieved_utc": "2026-11-22T05:48:39.645281+00:00",
+    "error": "HTTP Error 404: NOT FOUND"
+  }
+]

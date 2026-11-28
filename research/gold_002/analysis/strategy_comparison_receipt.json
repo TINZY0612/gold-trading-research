@@ -1,0 +1,40 @@
+{
+  "completed_utc": "2026-11-22T07:19:38.127712+00:00",
+  "classification": "Retrospective presentation extension after all version2.5 results were known. Adds trading records for existing individual chronological forecasts and complete original rule components. No new return model fitting or parameter optimisation.",
+  "strategies_per_sample": 19,
+  "samples": 3,
+  "performance_rows": 57,
+  "subperiod_rows": 209,
+  "prior_performance_rows_reconciled": 30,
+  "rankings": [
+    {
+      "sample": "spot_release_verified",
+      "historical_sharpe_winner": "video_rule",
+      "label": "Momentum policy and volatility",
+      "sharpe": 0.7520554574149928,
+      "cagr": 0.08320255474858618,
+      "max_drawdown": -0.17092533807755206
+    },
+    {
+      "sample": "gld",
+      "historical_sharpe_winner": "policy_only",
+      "label": "Policy rule",
+      "sharpe": 0.8514403095315856,
+      "cagr": 0.09361900475009177,
+      "max_drawdown": -0.1252772611261238
+    },
+    {
+      "sample": "spot_long",
+      "historical_sharpe_winner": "video_rule",
+      "label": "Momentum policy and volatility",
+      "sharpe": 0.45898491877877184,
+      "cagr": 0.06415926659309767,
+      "max_drawdown": -0.17092533807755084
+    }
+  ],
+  "all_forecast_information_dates_checked": true,
+  "all_segment_products_reconciled": true,
+  "original_protocol_and_input_hashes_unchanged": true,
+  "code_sha256": "63b9adfb504db853ec369944d39d2a654c773d5dab24acdfa61a4cc62f0423d6",
+  "plan_sha256": "8f365af3277806182930207d7798baa42fc87b776d099173f6f90e59e2be8031"
+}

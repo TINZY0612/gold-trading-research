@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-11-22T07:24:58.570814+00:00",
+  "classification": "Retrospective economic comparison added for complete presentation after predictor results were known. No new fitted return forecasts and no volatility budget optimisation.",
+  "performance_rows": 28,
+  "portfolios_per_asset": 14,
+  "all_quotes_strictly_prior": true,
+  "original_protocol_unchanged": true,
+  "code_sha256": "369fef2375b5cc1b19e2c08b345bc9634e0e70899ae52c1118f19300f5223fd9",
+  "plan_sha256": "c57fb85deea6cb1d49ca3af399309488286ef9beaa95f0063f1a6d618fc17a68"
+}

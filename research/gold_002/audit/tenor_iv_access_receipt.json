@@ -1,0 +1,51 @@
+[
+  {
+    "name": "tenor_metadata",
+    "request": {
+      "universe": [
+        "XAU3MO=R",
+        "XAU6MO=R"
+      ],
+      "fields": [
+        "DSPLY_NAME",
+        "MID_PRICE",
+        "HST_CLOSE"
+      ]
+    },
+    "rows": 2,
+    "columns": [
+      "index",
+      "Instrument",
+      "DSPLY_NAME",
+      "MID_PRICE",
+      "HST_CLOSE"
+    ],
+    "retrieved_utc": "2026-11-22T06:38:25.671335+00:00",
+    "sha256": "2e4a4147e8128c6c55582106d273b979583d804b379727a49326991580b53c47",
+    "redistribution": "Licensed raw observations stay local"
+  },
+  {
+    "name": "tenor_history",
+    "request": {
+      "universe": [
+        "XAU3MO=R",
+        "XAU6MO=R"
+      ],
+      "fields": [
+        "MID_PRICE"
+      ],
+      "interval": "1D",
+      "start": "2004-01-01",
+      "end": "2025-10-31"
+    },
+    "rows": 4765,
+    "columns": [
+      "Date",
+      "XAU3MO=R",
+      "XAU6MO=R"
+    ],
+    "retrieved_utc": "2026-11-22T06:38:57.461389+00:00",
+    "sha256": "fe08657a3fc5877adb0a8dedb1997db664ba20d6c16884f426767bdf0b758088",
+    "redistribution": "Licensed raw observations stay local"
+  }
+]

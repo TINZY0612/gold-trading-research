@@ -1,0 +1,68 @@
+{
+  "checked_utc": "2026-11-28T18:34:11.148339+00:00",
+  "drawdowns": [
+    {
+      "strategy": "individual_volatility",
+      "max_drawdown": -0.41453983841640774,
+      "peak_date": "2011-08-22",
+      "trough_date": "2015-12-17",
+      "sessions": 1127,
+      "min_exposure": 0.6210046304703796,
+      "max_exposure": 1.0,
+      "mean_exposure": 0.8919156365021448,
+      "every_session_fully_invested": false
+    },
+    {
+      "strategy": "individual_policy",
+      "max_drawdown": -0.41453983841640807,
+      "peak_date": "2011-08-22",
+      "trough_date": "2015-12-17",
+      "sessions": 1127,
+      "min_exposure": 0.6210046304703797,
+      "max_exposure": 1.0,
+      "mean_exposure": 0.8919156365021448,
+      "every_session_fully_invested": false
+    },
+    {
+      "strategy": "individual_reserves",
+      "max_drawdown": -0.41453983841640907,
+      "peak_date": "2011-08-22",
+      "trough_date": "2015-12-17",
+      "sessions": 1127,
+      "min_exposure": 0.6210046304703796,
+      "max_exposure": 1.0,
+      "mean_exposure": 0.8919156365021448,
+      "every_session_fully_invested": false
+    },
+    {
+      "strategy": "individual_inflation",
+      "max_drawdown": -0.41453983841640873,
+      "peak_date": "2011-08-22",
+      "trough_date": "2015-12-17",
+      "sessions": 1127,
+      "min_exposure": 0.6210046304703796,
+      "max_exposure": 1.0,
+      "mean_exposure": 0.8919156365021448,
+      "every_session_fully_invested": false
+    }
+  ],
+  "identical_shared_drawdown_paths": {
+    "individual_volatility": {
+      "max_normalised_nav_difference": 0.0,
+      "max_exposure_difference": 0.0
+    },
+    "individual_policy": {
+      "max_normalised_nav_difference": 2.220446049250313e-15,
+      "max_exposure_difference": 3.3306690738754696e-16
+    },
+    "individual_reserves": {
+      "max_normalised_nav_difference": 2.220446049250313e-15,
+      "max_exposure_difference": 3.3306690738754696e-16
+    },
+    "individual_inflation": {
+      "max_normalised_nav_difference": 1.5543122344752192e-15,
+      "max_exposure_difference": 3.3306690738754696e-16
+    }
+  },
+  "conclusion": "Identical normalised paths during a common drawdown, with variable sub-100% gold exposure. Do not describe the portfolios as fully invested."
+}

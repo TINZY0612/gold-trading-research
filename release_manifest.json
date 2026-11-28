@@ -1,0 +1,919 @@
+{
+  "prepared_utc": "2026-11-28T19:25:05.901116+00:00",
+  "title": "Gold Trading Strategies",
+  "author": "Tin Zi Yik",
+  "repository": "https://github.com/TINZY0612/gold-trading-research",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 37,
+      "sha256": "01190cd5db8d66316c14414592c19944af778e3206a0aa6f304e3153d4948a64"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1127,
+      "sha256": "276f535ab14ec4ffcf4cf7150aeeecd7cf0e97fb247445ddeeb498243de4b5e9"
+    },
+    {
+      "path": "docs/DATA_SOURCES.md",
+      "bytes": 2682,
+      "sha256": "bca50fca69267c0710ac38b7d3ba32681cd27db98c07c2fae12df01b94e3eb53"
+    },
+    {
+      "path": "docs/LIVE_DASHBOARD.md",
+      "bytes": 5329,
+      "sha256": "78c997b6775f1002a4eacdf58d6e25e0b27274c179e4c2f8886b8a1b638a6ed9"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "bytes": 5686,
+      "sha256": "a4aefa8fd618df97f9339264bd7252b485807c5f13b68b274026738c71db308a"
+    },
+    {
+      "path": "docs/REPRODUCTION.md",
+      "bytes": 2948,
+      "sha256": "f345964468d636cdc4bc636e511afbc796196f4453e6a177dacff7d0d76d7dc8"
+    },
+    {
+      "path": "docs/RESULTS.md",
+      "bytes": 6486,
+      "sha256": "aa88c91197b6cfc7fba849e2d81cfb9d2032de766563066415532259d4123503"
+    },
+    {
+      "path": "docs/RESULTS_INDEX.md",
+      "bytes": 20328,
+      "sha256": "dae216ef56708e4c7152270be06eda24776be135992980e529fd9ae970cbb789"
+    },
+    {
+      "path": "evidence/result_catalog.json",
+      "bytes": 19541,
+      "sha256": "335d7f02ff48b18efc5fe1ba1df83e0882468ac46904b3b2ad1e352e53e8867f"
+    },
+    {
+      "path": "evidence/shared_drawdowns.json",
+      "bytes": 2314,
+      "sha256": "95d115ac01b5bc2b400158a75043d5c1f3b37311c411753d75b50a7aa9e51b04"
+    },
+    {
+      "path": "figures/paper/figure_1.png",
+      "bytes": 235883,
+      "sha256": "b7c4035ef4ae5410e2c472c6d9dbadbb203cc6cf4c2ff67cc40feee081e6196c"
+    },
+    {
+      "path": "figures/paper/figure_2.png",
+      "bytes": 286482,
+      "sha256": "36e61da4bfc05f26080b52c9f9c74bd178aa913e5947efe2ab0fbb46c0dee851"
+    },
+    {
+      "path": "figures/paper/figure_3.png",
+      "bytes": 173355,
+      "sha256": "06c2b349d547be048d3eddd6348390fec66cfeba00a1e8dc85a3e9fb9acde66f"
+    },
+    {
+      "path": "figures/paper/figure_4.png",
+      "bytes": 213904,
+      "sha256": "d4fa202ccc5ca8436101d8ea3e38182752b60f1796773d1d74e4ac00afb2f079"
+    },
+    {
+      "path": "figures/statistical/figure_01_timeline.png",
+      "bytes": 71061,
+      "sha256": "bde1a0eacb55a787cdc9f534a0489ebbf859747196bb17acc039cc5c2945efeb"
+    },
+    {
+      "path": "figures/statistical/figure_02_effects_equivalence.png",
+      "bytes": 86092,
+      "sha256": "6f061e03187540100c6562e16ea3c8d58dd430ca9d41e6653b3fb45777597540"
+    },
+    {
+      "path": "figures/statistical/figure_03_dependence.png",
+      "bytes": 150326,
+      "sha256": "34a8b87ee2d40c047474524f78586ffb26bbd663d2cc1386ea83ee21c1da85e7"
+    },
+    {
+      "path": "figures/statistical/figure_04_regimes.png",
+      "bytes": 306253,
+      "sha256": "9241925495079e85fb30c32050a42f01644668e6da7d47587f4b79bee7ca714e"
+    },
+    {
+      "path": "figures/statistical/figure_05_forecast_loss.png",
+      "bytes": 280876,
+      "sha256": "485a0e1adb4440ebb1d596107b15ee7b91f0fa69ebcad2e52c68a26ae2dd2955"
+    },
+    {
+      "path": "figures/statistical/figure_06_wealth_drawdown.png",
+      "bytes": 525242,
+      "sha256": "44d9ebe3a1cac38fc88d873d00bb9a10f42d023fb14518aa433de4f3291b758b"
+    },
+    {
+      "path": "figures/statistical/figure_07_risk_budgets.png",
+      "bytes": 183393,
+      "sha256": "b976c699c1ee32a982c07b4a61db680b2b2b0a607019d1311fa8f9ac0aaa80f8"
+    },
+    {
+      "path": "figures/statistical/figure_08_rolling_dependence.png",
+      "bytes": 380997,
+      "sha256": "b7e94999d635b69212c75dc91839aaa94caa71b8fe3b4c4dc71890709431e759"
+    },
+    {
+      "path": "figures/statistical/figure_09_monitoring.png",
+      "bytes": 228052,
+      "sha256": "cebe1bda20d8245533b375af27b47cd3ef731d44bb471036ced8deeb1f93fe3c"
+    },
+    {
+      "path": "figures/statistical/figure_10_horizon.png",
+      "bytes": 81130,
+      "sha256": "59c4d1a77602cef5581cb48cbbde75c8bb19cb0e584f4e5d617af6d3bf7dab79"
+    },
+    {
+      "path": "figures/statistical/figure_11_implied_volatility.png",
+      "bytes": 68986,
+      "sha256": "1ab3a7af263f6b8e31538dc559d946eec24ac5f502fa0cde180cd8363d11eef8"
+    },
+    {
+      "path": "figures/statistical/figure_12_tenor_horizon.png",
+      "bytes": 59434,
+      "sha256": "f31cc87d73a25881524c102e833a124a7f0fa7ed383c99cf84b19eed2d69a247"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 735,
+      "sha256": "40f60977ec15bbfbb42d0b05680fda9ca85f1361a32a489a8bc0819ffd8e1836"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3673,
+      "sha256": "be6f9f735c41cf21cf75951705b90d17b0fbbd85c82cd580857db316cc9674da"
+    },
+    {
+      "path": "reports/Gold_Trading_Strategies.pdf",
+      "bytes": 459682,
+      "sha256": "45bae11b194db321f1d3b8b3400625fbea5818763d596767a43023700a2c8d49"
+    },
+    {
+      "path": "requirements-workspace.txt",
+      "bytes": 47,
+      "sha256": "30bdc2f29235f2c7611ba727f0cba86e806b3a8b5764c20bb3ac16e955685c61"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 132,
+      "sha256": "e9898aed47d874fdd1373f79f34e2349f2301645c41ea871c963eaf20d93fe69"
+    },
+    {
+      "path": "research/gold_001/backtest.py",
+      "bytes": 36373,
+      "sha256": "a5871f63d75ed93dcbbee8751183c44f047578572fe886ac26fb8bbea77f311c"
+    },
+    {
+      "path": "research/gold_001/short_backtest.py",
+      "bytes": 24924,
+      "sha256": "549c585b27e96fb4719d97afd73e4a63b0772131b46fa00010b631f7894bd9a6"
+    },
+    {
+      "path": "research/gold_002/acquire_gold_tenor_iv.py",
+      "bytes": 2434,
+      "sha256": "0b1942780424d60a1748eafde5efaa5e353a3dd52d42ca70fc44eaeb11480e90"
+    },
+    {
+      "path": "research/gold_002/acquire_gvz.py",
+      "bytes": 2482,
+      "sha256": "0c3cf79d3b7004a98c36ab6bc8c7f0498b5f79f3faebb99b1f8d1527089af4aa"
+    },
+    {
+      "path": "research/gold_002/analysis/breakpoint_bic_candidates.json",
+      "bytes": 2664,
+      "sha256": "8e54d18f336665b71f001bb7c3114f24d5fa9b546d9c6919b1c5cbfa3a7951fe"
+    },
+    {
+      "path": "research/gold_002/analysis/complete_joint_tests.csv",
+      "bytes": 15767,
+      "sha256": "c0afb633e9a2e7321371d13c2a4327700ec7cd13dcd56df8b4184c986ead2cca"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_gld_pearson.csv",
+      "bytes": 527,
+      "sha256": "9808217862b64fe592ae64a16b3dafec427f3fa309067335b33563a8a6d4764d"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_gld_spearman.csv",
+      "bytes": 533,
+      "sha256": "57c139bed092ed59ab23758fda7d06951691aced10fb4c27273bebe1efeb92a1"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_long_pearson.csv",
+      "bytes": 519,
+      "sha256": "3b5185332317895ba28e8599a2f5cf0c3c5ab1ad4af79708d4afbcbb7ea799df"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_long_spearman.csv",
+      "bytes": 539,
+      "sha256": "43ed69e65d0b14255750af524f51d513102e6888746e71a0e09974cab0623c79"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_public_pearson.csv",
+      "bytes": 513,
+      "sha256": "45c27e4a4741e0aff10594d7eecef9e0b06f371218d37c0de3c61f35db55e3d4"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_public_spearman.csv",
+      "bytes": 533,
+      "sha256": "9921bab2cb68aaea64cf2c052b3a28d769006c78bc5256eb03525dd5c7ff18a6"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_release_verified_pearson.csv",
+      "bytes": 521,
+      "sha256": "7fcb3b7d9666c81e307fdadf251fca971d399e3293c0e872b63a4f862c732509"
+    },
+    {
+      "path": "research/gold_002/analysis/correlation_spot_release_verified_spearman.csv",
+      "bytes": 531,
+      "sha256": "fe6823812c62ab8255fb4465ff67caa15a528c931717b97f575655e4a4a3239d"
+    },
+    {
+      "path": "research/gold_002/analysis/episode_statistics.csv",
+      "bytes": 13213,
+      "sha256": "c4a232cf24619e83610f71bd6d8a81d19ba88aaa90cc2242a2a9fc982baa8bbb"
+    },
+    {
+      "path": "research/gold_002/analysis/equivalence_tests.csv",
+      "bytes": 4854,
+      "sha256": "2c818a21abf17bdb66eb3ab81e359fc90a359cffd5c3a5b4a61b45c18a09e2f8"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/addendum.json",
+      "bytes": 1943,
+      "sha256": "03628e2e538b5d837861a63c0a4457c56f9061efae74695fce8058c65c1f8059"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/exposure_attribution.csv",
+      "bytes": 3575,
+      "sha256": "0fac1f8a6e9672878f530d02235ac71f31f4f0de6bbf794e13ee02a196ec4142"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/performance.csv",
+      "bytes": 3221,
+      "sha256": "cf0875a685bba5fa4d1addf8edf3ba617bf60c0a92884c78d465b2eeb75049d3"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/signal_state_diagnostics.csv",
+      "bytes": 1707,
+      "sha256": "bc346471a031696146c1be0aad8f390acace43e4da6898669cca27babd5a90a6"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/subperiod_diagnostics.csv",
+      "bytes": 12724,
+      "sha256": "352bd6a1c5e4dd4a8c8546a832d97637dab610894ef68a68452ed9dc2d916014"
+    },
+    {
+      "path": "research/gold_002/analysis/focused_revision_2026_11_29/verification.json",
+      "bytes": 560,
+      "sha256": "622e7b0920e5fdf5e8dbaacdae41fe9234cef2a81780776a8e0253c310cb6afc"
+    },
+    {
+      "path": "research/gold_002/analysis/forecast_comparisons.csv",
+      "bytes": 10607,
+      "sha256": "ade76ae34d69ab117516c85b5a26f8126a82b1e0f2237b4c48c752924f00e8de"
+    },
+    {
+      "path": "research/gold_002/analysis/gvz_one_month_extension.csv",
+      "bytes": 3645,
+      "sha256": "0ccd05716b339602cdfd71ba161cd2502b24d46b2cef7d76e50ecb7613b483ff"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_bootstrap.csv",
+      "bytes": 5174,
+      "sha256": "0a89cd7aeaa6a58218e4a079e9adc2d32d134285409a47fdfac5aa1d79055946"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_coefficients.csv",
+      "bytes": 24904,
+      "sha256": "086c1ea6c0f808922006b544ce9ae60faeebc946a73f6f48a8c3176dcbeeb1a7"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_nonoverlap.csv",
+      "bytes": 14767,
+      "sha256": "df4b742b7479defefed1e3fac7870028fc96fa4f1c18441541b97f5735790aa8"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_one_month_bridge.csv",
+      "bytes": 1722,
+      "sha256": "51e1cdde4f74347cbf5ffeb1a9c1fdc16bda327693ead13edda5c09f45a2a383"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_receipt.json",
+      "bytes": 2556,
+      "sha256": "39231fe7257d3009970016c1f0753ac813f38fec46f64d1c789238a9d0b1a150"
+    },
+    {
+      "path": "research/gold_002/analysis/horizon_verification.json",
+      "bytes": 479,
+      "sha256": "8228d47b6a779602f77436c8d638fa24b451e56de0b053d3be885544d7be5464"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_sizing_intervals.csv",
+      "bytes": 9566,
+      "sha256": "893c066184d937b7bbd4b0f2e807323caff6c7eb6305019cca3bc8394e379c35"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_sizing_performance.csv",
+      "bytes": 13628,
+      "sha256": "9724753d83f204fc90bc3faec45af9e59c78c5b4648f7ed773bca4cf72870fc3"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_sizing_receipt.json",
+      "bytes": 563,
+      "sha256": "5ef340d71e31b463387fcf4246190f91f3cb80405fc3efe931562a3edffa721d"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_volatility_bootstrap.csv",
+      "bytes": 2113,
+      "sha256": "c4e8f498d99530ca7c9e8f221a88445e8d876cf25dfc6fa9fd075699c4b65e6a"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_volatility_nonoverlap.csv",
+      "bytes": 1711,
+      "sha256": "dc4cc235a97e0de10f27dc3defd3a92dde835db38fb2155c5e6bfe4140bfe132"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_volatility_receipt.json",
+      "bytes": 1586,
+      "sha256": "58ad79e03ec3b1d3e842bb62e39766180730034b4bcb1047c9e45b0b795871b9"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_volatility_results.csv",
+      "bytes": 6454,
+      "sha256": "d739936f535cfb51972474395048c503529f6086c243e57218f251fe7dadebae"
+    },
+    {
+      "path": "research/gold_002/analysis/implied_volatility_verification.json",
+      "bytes": 525,
+      "sha256": "4f8f9f9cb64c1edb889843359a2bfb4630ad50c0ed56dfe1e1e1e75735cfcd6e"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_coefficients.csv",
+      "bytes": 2067,
+      "sha256": "c20e633455742b3a9d23d9c401e60aff3ba29d0240be5e2456dc4a4ce1544924"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_horizon_coefficients.csv",
+      "bytes": 7204,
+      "sha256": "d9a39e112f491c449f43ae26e188726a6eda102be295dd1e07a317ffef3cf924"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_horizon_nonoverlap.csv",
+      "bytes": 16655,
+      "sha256": "2aee4f9efb91d7be12ab8cb1c5c90d96553c1f1226c366e597c2bd53da0d36b5"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_horizon_receipt.json",
+      "bytes": 966,
+      "sha256": "b14e0665c5a90dab78419d7b3c021a6742097fd6e38f128198b15d7d1b7233c5"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_horizon_tests.csv",
+      "bytes": 14798,
+      "sha256": "5b2eb2d95e2f53b876a83008b6d80d9fe29a4a2f598af5485b8afd49f006d628"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_horizon_verification.json",
+      "bytes": 554,
+      "sha256": "804a50d0ad68985f8315eb168973853add49d66bb7106e36636e466e4f77bb87"
+    },
+    {
+      "path": "research/gold_002/analysis/joint_phase_small_sample.csv",
+      "bytes": 29164,
+      "sha256": "c7799734e84e6358ccffd8bb3bf19bb0a26cc03974b0e04e6743d9f2d389ab56"
+    },
+    {
+      "path": "research/gold_002/analysis/known_break_tests.csv",
+      "bytes": 1039,
+      "sha256": "1372a05893e86d34ef7db914915fca5501e1d60943bf935998a1162074650ab5"
+    },
+    {
+      "path": "research/gold_002/analysis/macro_alpha_secondary.csv",
+      "bytes": 8978,
+      "sha256": "1d92204454e777b7a9f487dc35bfe2988484b15b93c5daa9b4b9149c09eb1f15"
+    },
+    {
+      "path": "research/gold_002/analysis/monitoring_intervals.csv",
+      "bytes": 3645,
+      "sha256": "7ec0a37d6afd73bc85ff485cbef532e182ded8b58e30d9ab7475c01e608f6af1"
+    },
+    {
+      "path": "research/gold_002/analysis/monitoring_receipt.json",
+      "bytes": 624,
+      "sha256": "5b2168da8d6cab514c77c06b154cacd497538679dd21556339c0405bc2f02c67"
+    },
+    {
+      "path": "research/gold_002/analysis/monitoring_summary.csv",
+      "bytes": 107860,
+      "sha256": "4d2484e7c920650d33ca157eeee1c044f5cdbb08a71e680eacae4666b41cc2dd"
+    },
+    {
+      "path": "research/gold_002/analysis/monitoring_verification.json",
+      "bytes": 456,
+      "sha256": "084e793ebe0df77cbcbea8752e0ef10314ef58c5410ce001002d368f82ab00c3"
+    },
+    {
+      "path": "research/gold_002/analysis/pair_completion_receipt.json",
+      "bytes": 584,
+      "sha256": "e63c115f09eed5c2e6cde38733313e2f697d4cd3eba888a06d71c9695550e087"
+    },
+    {
+      "path": "research/gold_002/analysis/pair_completion_verification.json",
+      "bytes": 233,
+      "sha256": "e031649ce5f0224b6cb3ee16660c349812f3da8a8667c4f48be895bf816cf5ef"
+    },
+    {
+      "path": "research/gold_002/analysis/performance_intervals.csv",
+      "bytes": 15650,
+      "sha256": "6090382263e78557a72f18000d423c28fab04e4cb5e8cef1d0344bcd57b59292"
+    },
+    {
+      "path": "research/gold_002/analysis/phase2_receipt.json",
+      "bytes": 281,
+      "sha256": "00c85a44237795092e01dd319776ca72b9adc504ee7c8742809cdcd52ffc1380"
+    },
+    {
+      "path": "research/gold_002/analysis/phase3_receipt.json",
+      "bytes": 270,
+      "sha256": "25a9aafe7b353c52b20ad1fb848fe564682f96ae05a0a0abebb83e04b6e469e6"
+    },
+    {
+      "path": "research/gold_002/analysis/phase4_receipt.json",
+      "bytes": 274,
+      "sha256": "fcd4363b0e79679f559593d3d70bb6a3d05a81b055df923471a41456113e5a04"
+    },
+    {
+      "path": "research/gold_002/analysis/regime_summary.json",
+      "bytes": 844,
+      "sha256": "bb78900c04eb2207144f73d64e2c0948956333ef7e77a337df6102ee736a5b08"
+    },
+    {
+      "path": "research/gold_002/analysis/ridge_cv_gld.json",
+      "bytes": 12239,
+      "sha256": "1ee901be48891f9111b5f5da1adc41e0e400198e1100dfa1107be024b15423a6"
+    },
+    {
+      "path": "research/gold_002/analysis/ridge_cv_recent_four_family.json",
+      "bytes": 33950,
+      "sha256": "1dfa0ccacb301204decb004835dda5569c25f2d5dbe13f7e7decaa6438083c5d"
+    },
+    {
+      "path": "research/gold_002/analysis/ridge_cv_spot_long.json",
+      "bytes": 82701,
+      "sha256": "0e5cd411ea46df900bef91c67807ddd072c2edda3fb9d0592a93313e0ce8c04d"
+    },
+    {
+      "path": "research/gold_002/analysis/ridge_cv_spot_release_verified.json",
+      "bytes": 31689,
+      "sha256": "419f989581ef38fdad914d5fbad627dd4412f240c534eaf24b577e08adcc6ef1"
+    },
+    {
+      "path": "research/gold_002/analysis/secondary_attribution_note.json",
+      "bytes": 466,
+      "sha256": "e3efaeaf75bb797e073c467da5f0aa4e6dd46ce6add3246d0d3a67129a2a2122"
+    },
+    {
+      "path": "research/gold_002/analysis/short_plot_verification.json",
+      "bytes": 334,
+      "sha256": "29019a5a10330338e8854ae3631909cf3d92a506f74069377d2a6957729f8b3e"
+    },
+    {
+      "path": "research/gold_002/analysis/short_summary.csv",
+      "bytes": 12346,
+      "sha256": "77e50ff675e2100b159d9bf2f39636b5cd267c43ce34774e2f2dcebf3d77e17d"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_catalogue.json",
+      "bytes": 2059,
+      "sha256": "7a71859f905ace62619e3fb5141e52477c4dbdd5dcbb92cf8b1f5752bd077d2e"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_comparison.csv",
+      "bytes": 27920,
+      "sha256": "e9d6bd82c2509ef8604fc045e763a3e29545db03e05d81f9e095f118ad116cb1"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_comparison_receipt.json",
+      "bytes": 1587,
+      "sha256": "d9c74314a2dd303bd721c640a214263d4160f95d103868c7c4a3250b700dbde6"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_comparison_verification.json",
+      "bytes": 430,
+      "sha256": "247caa7c69f80805692dbdb65729faf1559fe8f391fd5e7cd7cb00374a81703c"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_intervals.csv",
+      "bytes": 11361,
+      "sha256": "07e803b472d1de64700875b3e26fce8ee6e910267218ea26ee580731cb175894"
+    },
+    {
+      "path": "research/gold_002/analysis/strategy_subperiods.csv",
+      "bytes": 31100,
+      "sha256": "8ac1ea0eaa72abde7831ca523a0af37ec702e3ac2f3a072ed7e21e3b71a91087"
+    },
+    {
+      "path": "research/gold_002/analysis/subperiod_performance.csv",
+      "bytes": 6860,
+      "sha256": "3fe8ef6236e4c01a97361eb8233fc0d8d89103eed79a7d9bd270d6a83d7beee7"
+    },
+    {
+      "path": "research/gold_002/analysis/subperiod_receipt.json",
+      "bytes": 606,
+      "sha256": "619797554934c4f1a93d461b7c371120412e08d5a138a85cafbf83eaf3205f8d"
+    },
+    {
+      "path": "research/gold_002/analysis/tenor_horizon_nonoverlap.csv",
+      "bytes": 1559,
+      "sha256": "d045aa2c3159ce3436998c10a17df303a45df79c1ef0bf17c01723e8be2efed7"
+    },
+    {
+      "path": "research/gold_002/analysis/tenor_horizon_receipt.json",
+      "bytes": 1393,
+      "sha256": "3e0bd6dbb1d84ec8686690d9938a67699fc09542e7c719c4b332baae1075740b"
+    },
+    {
+      "path": "research/gold_002/analysis/tenor_horizon_tests.csv",
+      "bytes": 7888,
+      "sha256": "bf5b03c431d7669f4662899b0324f88b0e0b2ca208c6d46ed2adcd04a79ca3c8"
+    },
+    {
+      "path": "research/gold_002/analysis/tenor_horizon_verification.json",
+      "bytes": 508,
+      "sha256": "f9256f964172e41213b2500ac0c436c80c811b7133628c196f0f140eb9df4963"
+    },
+    {
+      "path": "research/gold_002/analysis/trading_summary.csv",
+      "bytes": 228520,
+      "sha256": "b41eee71802b78c26f3b5cd95825d3af5229999a02520acb35553df3e33f11bd"
+    },
+    {
+      "path": "research/gold_002/analysis/univariate_coefficients.csv",
+      "bytes": 10953,
+      "sha256": "8ff71b8b642bbf7df8c75ab0dfc9ea50208e9ec861472851e6f4a327bc333e81"
+    },
+    {
+      "path": "research/gold_002/analysis/unknown_break_profile.csv",
+      "bytes": 7310,
+      "sha256": "ce1328e16faaaba865f55eca55e65ee291b333dfd75ec1f1daad3e034f396496"
+    },
+    {
+      "path": "research/gold_002/analysis/variance_comparisons.csv",
+      "bytes": 1564,
+      "sha256": "f3d479fdaef170280adac2485c265ac08e7384db66b2ec6c40555984c85b10b4"
+    },
+    {
+      "path": "research/gold_002/analysis/verification_receipt.json",
+      "bytes": 55949,
+      "sha256": "acc9f79f76bbfec4d838e1ba53d34923845369c15281b2d839f97e9b035b6716"
+    },
+    {
+      "path": "research/gold_002/analysis/vif.csv",
+      "bytes": 839,
+      "sha256": "5250c6b641c035ebd86458a91c5bec0f7a8b73a5085da723d2704b1a399edf0c"
+    },
+    {
+      "path": "research/gold_002/audit/data_audit.json",
+      "bytes": 6057,
+      "sha256": "e68d78bfa9c45cd65dc42b606f8b2dc7f6087fc15e2bb5af0cb2c99171fcae01"
+    },
+    {
+      "path": "research/gold_002/audit/gvz_parsing_receipt.json",
+      "bytes": 554,
+      "sha256": "404579a33ac612c9b4dc16ee8938649695c6af07f0c1bd1d5e99a5c7b22029ca"
+    },
+    {
+      "path": "research/gold_002/audit/gvz_source_manifest.json",
+      "bytes": 1637,
+      "sha256": "e3833d86fa0be70c75fcde9856b8e1ca11e7da89f9a3b9913150131ea36d076e"
+    },
+    {
+      "path": "research/gold_002/audit/input_hashes.json",
+      "bytes": 2754,
+      "sha256": "5252a428781c25bd8fd3ff2c0ab7079ee40244a04a2d146cec34d8ed940be2dd"
+    },
+    {
+      "path": "research/gold_002/audit/narrative_input_hashes.json",
+      "bytes": 56622,
+      "sha256": "61a2b9b1550d0790f3cc0c2a7b5d52740895f9f202547fc48b1af1613ae70d49"
+    },
+    {
+      "path": "research/gold_002/audit/protocol_freeze_receipt.json",
+      "bytes": 186,
+      "sha256": "04dcde54b0d0af5c3c5dadd0d1e55a7c1ab0d6b5b5c5835e512fc27ca537397a"
+    },
+    {
+      "path": "research/gold_002/audit/tenor_iv_access_receipt.json",
+      "bytes": 1150,
+      "sha256": "ccc5ce3fc5592a67614420a9da2c1c3fa0467ff935c972b2b66c116b2c85ec15"
+    },
+    {
+      "path": "research/gold_002/audit/tenor_iv_quote_audit_receipt.json",
+      "bytes": 1917,
+      "sha256": "7957a7460169a9cb4b97a04b27c4c15d16810fb32efc96a284cf582e63bf0d73"
+    },
+    {
+      "path": "research/gold_002/audit/tenor_source_audit.json",
+      "bytes": 2268,
+      "sha256": "44b2e6ecbda80a83ab73b7e3fa3ae879b81cfcb70c935ef4c4b60fa2682d58af"
+    },
+    {
+      "path": "research/gold_002/audit_gold_tenor_source.py",
+      "bytes": 2459,
+      "sha256": "6bde703cb3a6c13248c0ba43b160e5b03614584116cd4cd70b0c8f4ca7d7ba57"
+    },
+    {
+      "path": "research/gold_002/data_audit.py",
+      "bytes": 12267,
+      "sha256": "02d1deb01250ddc9162dbdd624a4599b6b8dd066932edb7db14927b2487e80df"
+    },
+    {
+      "path": "research/gold_002/download_inputs.py",
+      "bytes": 1458,
+      "sha256": "981ac407630dce2b9fa863376b75cbf220ae93b788e491f4cea7f89f6dcf76b8"
+    },
+    {
+      "path": "research/gold_002/focused_revision_study.py",
+      "bytes": 9757,
+      "sha256": "437c84c8e0f77a900d12ecd9e626ef4d3bc667e1727ebcc21931f2c416a3600d"
+    },
+    {
+      "path": "research/gold_002/forecast_study.py",
+      "bytes": 8011,
+      "sha256": "2755c37d733c53d53336c4b28eaa8fe71859a839d81791b9d51b9ed795929bde"
+    },
+    {
+      "path": "research/gold_002/horizon_addendum.json",
+      "bytes": 3062,
+      "sha256": "ceef87e04e4a32fcc05ccb45bc991ef5ef489822f2c6687da67a631bd0c4a80e"
+    },
+    {
+      "path": "research/gold_002/horizon_study.py",
+      "bytes": 7960,
+      "sha256": "1f9612360d44f7fef7f5c41e7b53c44e33d20845c65e68b99f3e566346a1b023"
+    },
+    {
+      "path": "research/gold_002/implied_sizing_addendum.json",
+      "bytes": 2112,
+      "sha256": "c57fb85deea6cb1d49ca3af399309488286ef9beaa95f0063f1a6d618fc17a68"
+    },
+    {
+      "path": "research/gold_002/implied_sizing_study.py",
+      "bytes": 5946,
+      "sha256": "369fef2375b5cc1b19e2c08b345bc9634e0e70899ae52c1118f19300f5223fd9"
+    },
+    {
+      "path": "research/gold_002/implied_volatility_addendum.json",
+      "bytes": 4080,
+      "sha256": "3f9a40d4a2a1d75edeb710dc45d480391427602980000db54632034b6f4aea3f"
+    },
+    {
+      "path": "research/gold_002/implied_volatility_study.py",
+      "bytes": 9141,
+      "sha256": "7264d3634f509106a5e16ea803f61431c7e843e40cd14b048e4243ee52e62709"
+    },
+    {
+      "path": "research/gold_002/individual_study.py",
+      "bytes": 10393,
+      "sha256": "674dc46f983c3d172dc52a56c935ad5c1bdb669cc17d573079b71e4ef4ea1c40"
+    },
+    {
+      "path": "research/gold_002/joint_horizon_addendum.json",
+      "bytes": 3604,
+      "sha256": "d0f4a8a429ee339c78c7f6eb3339b808cc98004d6757c4ddcbdfcc13e576e462"
+    },
+    {
+      "path": "research/gold_002/joint_horizon_study.py",
+      "bytes": 9649,
+      "sha256": "de62455132124a2c67d7b0e829c305aab315b7db1e61a7de311026d73d1b4702"
+    },
+    {
+      "path": "research/gold_002/macro_alpha_secondary.py",
+      "bytes": 2863,
+      "sha256": "1fcba485805a3f2f632276ad493280e63bbd64a252fe5b841f467eea59047a90"
+    },
+    {
+      "path": "research/gold_002/make_asset_figures.py",
+      "bytes": 9334,
+      "sha256": "c2523dc5fa4099add7a330ebb86e151e185f2781d6c58d165f2634884ccb39d5"
+    },
+    {
+      "path": "research/gold_002/make_figures.py",
+      "bytes": 10185,
+      "sha256": "c950a9ea335e9aef03303fa67df58419e4364b0dc920559a0ced36e85d94e6c6"
+    },
+    {
+      "path": "research/gold_002/make_horizon_figure.py",
+      "bytes": 2092,
+      "sha256": "449b557c0459c39f7e7786ecc8d0dc359061c6eaec6b6e619f57b636705e7881"
+    },
+    {
+      "path": "research/gold_002/make_implied_volatility_figure.py",
+      "bytes": 2170,
+      "sha256": "0147bc8e1ced7b7fa181771cb12f7bd3e79f97c6af0db27d8383441f625d856a"
+    },
+    {
+      "path": "research/gold_002/make_report_figures.py",
+      "bytes": 10943,
+      "sha256": "76a1377a10a832b8f34a8f123ba7ad697a7113af11f00772b0de7142c62b5c35"
+    },
+    {
+      "path": "research/gold_002/make_tenor_horizon_figure.py",
+      "bytes": 2121,
+      "sha256": "66fccc13e9d5cfc32ad2cda91d9a7374f444bf80f095cf1aa8db3e280282929b"
+    },
+    {
+      "path": "research/gold_002/monitoring_addendum.json",
+      "bytes": 2865,
+      "sha256": "18af2b70b74c29ebd8810b582a2c7a3c1a4c3a27595ca6e599dbdb44f970e45d"
+    },
+    {
+      "path": "research/gold_002/monitoring_study.py",
+      "bytes": 15702,
+      "sha256": "ba61ef8563a9e0e1876274a0c9984bf61afff57cd1aee9d537ad3d4a460fbaac"
+    },
+    {
+      "path": "research/gold_002/pair_completion_addendum.json",
+      "bytes": 1672,
+      "sha256": "3aaf58c78fe57b7878c0cf24f90ae5b86ca0c43233aaff5bf43ba78e086565cf"
+    },
+    {
+      "path": "research/gold_002/pair_completion_study.py",
+      "bytes": 3165,
+      "sha256": "f2645ff3e97213ce46cb2b054a6eb2b5658cfc2e04d60da97b04014915997440"
+    },
+    {
+      "path": "research/gold_002/phase_small_sample_addendum.json",
+      "bytes": 560,
+      "sha256": "0ef346db2fbb3796dd160970921030ffb2c0e66df4abd555976f392560267ba6"
+    },
+    {
+      "path": "research/gold_002/phase_small_sample_diagnostics.py",
+      "bytes": 3199,
+      "sha256": "573664c5559aa353ec65c1fb8f29b80c9661a9db4b741dc6923af5dd68b835d5"
+    },
+    {
+      "path": "research/gold_002/prepare_tenor_audit.py",
+      "bytes": 3708,
+      "sha256": "f7c95926c4766fb97d7c583c1e1aa5bf44d1cf95a31be02cf774da3a1b16aaa8"
+    },
+    {
+      "path": "research/gold_002/protocol.json",
+      "bytes": 11349,
+      "sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9"
+    },
+    {
+      "path": "research/gold_002/README.md",
+      "bytes": 414,
+      "sha256": "f01afbc292ceb1ff4f6484ab5ac576b6f13c42d109875c5a230bb48d0b9b9684"
+    },
+    {
+      "path": "research/gold_002/report_evidence_blocks.json",
+      "bytes": 125294,
+      "sha256": "426b774a38106071c3ad3b1c21a44dd32f2205ffcad559b96c2117649e55a9d5"
+    },
+    {
+      "path": "research/gold_002/source_manifest.json",
+      "bytes": 20678,
+      "sha256": "284c946e7f856c53ad1ebb2343d2ee6f3d96f61fa0ace9b4bd6ddbaf626c6871"
+    },
+    {
+      "path": "research/gold_002/statistical_methods.py",
+      "bytes": 2723,
+      "sha256": "ba438f593e04ed3e9674676ca151bbd83bc964e554450e09994a3bc300e29b2c"
+    },
+    {
+      "path": "research/gold_002/strategy_comparison.py",
+      "bytes": 8301,
+      "sha256": "63b9adfb504db853ec369944d39d2a654c773d5dab24acdfa61a4cc62f0423d6"
+    },
+    {
+      "path": "research/gold_002/strategy_comparison_addendum.json",
+      "bytes": 2748,
+      "sha256": "8f365af3277806182930207d7798baa42fc87b776d099173f6f90e59e2be8031"
+    },
+    {
+      "path": "research/gold_002/subperiod_addendum.json",
+      "bytes": 1996,
+      "sha256": "67c84af4bd6cdd1a050c06b5600ee2d44a0e4f3ddded003868255e2fbfcbd46f"
+    },
+    {
+      "path": "research/gold_002/subperiod_study.py",
+      "bytes": 3483,
+      "sha256": "7455781d471d31250d2f8a802eb91cab26b1a91e68dfa4e322992a9e8558504a"
+    },
+    {
+      "path": "research/gold_002/tenor_horizon_addendum.json",
+      "bytes": 4020,
+      "sha256": "8b4c392f829b710d77e8e7022aa2d744b609c906e3c664a3cb1d36fa78b18de5"
+    },
+    {
+      "path": "research/gold_002/tenor_horizon_study.py",
+      "bytes": 8220,
+      "sha256": "28d7cf24835be9ba5e20f89ebd9dcb8fec0b0c894fc49189e2c846617980e8e8"
+    },
+    {
+      "path": "research/gold_002/test_horizon.py",
+      "bytes": 3192,
+      "sha256": "e9ad4c50508937cd9bdd22d995235bac347772a03f5f37258f7a912c0e606f3e"
+    },
+    {
+      "path": "research/gold_002/test_implied_volatility.py",
+      "bytes": 3456,
+      "sha256": "3b26482a215f408700d2e8e67db27c022985606258e31aaafc96392678d822ae"
+    },
+    {
+      "path": "research/gold_002/test_joint_horizon.py",
+      "bytes": 2916,
+      "sha256": "17db3402ef5a74ec7e5cd597a40cb3af1615d4a665b9b9d5458576a8f7af126e"
+    },
+    {
+      "path": "research/gold_002/test_monitoring.py",
+      "bytes": 3324,
+      "sha256": "b0ded1c41fcd36d86c05fc909d4104016cafc9c9a2b60a1c3370001a8d855dcb"
+    },
+    {
+      "path": "research/gold_002/test_research.py",
+      "bytes": 3829,
+      "sha256": "332dfcbd8bb68f73281c3820cd0d9fa99ac73c23ef3870034aba43b72876a042"
+    },
+    {
+      "path": "research/gold_002/test_tenor_horizon.py",
+      "bytes": 3174,
+      "sha256": "cc6d07d9a00725699bb686376db7530450fc289689ae35f69ed24734107413f6"
+    },
+    {
+      "path": "research/gold_002/trading_study.py",
+      "bytes": 8082,
+      "sha256": "d443b762f6716d3e8843549b9cc34a44ae90ccf6d9a95a1d5a7fcd6b78bec767"
+    },
+    {
+      "path": "research/gold_002/verify_horizon.py",
+      "bytes": 4036,
+      "sha256": "e129c27c155e946ba3756a14c65d30368ed3598193c6aa972e0966298cd692d8"
+    },
+    {
+      "path": "research/gold_002/verify_implied_volatility.py",
+      "bytes": 5761,
+      "sha256": "df2568137cde006f440c2485fa317d06fa98a4085400688956c18f941b9519d3"
+    },
+    {
+      "path": "research/gold_002/verify_joint_horizon.py",
+      "bytes": 7800,
+      "sha256": "84db3bd980ba001a34cf92fe148c485d7e176347554521d7f84ee0b17b9c9c42"
+    },
+    {
+      "path": "research/gold_002/verify_monitoring.py",
+      "bytes": 4411,
+      "sha256": "a866bf2c12b627d099adf55e582f892ad134d7fbdbb84af319415e76da2cd2e1"
+    },
+    {
+      "path": "research/gold_002/verify_outputs.py",
+      "bytes": 4036,
+      "sha256": "366beaa5e493a1520718b4dcfc74674e9c036aacfd6d8859900038c98b1333e3"
+    },
+    {
+      "path": "research/gold_002/verify_pair_completion.py",
+      "bytes": 2735,
+      "sha256": "c39c1663fc10a587657903a6360e3b52583e979f7c5db9a402405cf1fd7219d4"
+    },
+    {
+      "path": "research/gold_002/verify_strategy_comparison.py",
+      "bytes": 7405,
+      "sha256": "da20adac8a5f9c2d3d0b8f328b30115481ba87b44709666f2c6730ae88441a15"
+    },
+    {
+      "path": "research/gold_002/verify_tenor_horizon.py",
+      "bytes": 6427,
+      "sha256": "05567b88d4a3e2e044a416125378761b4cba22b39c9ce50e28b9c0a606dc836e"
+    },
+    {
+      "path": "research/gold_002/workspace_access.py",
+      "bytes": 2104,
+      "sha256": "e87cdf48307318e9a221f3426b0dd18d0f5e5fbdf2b628834bbd5c049a3e0cf6"
+    },
+    {
+      "path": "research/gold_002/workspace_discovery_requests.json",
+      "bytes": 332,
+      "sha256": "af135da67cd1e198d2bdda367fc9e2aa3d06d6e85ef20b07df627ae802312812"
+    },
+    {
+      "path": "research/gold_002/workspace_history_requests.json",
+      "bytes": 476,
+      "sha256": "aa387e11af93771361c623f9e59a11c1869bf869481bd0a231bd7d04c84eebdc"
+    },
+    {
+      "path": "research/gold_002/workspace_reserve_requests.json",
+      "bytes": 354,
+      "sha256": "e6feb066b52baa306de68edbf39cf25458446a1f61113925b0b5b3f65292254b"
+    },
+    {
+      "path": "tools/verify_release.py",
+      "bytes": 1073,
+      "sha256": "d836c82911189e9d100b5a2f2b6761c65e2e9dd56b97664d17cd31347cbac042"
+    }
+  ],
+  "scope": "PDF, aggregate test results, research figures, source code and methodological records only"
+}

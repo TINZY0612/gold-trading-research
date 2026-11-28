@@ -1,0 +1,84 @@
+{
+  "completed_utc": "2026-11-21T13:24:58.093918+00:00",
+  "classification": "Retrospective horizon extension requested after earlier one-month and trading results were known. Not an untouched holdout.",
+  "samples": [
+    {
+      "sample": "spot_release_verified",
+      "n": 375,
+      "first_signal": "1994-02-28",
+      "last_signal": "2025-04-30",
+      "first_target_end": {
+        "1": "1994-03-31",
+        "3": "1994-05-31",
+        "6": "1994-08-31"
+      },
+      "last_target_end": {
+        "1": "2025-05-30",
+        "3": "2025-07-31",
+        "6": "2025-10-31"
+      },
+      "predictor_lag1_autocorrelation": {
+        "momentum": 0.8936959155616959,
+        "volatility": 0.9454652909465554,
+        "policy": 0.9402017849796495,
+        "reserves": 0.9415171342558888,
+        "inflation": 0.9031990927268742
+      }
+    },
+    {
+      "sample": "gld",
+      "n": 245,
+      "first_signal": "2004-12-31",
+      "last_signal": "2025-04-30",
+      "first_target_end": {
+        "1": "2005-01-31",
+        "3": "2005-03-31",
+        "6": "2005-06-30"
+      },
+      "last_target_end": {
+        "1": "2025-05-30",
+        "3": "2025-07-31",
+        "6": "2025-10-31"
+      },
+      "predictor_lag1_autocorrelation": {
+        "momentum": 0.8751179951062287,
+        "volatility": 0.9374296408602295,
+        "policy": 0.9434006112669288,
+        "reserves": 0.9758530052969022,
+        "inflation": 0.9083991204025483
+      }
+    },
+    {
+      "sample": "spot_long",
+      "n": 581,
+      "first_signal": "1976-12-30",
+      "last_signal": "2025-04-30",
+      "first_target_end": {
+        "1": "1977-01-31",
+        "3": "1977-03-31",
+        "6": "1977-06-30"
+      },
+      "last_target_end": {
+        "1": "2025-05-30",
+        "3": "2025-07-31",
+        "6": "2025-10-31"
+      },
+      "predictor_lag1_autocorrelation": {
+        "momentum": 0.9172634183360384,
+        "volatility": 0.959774594155236,
+        "policy": 0.881682312330692,
+        "reserves": 0.9378769080376214,
+        "inflation": 0.9136011737275433
+      }
+    }
+  ],
+  "hac_rows": 135,
+  "bootstrap_rows": 45,
+  "nonoverlap_rows": 150,
+  "original_protocol_unchanged": true,
+  "original_predictor_scales_reconciled": true,
+  "targets_fully_observed": true,
+  "identical_signal_dates_across_horizons": true,
+  "code_sha256": "1f9612360d44f7fef7f5c41e7b53c44e33d20845c65e68b99f3e566346a1b023",
+  "plan_sha256": "ceef87e04e4a32fcc05ccb45bc991ef5ef489822f2c6687da67a631bd0c4a80e"
+}

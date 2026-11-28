@@ -1,0 +1,15 @@
+{
+  "verified_utc": "2026-11-21T13:29:39.668037+00:00",
+  "all_checks_passed": true,
+  "matched_signal_counts": {
+    "spot_release_verified": 375,
+    "gld": 245,
+    "spot_long": 581
+  },
+  "independent_library_regressions": 135,
+  "all_forward_compounding_reconciled": true,
+  "holm_adjustments_independently_reconciled": true,
+  "endpoint_cutoff_verified": true,
+  "original_protocol_unchanged": true,
+  "studentized_bootstrap_independently_unit_tested": true
+}

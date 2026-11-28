@@ -1,0 +1,37 @@
+{
+  "completed_utc": "2026-11-22T06:45:16.083601+00:00",
+  "classification": "Retrospective duration-matched extension requested after GVZ and joint horizon outcomes were known. Definitions fixed after source audit and before new return regressions. Not an untouched holdout.",
+  "samples": [
+    {
+      "asset": "spot",
+      "role": "primary",
+      "n": 214,
+      "first_signal": "2007-07-31",
+      "last_signal": "2025-04-30",
+      "first_quote": "2007-07-30",
+      "max_quote_age_days": 3,
+      "excluded_source_quotes_selected": 0,
+      "tenor_log_correlation": 0.9874390294263776
+    },
+    {
+      "asset": "gld",
+      "role": "secondary",
+      "n": 214,
+      "first_signal": "2007-07-31",
+      "last_signal": "2025-04-30",
+      "first_quote": "2007-07-30",
+      "max_quote_age_days": 3,
+      "excluded_source_quotes_selected": 0,
+      "tenor_log_correlation": 0.9874390867283815
+    }
+  ],
+  "coefficient_rows": 36,
+  "phase_rows": 18,
+  "monthly_targets_reconciled_to_original": true,
+  "all_endpoint_specs_share_signal_dates": true,
+  "source_anomalies_excluded_without_rescaling": true,
+  "original_protocol_unchanged": true,
+  "source_hashes_verified": true,
+  "code_sha256": "28d7cf24835be9ba5e20f89ebd9dcb8fec0b0c894fc49189e2c846617980e8e8",
+  "plan_sha256": "8b4c392f829b710d77e8e7022aa2d744b609c906e3c664a3cb1d36fa78b18de5"
+}

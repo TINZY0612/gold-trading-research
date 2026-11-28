@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-22T06:42:45.883070+00:00",
+  "classification": "Retrospective duration-matched extension requested after GVZ and joint horizon outcomes were known. Definitions fixed after source audit and before new return regressions. Not an untouched holdout.",
+  "primary_asset": "spot",
+  "secondary_asset": "gld",
+  "primary_reason": "XAU3MO=R and XAU6MO=R are calculated Gold/US Dollar ATM option volatilities. Spot is the closest underlying. GLD is secondary.",
+  "series": {
+    "3": "XAU3MO=R",
+    "6": "XAU6MO=R"
+  },
+  "field": "MID_PRICE",
+  "predictor": "Natural log of annualised implied volatility in decimal units. Initial120 complete signal observations fix predictor scale.",
+  "outcome_cutoff": "2025-10-31",
+  "sampling": "Monthly signal dates are the final observed gold price date in each calendar month. Use latest joint valid tenor quote strictly before signal date and no more than five calendar days old. No interpolation or same-day quote use. Match all requested horizons and endpoint specifications within asset.",
+  "primary_endpoint": "calendar_date: signal_date plus three or six calendar months, use last observed gold close on or before that date with at most five calendar days gap. Gold return less cash return compounded separately over exactly the same observed entry and exit dates.",
+  "secondary_endpoints": {
+    "month_end": "Existing paper month-end target after three or six months, independently compounded cash.",
+    "quote_anchored": "Scheduled end is the earlier IV quote date plus its quoted three or six calendar month tenor, with the same delayed gold entry. The holding period is slightly shorter than the original option quote tenor."
+  },
+  "matching_limit": "Contractual option expiry clocks, settlement lags and holiday calendars are not reconstructed. Calendar-date matching is an approximation to quoted tenor. Do not call these exact contractual expiry returns.",
+  "cash_accounting": "French monthly realised Treasury bill return distributed geometrically over all observed daily price sessions in that month, exactly reconciling complete months. Intramonth allocation is an accounting approximation, not a traded cash index.",
+  "source_exclusions": [
+    "2021-12-27",
+    "2021-12-28",
+    "2021-12-29"
+  ],
+  "exclusion": "Treat the three hundredfold scale-discontinuity dates as missing in both tenors. No guessed correction. This choice precedes fitting.",
+  "primary_hypotheses": "Two-sided slope equals zero: 3M IV predicts3M return, 6M IV predicts6M return. HAC12 normal primary, HAC6 and24 sensitivities. Holm across2 matching tenor tests separately per asset and endpoint/covariance specification. Only spot calendar_date HAC12 is primary.",
+  "bootstrap": "4999 studentized circular paired24-month blocks, refit slopes and HAC12 studentizers. Holm across2 per asset and endpoint. Bootstrap conditions on stationary pairs and does not fully solve predictor persistence or revision problems.",
+  "nonoverlap": "For calendar_date primary endpoint only, show all3and6 monthly start phases, HAC3, Holm across9 per asset. Report actual nonoverlap of realised holding intervals. Do not promote selected phases.",
+  "no_trading_claim": "No new trading weights, Sharpe ratios, options trades, variance forecast claim or out of sample forecast claim.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "source_hashes": {
+    "raw/tenor_implied/tenor_history.json": "fe08657a3fc5877adb0a8dedb1997db664ba20d6c16884f426767bdf0b758088",
+    "raw/tenor_implied/tenor_normalized.csv": "761ec0d299a0c25b1434316a048b65a7af768072529dd0c94399cba334002de0",
+    "audit/tenor_source_audit.json": "44b2e6ecbda80a83ab73b7e3fa3ae879b81cfcb70c935ef4c4b60fa2682d58af",
+    "audit/features_spot.csv": "32e8aaf54544a60fe8fbbb5c82028bcd66f95fdb8b5cc86a1ca2de4490a811b1",
+    "audit/features_gld.csv": "e81159594ce3b4abdd6bcbfdb987667af1f1fea3f7b76c970d2f43f4f9a1b3e8"
+  }
+}

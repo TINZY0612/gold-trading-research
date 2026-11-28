@@ -1,0 +1,44 @@
+{
+  "audited_utc": "2026-11-22T06:42:16.046033+00:00",
+  "identities": [
+    {
+      "ric": "XAU3MO=R",
+      "tenor_months": 3,
+      "description": "Gold/US Dollar 3 Month ATM Option, FX At-The-Money Option, 3 Month, LSEG CALCULATED"
+    },
+    {
+      "ric": "XAU6MO=R",
+      "tenor_months": 6,
+      "description": "Gold/US Dollar 6 Month ATM Option, FX At-The-Money Option, 6 Month, LSEG CALCULATED"
+    }
+  ],
+  "source": "LSEG Workspace Desktop API",
+  "field": "MID_PRICE",
+  "units": "Annualised volatility percent, divided by 100 before logarithms",
+  "rows": 4765,
+  "first_quote": "2007-07-27",
+  "last_quote": "2025-10-31",
+  "provider_business_date_gaps": [
+    "2010-03-02"
+  ],
+  "earlier_1990_to_2007_07_26_query_returned_no_rows": true,
+  "excluded_source_dates": [
+    "2021-12-27",
+    "2021-12-28",
+    "2021-12-29"
+  ],
+  "exclusion_reason": "Both tenors and their bid/ask fields show an approximately hundredfold scale discontinuity on three adjacent dates. Values outside 1 to 100 annual percent are excluded before fitting. No rescaling or interpolation is applied.",
+  "historical_vintage_limit": "Current provider history is not an archive proving that each value was originally published on that date.",
+  "raw_data_redistribution": "Keep raw licensed histories and quote audits local",
+  "source_sha256": {
+    "audit_download_manifest.json": "7957a7460169a9cb4b97a04b27c4c15d16810fb32efc96a284cf582e63bf0d73",
+    "download_manifest.json": "ccc5ce3fc5592a67614420a9da2c1c3fa0467ff935c972b2b66c116b2c85ec15",
+    "tenor_december2021_audit.json": "bbb2daf329686379dfab7234d2f49459842d916dbf22da12ef0a6288ed019dd2",
+    "tenor_early_coverage.json": "d3a8126ffd730e1eea095841475c39ef65ff258639cc0adae165d9c7cff2988f",
+    "tenor_history.json": "fe08657a3fc5877adb0a8dedb1997db664ba20d6c16884f426767bdf0b758088",
+    "tenor_identity.json": "fbc0db40b11665d29a1c5f361d0b69b6c24f8d0c3b462e92710c0c30565356c6",
+    "tenor_identity_three.json": "11d0622ba4bff13db2a53edb0ef8fb493646ee565c04a9974d32a9316c1fc52e",
+    "tenor_metadata.json": "2e4a4147e8128c6c55582106d273b979583d804b379727a49326991580b53c47"
+  },
+  "normalized_sha256": "761ec0d299a0c25b1434316a048b65a7af768072529dd0c94399cba334002de0"
+}

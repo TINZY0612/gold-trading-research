@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-22T06:11:40.566322+00:00",
+  "classification": "Retrospective extension requested after GVZ three and six month outcomes were known. No untouched holdout and no correction for the complete adaptive research history.",
+  "outcome_cutoff": "2025-10-31",
+  "primary_asset": "gld",
+  "secondary_asset": "spot",
+  "gvz_one_month": "Test log(GVZ/100) against next calendar month separately compounded gold return less cash return. Primary matched comparison preserves 201 August 2008 to April 2025 signals from earlier three and six month GVZ tests. Holm across the expanded three horizon family, with the old two horizon results retained. Secondary one month test uses all eligible signals through September 2025.",
+  "joint_horizons": [
+    3,
+    6,
+    12
+  ],
+  "joint_predictors": "Continuous six and twelve month excess momentum average as previously defined, log GVZ as implied variant, log historical EWMA as baseline variant, policy spread as previously defined. Both volatility values use the same prior GVZ reference date. Do not average p values or infer significance of the threshold trading rule.",
+  "joint_samples": "Identical signal dates across models, volatility variants and horizons, requiring complete twelve month outcomes and existing observed predictors. Start August 2008. Primary GLD and secondary spot analysed separately.",
+  "scaling": "Initial 120 complete predictor rows, fixed. Descriptive full sample regressions, not out of sample forecasts.",
+  "joint_null": "All nonintercept slopes equal zero. HAC Wald chi squared with two or three degrees of freedom. Separate conditional tests ask whether volatility adds to momentum and whether policy adds to momentum plus volatility.",
+  "multiplicity": "Twelve joint tests: two volatility definitions times two predictor sets times three horizons, corrected by Holm within asset and covariance specification. Twelve conditional tests: two volatility definitions times two additions times three horizons, separate Holm family within asset. Coefficient p values labelled descriptive only.",
+  "covariance": "HAC12 primary, HAC24 and HAC36 sensitivities. One month univariate also HAC6 sensitivity. Outcome overlap is acknowledged. Asymptotic tests do not fully solve persistent predictor problems.",
+  "bootstrap": "4999 studentized circular paired 24 month blocks, refit all slopes and HAC12 covariance for every draw, center bootstrap slope vector at observed slopes, joint and incremental Wald comparisons. Nonoverlapping phases at all requested horizons, HAC3 and Holm across 84 joint phase comparisons within asset.",
+  "exact_duration_matching": "GVZ and next calendar month are approximate 30 day matching. Three/six calendar month returns and ninety/180 or91/182 day IV are approximate unless daily endpoint targets and cash accrual are built. Do not label a rescaled or averaged GVZ as longer tenor IV.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "input_hashes": {
+    "audit/features_gld.csv": "e81159594ce3b4abdd6bcbfdb987667af1f1fea3f7b76c970d2f43f4f9a1b3e8",
+    "audit/features_spot.csv": "32e8aaf54544a60fe8fbbb5c82028bcd66f95fdb8b5cc86a1ca2de4490a811b1",
+    "raw/implied_volatility/gvz_normalized.csv": "40322059cfe74709c4e138ba452dd33d0118d22bb0cbecc58f0cf9913e32b5e0",
+    "analysis/implied_observations_gld.csv": "2a465985f9fe881a13dc940040e21b79f55f720ced6e6d15c4a0195ccc2d696b",
+    "analysis/implied_observations_spot.csv": "58c293867107cf5e14ff9a50667aa7bcb0dcc3fe63fa0fedcacf53c227cf5f2d"
+  }
+}

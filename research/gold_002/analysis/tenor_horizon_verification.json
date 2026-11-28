@@ -1,0 +1,13 @@
+{
+  "verified_utc": "2026-11-22T06:46:19.035286+00:00",
+  "all_checks_passed": true,
+  "independent_library_regressions": 36,
+  "independent_phase_tests": 18,
+  "dated_gold_cash_targets_independently_reconciled": 2568,
+  "signals_per_asset": 214,
+  "all_endpoint_definitions_reconciled": true,
+  "strictly_prior_clean_quotes_verified": true,
+  "source_anomalies_not_used_in_signal_sample": true,
+  "all_holm_adjustments_reconciled": true,
+  "original_protocol_and_frozen_inputs_unchanged": true
+}

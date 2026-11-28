@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-22T07:22:00.702030+00:00",
+  "classification": "Retrospective economic comparison added for complete presentation after predictor results were known. No new fitted return forecasts and no volatility budget optimisation.",
+  "input_hashes": {
+    "raw/implied_volatility/gvz_normalized.csv": "40322059cfe74709c4e138ba452dd33d0118d22bb0cbecc58f0cf9913e32b5e0",
+    "raw/tenor_implied/tenor_normalized.csv": "761ec0d299a0c25b1434316a048b65a7af768072529dd0c94399cba334002de0",
+    "audit/features_spot.csv": "32e8aaf54544a60fe8fbbb5c82028bcd66f95fdb8b5cc86a1ca2de4490a811b1",
+    "audit/features_gld.csv": "e81159594ce3b4abdd6bcbfdb987667af1f1fea3f7b76c970d2f43f4f9a1b3e8"
+  },
+  "sources": [
+    "historical_ewma",
+    "gvz",
+    "iv3",
+    "iv6"
+  ],
+  "participation": [
+    "always_gold",
+    "momentum",
+    "momentum_policy"
+  ],
+  "budget": 0.16,
+  "cost_bps": 5,
+  "rules": "For each risk source, use min(1,participation*0.16/annualised volatility). Participation is 1, original M, or original(M+F)/2. This is risk sizing, not a return prediction or options trade.",
+  "timing": "Use latest date common to all valid implied sources strictly before monthly gold signal close, maximum5calendar day age. Historical EWMA sampled asof same prior date. Monthly next-close execution, through existing October2025 outcome cutoff. Compare all12variants plus gold buy_hold and cash on identical full return months within asset.",
+  "calendars": "Option tenors30days,3months,6months describe risk inputs. All portfolio decisions remain monthly. Do not confuse tenor with holding period.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "interval_reporting_added_utc": "2026-11-22T07:24:33.416969+00:00",
+  "interval_reporting": "After viewing point estimates, add all nine nonhistorical risk source comparisons against historical EWMA within each asset and participation group, using the same2000draw paired12month bootstrap. These are descriptive nominal intervals, not postselection corrected discoveries."
+}

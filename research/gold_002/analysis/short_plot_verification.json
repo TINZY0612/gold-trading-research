@@ -1,0 +1,12 @@
+{
+  "all_checks_passed": true,
+  "portfolios_reconciled": 5,
+  "metrics": [
+    "cagr",
+    "sharpe",
+    "max_drawdown",
+    "final_wealth"
+  ],
+  "forecast_sha256": "26d24e8ea37cb000cc5142638dddf1d89224203c3f7ca998ebbc59745b0e51b6",
+  "summary_sha256": "77e50ff675e2100b159d9bf2f39636b5cd267c43ce34774e2f2dcebf3d77e17d"
+}

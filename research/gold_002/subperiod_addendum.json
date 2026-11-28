@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-11-21T13:08:53.254252+00:00",
+  "classification": "Retrospective descriptive subperiod analysis requested after version 2 results were known. No new parameter selection.",
+  "primary_blocks": [
+    [
+      "2004-03",
+      "2008-12"
+    ],
+    [
+      "2009-01",
+      "2014-12"
+    ],
+    [
+      "2015-01",
+      "2019-12"
+    ],
+    [
+      "2020-01",
+      "2025-10"
+    ]
+  ],
+  "gld_blocks": [
+    [
+      "2015-01",
+      "2019-12"
+    ],
+    [
+      "2020-01",
+      "2025-10"
+    ]
+  ],
+  "long_blocks": [
+    [
+      "1987-01",
+      "1999-12"
+    ],
+    [
+      "2000-01",
+      "2008-12"
+    ],
+    [
+      "2009-01",
+      "2014-12"
+    ],
+    [
+      "2015-01",
+      "2019-12"
+    ],
+    [
+      "2020-01",
+      "2025-10"
+    ]
+  ],
+  "strategy_ids": [
+    "buy_hold",
+    "vol_only",
+    "momentum_vol",
+    "video_rule"
+  ],
+  "risk_budget": 0.16,
+  "cost_bps": 5,
+  "source": "Original month end convention, original saved daily NAV ledgers and monthly returns. Not the calendar lookback monitoring extension.",
+  "accounting": "Partitions of continuous backtests. Positions carry across boundaries. No invented entry or exit charges at block boundaries. Drawdown resets its running peak at each segment start. CAGR uses the number of monthly outcomes divided by twelve.",
+  "boundary_rationale": "Calendar blocks show behaviour around the financial crisis, the ETF evaluation start and the pandemic era. They are transparent descriptive partitions, not estimated causal regimes or Sharpe optimised breakpoints. Long-history 2000 boundary is a calendar convention, not a trading trigger from the estimated September 1999 break.",
+  "interpretation": "Blocks contain differing numbers of months and are not independent research holdouts. Original sample-wide estimates remain unchanged.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9"
+}

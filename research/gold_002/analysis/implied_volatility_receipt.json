@@ -1,0 +1,43 @@
+{
+  "completed_utc": "2026-11-22T05:54:31.434581+00:00",
+  "classification": "Retrospective GVZ extension requested after historical-volatility outcomes were known. The narrow primary family does not adjust the full adaptive research history.",
+  "samples": [
+    {
+      "asset": "gld",
+      "role": "primary",
+      "n": 201,
+      "first_signal": "2008-08-29",
+      "last_signal": "2025-04-30",
+      "first_gvz_date": "2008-08-28",
+      "max_gvz_age_days": 5,
+      "implied_historical_log_correlation": 0.9052299606527966,
+      "predictor_lag1_autocorrelation": 0.8592917259440915,
+      "last_target3": "2025-07-31",
+      "last_target6": "2025-10-31"
+    },
+    {
+      "asset": "spot",
+      "role": "secondary",
+      "n": 201,
+      "first_signal": "2008-08-29",
+      "last_signal": "2025-04-30",
+      "first_gvz_date": "2008-08-28",
+      "max_gvz_age_days": 5,
+      "implied_historical_log_correlation": 0.9042175387344953,
+      "predictor_lag1_autocorrelation": 0.8593512994343426,
+      "last_target3": "2025-07-31",
+      "last_target6": "2025-10-31"
+    }
+  ],
+  "coefficient_rows": 36,
+  "bootstrap_rows": 12,
+  "phase_rows": 18,
+  "primary_family_size": 2,
+  "secondary_comparison_family_size": 4,
+  "original_protocol_unchanged": true,
+  "source_hashes_verified": true,
+  "gvz_strictly_predates_signal": true,
+  "prelaunch_values_excluded": true,
+  "code_sha256": "7264d3634f509106a5e16ea803f61431c7e843e40cd14b048e4243ee52e62709",
+  "plan_sha256": "3f9a40d4a2a1d75edeb710dc45d480391427602980000db54632034b6f4aea3f"
+}

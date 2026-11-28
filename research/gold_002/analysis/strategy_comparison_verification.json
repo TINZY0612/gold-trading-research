@@ -1,0 +1,11 @@
+{
+  "verified_utc": "2026-11-22T07:26:21.668626+00:00",
+  "all_checks_passed": true,
+  "independently_reconstructed_portfolios": 85,
+  "monthly_observations_reconciled": 22032,
+  "all_gold_cash_cost_and_exposure_paths_reconciled": true,
+  "all_trade_targets_reconciled": true,
+  "all_trade_execution_dates_lagged": true,
+  "original_inputs_and_protocol_unchanged": true,
+  "cash_excess_sharpe_reported_undefined": true
+}

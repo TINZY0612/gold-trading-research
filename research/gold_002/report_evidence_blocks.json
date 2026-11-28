@@ -1,0 +1,2804 @@
+{
+  "front": [
+    {
+      "type": "paragraph",
+      "style": "Title",
+      "text": "Historical Performance and Predictive Reliability of Gold Trading Rules"
+    },
+    {
+      "type": "paragraph",
+      "style": "Subtitle",
+      "text": "Momentum policy signals and volatility across monitoring frequencies"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Empirical working paper    Version 2.5    22 November 2026"
+    }
+  ],
+  "Abstract": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A simple gold allocation rule combining six and twelve month momentum, a monetary policy spread and inverse volatility sizing has an attractive historical risk profile in our primary spot evaluation. From March 2004 through October 2025, its net Sharpe ratio is 0.752 compared with 0.627 for buy and hold. Its compound return is lower, while its maximum drawdown is substantially smaller. The separate GLD evaluation does not reproduce the Sharpe advantage. These comparisons motivate an examination of which parts of the historical result are supported by predictive evidence."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 1   Historical net performance at the reference allocation"
+    },
+    {
+      "type": "table",
+      "caption": "Table 1   Historical net performance at the reference allocation",
+      "headers": [
+        "Evaluation and rule",
+        "CAGR",
+        "Sharpe",
+        "Drawdown"
+      ],
+      "rows": [
+        [
+          "Spot Buy and hold",
+          "11.2%",
+          "0.627",
+          "\u221244.6%"
+        ],
+        [
+          "Spot Momentum policy and volatility",
+          "8.3%",
+          "0.752",
+          "\u221217.1%"
+        ],
+        [
+          "GLD Buy and hold",
+          "11.4%",
+          "0.697",
+          "\u221222.0%"
+        ],
+        [
+          "GLD Momentum policy and volatility",
+          "8.1%",
+          "0.678",
+          "\u221217.7%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Spot evaluation begins in March 2004 and GLD evaluation in January 2015. Both end in October 2025 and use a sixteen percent reference risk budget and five basis point trading costs. Sharpe is calculated from calendar month excess returns. The instruments and evaluation windows differ."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We then test five public information families, forecast combinations and structural stability. The primary Sharpe difference remains uncertain under paired resampling. Individual linear return predictors and combined monthly forecasts provide limited evidence of reliable predictive improvement. A retrospective extension examines daily, monthly, quarterly and six monthly monitoring, together with returns between signal changes. Unequal holding episodes are reported separately from annualised calendar time Sharpe. Longer horizon tests yield no corrected primary discovery, while some older sample momentum evidence remains. Revised reserve observations and incomplete original data vintages limit real time interpretation. Historical investment appeal is therefore documented without establishing a dependable future advantage."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Keywords   Gold   Trading rules   Momentum   Volatility   Forecast evaluation   Signal episodes"
+    }
+  ],
+  "1 Research question and historical motivation": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "An investment rule can be economically interesting before its predictive mechanism is established. Our motivating rule reduces gold exposure when its trend weakens or estimated risk rises and incorporates a short rate policy spread. The observed spot result combines a higher historical Sharpe ratio with a smaller maximum drawdown and a lower compound return. The central question is whether this pattern reflects useful allocation decisions that remain credible across samples and implementation choices."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We organise the evidence in two tracks. The first evaluates stated trading rules through realised net returns, wealth paths, risk budgets and monitoring frequencies. The second asks whether momentum, volatility, policy, official reserve accumulation and inflation predict subsequent returns or risk. A rule based on a threshold and a continuous linear return regression are different statistical objects. A volatility estimate can support sizing without forecasting return direction."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "In every performance table, Momentum policy and volatility denotes the full three component rule. Momentum and policy determine the score, while historical EWMA volatility determines position size. Momentum and volatility sizing excludes policy. Appendix C reports descriptive subperiods of the same continuous return paths. Appendix E separately tests options implied volatility using GVZ. The original strategy returns do not use GVZ."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The educational strategy motivates the research but does not supply an independently verified superior rule. Its transcript and screenshots omit original code, complete source definitions and historical data vintages. The reconstruction is therefore explicit about departures. We retain both favourable and unfavourable comparisons, including the GLD result, rather than selecting the sample in which a rule ranks first."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The contribution is a common evaluation of familiar gold narratives with information dates, implementation costs, economic equivalence tests and dependence analysis. We do not claim to introduce momentum or volatility targeting. The presentation retains the original primary tests and their interpretation."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The original analysis plan was frozen on 21 November 2026 before its new predictive tests, after earlier strategy outcomes had already been examined. Version 2 adds monitoring and holding episode analyses requested after version 1 outcomes were known. These additions are dated retrospective sensitivities, not a fresh preregistration or untouched holdout. Version 2.1 clarifies the strategy names and adds dated descriptive subperiod comparisons after the earlier results were known. All declared frequencies are reported. No monitoring rule is promoted to the primary specification because it has the highest historical Sharpe ratio."
+    }
+  ],
+  "2 Historical net investment performance": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 2   Primary spot from March 2004"
+    },
+    {
+      "type": "table",
+      "caption": "Table 2   Primary spot from March 2004",
+      "headers": [
+        "Strategy",
+        "CAGR",
+        "Volatility",
+        "Sharpe",
+        "Drawdown"
+      ],
+      "rows": [
+        [
+          "Buy and hold",
+          "11.2%",
+          "16.7%",
+          "0.627",
+          "\u221244.6%"
+        ],
+        [
+          "Volatility sizing",
+          "10.9%",
+          "14.8%",
+          "0.669",
+          "\u221241.5%"
+        ],
+        [
+          "Fixed initial risk",
+          "11.2%",
+          "16.7%",
+          "0.627",
+          "\u221244.6%"
+        ],
+        [
+          "Momentum and volatility sizing",
+          "9.7%",
+          "12.3%",
+          "0.688",
+          "\u221227.0%"
+        ],
+        [
+          "Momentum policy and volatility",
+          "8.3%",
+          "9.1%",
+          "0.752",
+          "\u221217.1%"
+        ],
+        [
+          "Historical mean",
+          "9.3%",
+          "14.1%",
+          "0.592",
+          "\u221241.5%"
+        ],
+        [
+          "Equal combination",
+          "9.4%",
+          "14.4%",
+          "0.589",
+          "\u221241.5%"
+        ],
+        [
+          "Joint OLS",
+          "6.5%",
+          "13.7%",
+          "0.409",
+          "\u221240.7%"
+        ],
+        [
+          "Ridge",
+          "8.3%",
+          "14.1%",
+          "0.524",
+          "\u221241.1%"
+        ],
+        [
+          "Training selected",
+          "9.3%",
+          "14.1%",
+          "0.592",
+          "\u221241.5%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 3   GLD from January 2015"
+    },
+    {
+      "type": "table",
+      "caption": "Table 3   GLD from January 2015",
+      "headers": [
+        "Strategy",
+        "CAGR",
+        "Volatility",
+        "Sharpe",
+        "Drawdown"
+      ],
+      "rows": [
+        [
+          "Buy and hold",
+          "11.4%",
+          "14.4%",
+          "0.697",
+          "\u221222.0%"
+        ],
+        [
+          "Volatility sizing",
+          "10.9%",
+          "13.9%",
+          "0.685",
+          "\u221221.0%"
+        ],
+        [
+          "Fixed initial risk",
+          "10.0%",
+          "12.1%",
+          "0.697",
+          "\u221218.6%"
+        ],
+        [
+          "Momentum and volatility sizing",
+          "7.5%",
+          "11.2%",
+          "0.542",
+          "\u221227.9%"
+        ],
+        [
+          "Momentum policy and volatility",
+          "8.1%",
+          "9.6%",
+          "0.678",
+          "\u221217.7%"
+        ],
+        [
+          "Historical mean",
+          "10.9%",
+          "13.9%",
+          "0.685",
+          "\u221221.0%"
+        ],
+        [
+          "Equal combination",
+          "10.9%",
+          "13.9%",
+          "0.685",
+          "\u221221.0%"
+        ],
+        [
+          "Joint OLS",
+          "7.6%",
+          "12.4%",
+          "0.505",
+          "\u221226.2%"
+        ],
+        [
+          "Ridge",
+          "10.9%",
+          "13.9%",
+          "0.685",
+          "\u221221.0%"
+        ],
+        [
+          "Training selected",
+          "10.9%",
+          "13.9%",
+          "0.685",
+          "\u221221.0%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Both evaluations use the sixteen percent reference budget and five basis point transaction costs. The fixed initial risk benchmark reaches the full gold cap in the primary spot sample. Several GLD forecast models generate the same positive forecast sign throughout evaluation and therefore produce the same volatility sized holdings. Identical portfolio outcomes do not imply identical forecast errors."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The momentum and policy rule with volatility sizing has the strongest point estimate of Sharpe among the displayed primary spot rules, together with a smaller drawdown. It also gives up compound return. In GLD evaluation, the same rule does not exceed buy and hold Sharpe. This contrast is inconsistent with treating superiority over every sample as an established property. The two windows and instruments address different empirical comparisons."
+    }
+  ],
+  "3 Wealth paths and uncertainty about performance": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 1   Net wealth and daily drawdown. Each evaluation starts from one unit of capital. All curves use delayed execution and five basis point costs. Spot and GLD panels cover different windows."
+    },
+    {
+      "type": "figure",
+      "name": "figure_06_wealth_drawdown.png",
+      "caption": "Figure 1   Net wealth and daily drawdown. Each evaluation starts from one unit of capital. All curves use delayed execution and five basis point costs. Spot and GLD panels cover different windows."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 4   Paired primary differences relative to buy and hold"
+    },
+    {
+      "type": "table",
+      "caption": "Table 4   Paired primary differences relative to buy and hold",
+      "headers": [
+        "Strategy",
+        "Sharpe difference",
+        "95% interval",
+        "Excess CE difference"
+      ],
+      "rows": [
+        [
+          "Momentum and volatility sizing",
+          "0.061",
+          "\u22120.147 to 0.258",
+          "\u22120.1%"
+        ],
+        [
+          "Momentum policy and volatility",
+          "0.125",
+          "\u22120.126 to 0.348",
+          "\u22120.7%"
+        ],
+        [
+          "Ridge",
+          "\u22120.103",
+          "\u22120.241 to 0.017",
+          "\u22121.9%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The full rule has an uncertain Sharpe advantage under twelve month paired resampling. The primary difference in excess certainty equivalent at risk aversion three is negative despite its higher Sharpe ratio. The ranking depends on the investment objective and risk preference. A lower drawdown or higher Sharpe does not establish that an investor with a given utility prefers the strategy."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Intervals resample the fitted historical return paths. They preserve paired calendar blocks across the strategy and benchmark but do not rerun the entire research process or capture data revision uncertainty. They are descriptive uncertainty intervals across several reported comparisons, not a familywise corrected claim that the best observed strategy has been discovered."
+    }
+  ],
+  "4 Trading rules and investment implementation": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The simple rule first awards one point when gold beats the cash carry proxy over six months and another over twelve months, then averages the points into M equal to zero, one half or one. F equals one when the smoothed two year Treasury yield is below the effective funds rate. The momentum and policy allocation with volatility sizing is min(1, ((M+F)/2) times the risk budget divided by estimated gold volatility). Policy is an additive signal rather than a requirement that momentum must also be positive."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The primary investment mapping holds gold when the forecast excess return is positive. Otherwise it holds Treasury bills. The positive forecast weight equals the smaller of one and the reference risk budget divided by the current annualised volatility estimate. No leverage is permitted in the primary long only rule. The budget is sixteen percent, with ten, fifteen and twenty percent sensitivities reported in full."
+    },
+    {
+      "type": "equation",
+      "text": "Gold weight(t) = I(Forecast(t) > 0) \u00d7 min(1, Risk budget / Volatility(t))"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Sixteen percent is a reference motivated by a historical World Gold Council volatility discussion [13]. It is not an estimate of gold volatility over every sample, an optimised parameter or a promise that the portfolio will realise sixteen percent risk. Exposure caps, cash holdings, changing risk and discrete rebalancing all affect realised portfolio volatility. The fifteen percent educational strategy remains a comparison convention in the earlier reconstruction."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Signals use the final available close of the month and trades execute at the next available daily close. The strategy does not earn an unavailable signal close fill. Positions drift between monthly rebalances. Forecast loss uses next calendar month returns, while economic performance is calculated from the delayed daily holdings ledger. These are related but distinct evaluations. Cash returns are distributed geometrically across observed sessions within the month, an accounting approximation that reconciles to the published monthly cash return."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Baseline friction is five basis points per dollar traded. Zero and twenty basis point cases are disclosed. Entry, rebalancing and final liquidation costs are charged. The spot tests exclude a specific custody or fund holding charge and use indicative historical quotes. GLD prices embed fund expenses. Neither series represents a complete historical executable order book."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Benchmarks include Treasury bills, gold buy and hold, volatility sizing without a directional forecast, a gold and cash weight fixed using initial training volatility, the averaged binary momentum rule, and the momentum and policy rule with volatility sizing. The last rule averages the momentum score and the indicator that the smoothed two year spread is negative, then applies the risk sizing coefficient. All comparisons within an evaluation use the same dates and cost conventions."
+    },
+    {
+      "type": "equation",
+      "text": "Annual excess certainty equivalent = 12 \u00d7 [mean excess return \u2212 \u03b3 \u00d7 variance / 2]"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We report compound return, annualised monthly volatility, daily maximum drawdown, the mean of the worst five percent of monthly returns with its tail count, excess return Sharpe, Sortino, turnover, exposure and certainty equivalent return. Risk aversion three is primary, with one and five disclosed. Gold benchmark alpha is an arithmetic annualised intercept with HAC uncertainty. It measures performance relative to a constant gold exposure model, not a causal effect or proof of skill."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Calendar return measurement does not require a position to be closed each month. Monthly observations mark the value of a continuing position. Compounding every daily or monthly NAV change gives the same terminal wealth. A rule that actually trades only at a signal change is a different execution policy, so the extension reports it separately rather than relabelling the original returns."
+    }
+  ],
+  "5 Monitoring frequency and signal change measurement": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A long lookback and an infrequent decision schedule are separate choices. Six month momentum can be observed daily, while a monthly signal can lead to a position held for many months. The retrospective extension keeps six and twelve calendar month momentum horizons fixed and varies the dates on which an investor observes and acts on the rule. Daily, monthly, quarterly and six monthly monitoring are all reported at the same sixteen percent risk budget and zero, five and twenty basis point costs."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Every monitoring variant uses a common calendar lookback definition. At a signal date, the earlier endpoint is the most recent observed price on or before that date minus six or twelve calendar months. The cash carry index uses matching endpoints. This can differ from the original month end indexing when a calendar offset falls away from a month end. The new monthly variant is consequently a reference within the monitoring experiment, not an exact replacement of the original monthly rule."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Quarterly monitoring uses the final observed sessions of March, June, September and December. Six monthly monitoring uses June and December. Each portfolio is initialised at the common evaluation boundary, then follows the stated calendar. All trades execute at the next observed close after a signal. A daily signal therefore cannot earn the price movement used to complete its calculation."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Scheduled execution refreshes the target at every monitoring date. Signal change execution refreshes it only when a relevant binary state changes. Momentum uses the separate six and twelve month indicators, policy uses F, and the combined rule uses all three. A change in volatility alone does not trigger a signal change trade. Holdings and their weights drift between events, so this variant no longer continuously maintains the stated reference risk budget. Volatility has no intrinsic bullish or bearish sign and is not assigned an artificial zero crossing."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We also separate direction from sizing through momentum, policy and their average, each with and without inverse volatility sizing. Volatility sizing without a directional signal and buy and hold are retained as benchmarks. These are allocation comparisons rather than additional discoveries selected by a significance screen."
+    },
+    {
+      "type": "equation",
+      "text": "Episode return = ending portfolio value / starting portfolio value \u2212 1"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "An episode runs until the next observed signal state change and its subsequent execution. Returns compound daily portfolio values, with entry costs assigned to the new episode and final liquidation included. Cash episodes and truncated endpoints remain in the accounting record. Because episode durations differ, their average divided by their standard deviation is not presented as an annualised Sharpe ratio. Calendar month excess return Sharpe remains the common performance measure [23]. Daily Sharpe with square root of 252 scaling is a disclosed sensitivity, not a serial correlation correction."
+    }
+  ],
+  "6 Historical results across monitoring frequencies": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 2   Momentum policy and volatility performance at every declared monitoring frequency. Calendar month excess return Sharpe is used for every portfolio. All curves use five basis point costs. The extension is retrospective and uses consistent calendar lookbacks."
+    },
+    {
+      "type": "figure",
+      "name": "figure_09_monitoring.png",
+      "caption": "Figure 2   Momentum policy and volatility performance at every declared monitoring frequency. Calendar month excess return Sharpe is used for every portfolio. All curves use five basis point costs. The extension is retrospective and uses consistent calendar lookbacks."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 5   Momentum policy and volatility monitoring sensitivity"
+    },
+    {
+      "type": "table",
+      "caption": "Table 5   Momentum policy and volatility monitoring sensitivity",
+      "headers": [
+        "Sample",
+        "Monitoring",
+        "Scheduled Sharpe",
+        "Change Sharpe",
+        "Change CAGR"
+      ],
+      "rows": [
+        [
+          "Spot",
+          "Daily",
+          "0.697",
+          "0.649",
+          "7.7%"
+        ],
+        [
+          "Spot",
+          "Monthly",
+          "0.752",
+          "0.721",
+          "8.3%"
+        ],
+        [
+          "Spot",
+          "Quarterly",
+          "0.784",
+          "0.761",
+          "8.7%"
+        ],
+        [
+          "Spot",
+          "Six monthly",
+          "0.640",
+          "0.647",
+          "7.5%"
+        ],
+        [
+          "GLD",
+          "Daily",
+          "0.698",
+          "0.686",
+          "8.1%"
+        ],
+        [
+          "GLD",
+          "Monthly",
+          "0.700",
+          "0.712",
+          "8.6%"
+        ],
+        [
+          "GLD",
+          "Quarterly",
+          "0.783",
+          "0.798",
+          "8.8%"
+        ],
+        [
+          "GLD",
+          "Six monthly",
+          "0.830",
+          "0.778",
+          "9.2%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Change denotes trading only when the monitored signal state changes. The table reports every specified monitoring frequency rather than the best observed case. Different schedules alter exposure, turnover and the timing of information use. A higher Sharpe in one row does not isolate the economic cause of the difference or establish that the schedule will outperform in future observations."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Quarterly scheduled monitoring has higher point Sharpe than daily monitoring in both evaluations. Six monthly scheduled monitoring is more favourable in GLD than in spot. All sixteen paired intervals for the combined rule relative to buy and hold include zero. These patterns describe sensitivity rather than establish an optimal decision schedule."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The numerical appendix retains all component rules, the complete cost grid, daily Sharpe sensitivities and paired intervals. The calendar anchor change also affects signals. For example, new monthly scheduled GLD Sharpe is approximately 0.700 compared with 0.678 in the original convention. Frequency comparisons therefore use the new common definition throughout."
+    }
+  ],
+  "7 Returns over signal holding episodes": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 6   Completed active episodes for the momentum and policy rule with volatility sizing"
+    },
+    {
+      "type": "table",
+      "caption": "Table 6   Completed active episodes for the momentum and policy rule with volatility sizing",
+      "headers": [
+        "Sample",
+        "Monitoring",
+        "Episodes",
+        "Median days",
+        "Mean return",
+        "Excess wins"
+      ],
+      "rows": [
+        [
+          "Spot",
+          "Daily",
+          "255",
+          "6",
+          "0.4%",
+          "50.2%"
+        ],
+        [
+          "Spot",
+          "Monthly",
+          "65",
+          "33",
+          "1.8%",
+          "49.2%"
+        ],
+        [
+          "Spot",
+          "Quarterly",
+          "29",
+          "181",
+          "4.2%",
+          "62.1%"
+        ],
+        [
+          "Spot",
+          "Six monthly",
+          "21",
+          "184",
+          "4.1%",
+          "71.4%"
+        ],
+        [
+          "GLD",
+          "Daily",
+          "135",
+          "5",
+          "0.1%",
+          "45.2%"
+        ],
+        [
+          "GLD",
+          "Monthly",
+          "33",
+          "60",
+          "0.7%",
+          "45.5%"
+        ],
+        [
+          "GLD",
+          "Quarterly",
+          "16",
+          "137",
+          "1.6%",
+          "56.2%"
+        ],
+        [
+          "GLD",
+          "Six monthly",
+          "9",
+          "183",
+          "2.3%",
+          "66.7%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "An active episode begins with positive gold exposure. The displayed descriptive statistics exclude the first and final truncated episodes. Excess wins are the share of completed active portfolio episodes that outperform cash over the same dates. Mean return is the average cumulative net portfolio return per episode. It is not annualised, is not a return per dollar of gold exposure, and cannot be compared across schedules without considering the different durations."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The full ledger includes every cash episode and both endpoints. Multiplying one plus each episode return reconciles to the final portfolio wealth. Thus regrouping a fixed daily return path into signal episodes does not itself raise compound return. Only changing the trading policy, costs or exposure can change that path. Retaining daily marks also preserves losses that occur before the next signal change."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A trade lasting one week and another lasting one year are different risk exposures. Treating them as equally spaced observations and applying the usual monthly Sharpe annualisation would obscure this distinction. We report holding duration, cumulative return and excess win share for economic interpretation, while retaining the common calendar time Sharpe and daily drawdown for investment comparison."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The monitoring extension is descriptive. Numerous related comparisons and endogenous exit dates limit inference from an attractive average episode return. A prospective record after the rule is fixed is required to assess reliability beyond the historical record. Absence of decisive evidence for future superiority is not proof that future returns will be zero or negative."
+    }
+  ],
+  "8 Risk budgets and implementation sensitivity": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 3   Sharpe ratios across the four prespecified reference budgets. All plotted costs are five basis points. The complete zero, five and twenty basis point grid is retained in the numerical exports."
+    },
+    {
+      "type": "figure",
+      "name": "figure_07_risk_budgets.png",
+      "caption": "Figure 3   Sharpe ratios across the four prespecified reference budgets. All plotted costs are five basis points. The complete zero, five and twenty basis point grid is retained in the numerical exports."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 7   Primary sensitivity ranges across all twelve budget and cost cases"
+    },
+    {
+      "type": "table",
+      "caption": "Table 7   Primary sensitivity ranges across all twelve budget and cost cases",
+      "headers": [
+        "Strategy",
+        "Sharpe range",
+        "CAGR range",
+        "Baseline annual turnover"
+      ],
+      "rows": [
+        [
+          "Momentum and volatility sizing",
+          "0.619 to 0.700",
+          "6.7% to 10.5%",
+          "2.01"
+        ],
+        [
+          "Momentum policy and volatility",
+          "0.716 to 0.760",
+          "6.0% to 9.2%",
+          "1.43"
+        ],
+        [
+          "Ridge",
+          "0.493 to 0.529",
+          "6.2% to 8.5%",
+          "1.29"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A constant risk multiplier need not leave realised Sharpe unchanged. The full exposure cap, interest earned on cash, transaction costs and periods outside gold make the mapping nonlinear. The study therefore reports the entire grid. It does not select a historical best budget and then reinterpret that choice as a structural estimate of gold risk."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The strongest simple strategy is not substituted for the prespecified primary forecast comparison. The four family extension through September 2026 is also kept separate. This prevents a change in reserve coverage or a recent market episode from silently changing the sample behind a five family claim."
+    }
+  ],
+  "9 Short selling and benchmark alpha": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 8   Primary forecast strategies with a secondary short extension"
+    },
+    {
+      "type": "table",
+      "caption": "Table 8   Primary forecast strategies with a secondary short extension",
+      "headers": [
+        "Forecast",
+        "Long Sharpe",
+        "Long and short Sharpe",
+        "Short sessions",
+        "Annual short contribution"
+      ],
+      "rows": [
+        [
+          "Historical mean",
+          "0.592",
+          "0.517",
+          "8.9%",
+          "\u22120.9%"
+        ],
+        [
+          "Equal combination",
+          "0.589",
+          "0.525",
+          "7.7%",
+          "\u22120.8%"
+        ],
+        [
+          "Joint OLS",
+          "0.409",
+          "0.217",
+          "17.3%",
+          "\u22122.5%"
+        ],
+        [
+          "Ridge",
+          "0.524",
+          "0.406",
+          "11.1%",
+          "\u22121.5%"
+        ],
+        [
+          "Training selected",
+          "0.592",
+          "0.517",
+          "8.9%",
+          "\u22120.9%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A negative forecast opens a short position capped at fifty percent of portfolio capital. Long exposure follows the original positive forecast rule. The simulation assumes one percent annual borrow cost, restricted collateral equal to 102% of short notional earning no interest, and free cash earning the cash return. Negative free cash is financed at the cash return plus two percentage points. These are model assumptions rather than evidence that historical borrow was available at those terms."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The displayed forecast based short extensions reduce primary Sharpe relative to their long only versions. The direction forecast is weak, so expanding the action set does not create a reliable advantage. The result is conditional on these forecast models and costs. It does not establish that every gold short strategy must fail. Paired intervals and daily profit components are retained for review."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 9   Exploratory primary benchmark alpha"
+    },
+    {
+      "type": "table",
+      "caption": "Table 9   Exploratory primary benchmark alpha",
+      "headers": [
+        "Strategy",
+        "Gold alpha",
+        "Raw p",
+        "Gold market Treasury alpha",
+        "Raw p"
+      ],
+      "rows": [
+        [
+          "Momentum and volatility sizing",
+          "1.83%",
+          "0.165",
+          "1.75%",
+          "0.202"
+        ],
+        [
+          "Momentum policy and volatility",
+          "2.27%",
+          "0.046",
+          "2.26%",
+          "0.062"
+        ],
+        [
+          "Joint OLS",
+          "\u22122.20%",
+          "0.025",
+          "\u22122.34%",
+          "0.023"
+        ],
+        [
+          "Ridge",
+          "\u22120.90%",
+          "0.291",
+          "\u22120.81%",
+          "0.349"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The second attribution regression adds the French US market excess return and the IEF Treasury ETF excess return. It is a secondary extension from the research proposal, implemented after the primary results. These alpha p values are unadjusted and exploratory. The long history attribution window is shorter because IEF is unavailable for the early years. A favourable alpha relative to one constant beta model does not override weak return forecasts or the broader uncertainty about investment performance."
+    }
+  ],
+  "10 Data and information dates": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Primary spot prices are daily Refinitiv XAU= BID observations beginning in January 1975. This is a vendor spot quote series, not the LBMA PM fixing. The account did not have permission to retrieve that fixing. The independently archived public gold series provides a source sensitivity. Their overlapping monthly return correlation is 0.9897. Different quote definitions and observation times explain why the daily series are not treated as identical. GLD adjusted prices provide a separate investable ETF evaluation and embed the fund expenses reflected in its price."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Treasury yields come from the Federal Reserve H15 daily archive [22]. Effective funds rates are obtained from the same statistical release through DBnomics. Realised monthly cash returns come from the French data library [20]. These returns are used for excess return measurement and cash accounting. The primary momentum signal instead uses an observable yield accrual proxy, avoiding the assumption that a subsequently published monthly return file was available at its reference month end."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Official reserve quantities are the IMF world aggregate RAFAGOLDV_OZT, accessed through DBnomics [19]. The units are millions of fine troy ounces, converted to tonnes using 31.1034768. The snapshot ends in June 2025 and contains continuous monthly observations from January 1975. Its coverage and revisions need not match World Gold Council purchase estimates [21]. Physical holdings changes can reflect reporting and accounting changes. They are not identical to market purchases."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 4   Data availability and forecast evaluation windows. A sample boundary reflects data coverage or training length, not an assumed economic regime."
+    },
+    {
+      "type": "figure",
+      "name": "figure_01_timeline.png",
+      "caption": "Figure 4   Data availability and forecast evaluation windows. A sample boundary reflects data coverage or training length, not an assumed economic regime."
+    }
+  ],
+  "11 Predictor construction": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 10   Prespecified predictor definitions"
+    },
+    {
+      "type": "table",
+      "caption": "Table 10   Prespecified predictor definitions",
+      "headers": [
+        "Family",
+        "Measurement"
+      ],
+      "rows": [
+        [
+          "Momentum",
+          "Average six and twelve month cumulative gold return less matching compounded Treasury yield accrual proxies."
+        ],
+        [
+          "Volatility",
+          "Log annualised EWMA standard deviation of daily simple returns, with centre of mass sixty sessions."
+        ],
+        [
+          "Policy",
+          "Negative twenty Treasury session mean of the two year yield less effective funds rate, using observations at least one business day old."
+        ],
+        [
+          "Official reserves",
+          "Twelve month percentage change in global reported physical reserve gold with a three month reference lag."
+        ],
+        [
+          "Inflation",
+          "Six month change in annual headline unadjusted CPI inflation, using the latest computable value already released."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "At a signal month end, the momentum hurdle compounds an accrual based on the prior business day published three month Treasury constant maturity yield over calendar days. This is a cash carry proxy, not an actual Treasury total return index. The change from the motivating strategy is made to distinguish information availability from subsequent return accounting. The six and twelve month binary indicators also form the simple trading benchmark."
+    },
+    {
+      "type": "equation",
+      "text": "M(t) = 0.5 \u00d7 [I(Gold6(t) > Cash6(t)) + I(Gold12(t) > Cash12(t))]"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The risk estimate uses an exponentially weighted standard deviation with centre of mass sixty sessions, adjustment disabled and an unbiased variance correction. The annualisation factor is the square root of 252. At least sixty three observations are required. This estimate determines a sizing coefficient. It is also tested separately as a predictor of subsequent variance."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "CPI is the BLS CUUR0000SA0 unadjusted all items index. Publication dates for 393 reference months are reconstructed from the official archive links from January 1994 onward [18]. December 1995 was published on 1 February 1996. October 2025 headline CPI was not published. The series is not interpolated. If the newest release cannot support the full acceleration calculation, the last computable released value remains in the information set with its actual reference date. Before 1994, a conservative assumed two month publication lag is used only for the longer historical exercise."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Reference lags do not reconstruct revised vintages. The IMF reserve history is a later snapshot, and current CPI values can contain corrections, including the January to August 2000 correction. These limits remain even when all implemented date checks pass. The primary sample has verified CPI publication dates, not verified original vintage values for every input."
+    }
+  ],
+  "12 Relation to prior research": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Moskowitz, Ooi and Pedersen [1] document time series momentum across liquid futures markets. Their evidence motivates testing a persistent own return signal, but does not establish that an individual gold rule must remain profitable in every period. Our signal averages six and twelve month gold returns relative to a cash carry proxy. The tested instruments, exposure limits and financing conventions differ from a diversified futures strategy."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Moreira and Muir [2] examine portfolios managed using inverse variance. This paper uses inverse standard deviation to express a reference volatility budget. Those mappings are economically different. Reducing exposure when risk rises can change portfolio outcomes even when forecasts of return direction have little value. Volatility sizing without a return forecast is consequently an essential benchmark."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Baur, Dichtl, Drobetz and Wendt [3] investigate gold timing rules and the difficulty of drawing reliable conclusions after extensive strategy search. This motivates reporting the complete prespecified cost and risk budget grid rather than selecting the strongest historical Sharpe ratio. Confidence intervals in the present study remain conditional on the fitted historical return paths and do not eliminate the effects of prior research choices."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Yu [4] reports that inflation improves forecasts of gold futures excess returns in a study of macroeconomic information and global policy uncertainty. That result prevents treating inflation as uninformative by assumption. Our inflation variable is the six month change in annual unadjusted CPI inflation. The definition, gold instrument, sample, return transformation and information treatment differ from that study. A weak estimate here is evidence about this specification, not a refutation of every inflation related gold hypothesis."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Recent research also considers state dependence. Guerra and Zelpo [5] study how financial conditions affect the response of gold to geopolitical shocks. Their analysis concerns a different information set and economic mechanism. It nevertheless reinforces the need to examine stability rather than assume that one date divides gold history into two homogeneous regimes."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The historical mean benchmark follows the forecasting discipline emphasised by Welch and Goyal [6]. Newey and West [7] provide the dependence robust covariance framework used for regression inference. Holm [8] motivates familywise correction. Lakens [9] provides the distinction between lack of significance and evidence of practical equivalence. Forecast comparisons and variance loss choices follow Clark and West [10] and Patton [11], subject to the qualifications stated below."
+    }
+  ],
+  "13 Statistical inference and economic relevance": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The tests in this part evaluate the predictive interpretation of the preceding investment results. They do not redefine a profitable historical rule as unprofitable when a coefficient is imprecise. Nor does an attractive sample Sharpe establish a stable linear return forecast."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "For each family, we regress next calendar month gold excess return on an intercept and the month end predictor. The outcome is the simple gold return less realised Treasury bill return. The primary sample covers March 1994 through October 2025. Slopes are expressed per one standard deviation of the predictor measured in the first 120 complete training observations. This fixed scale makes an effect size interpretable without using the later evaluation sample to define its units."
+    },
+    {
+      "type": "equation",
+      "text": "Gold excess return(t+1) = a + b \u00d7 Predictor(t) + error(t+1)"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Primary tests use asymptotic normal inference with Newey and West covariance estimates and six monthly lags. Three and twelve lags are sensitivity specifications. Holm correction is applied across the five primary family hypotheses. A positive or negative coefficient outside the expected direction is retained. No variable is removed from the joint model because its full sample estimate is weak."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "For inflation and reserves, we additionally test whether the return effect is contained within a symmetric ten basis point monthly band per initial training standard deviation. This is a prespecified economic reference rather than a universal definition of insignificance. Ten monthly basis points correspond to approximately 1.2 percentage points under arithmetic annualisation, a potentially meaningful effect relative to modest trading frictions. Five and twenty basis point bands show sensitivity to that judgement."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The equivalence procedure uses two one sided normal tests with the same dependence robust standard error. The decision is corrected across the two families separately for each disclosed margin. Conventional 90% intervals illustrate unadjusted equivalence tests. A wide interval can overlap both zero and economically meaningful effects. It then supports neither a reliable directional claim nor a claim that the effect is small. The exports report approximate power at zero and the smallest symmetric bound compatible with the uncertainty estimate."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Variance forecasts are evaluated against the following month mean squared daily return, annualised by 252. The benchmark is the expanding historical average of that proxy. EWMA variance is the squared risk estimate available at the signal date. Both forecast and realised proxy use the same variance units. We compare mean squared variance loss and QLIKE, defined up to a forecast independent constant as log forecast variance plus realised variance divided by forecast variance. Proxy robustness depends on the relevant conditional unbiasedness assumptions [11]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Paired circular block resampling uses twelve month blocks and 2,000 draws. Regression tests, forecast loss comparisons and investment intervals answer different questions. None establishes causality. Asymptotic inference and bootstrap intervals can be unreliable under severe nonstationarity, small regime samples or measurement errors. These limitations motivate the separate stability analysis."
+    }
+  ],
+  "14 Individual predictor evidence": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 11   Individual next month return regressions"
+    },
+    {
+      "type": "table",
+      "caption": "Table 11   Individual next month return regressions",
+      "headers": [
+        "Predictor",
+        "Effect bp",
+        "HAC SE bp",
+        "Raw p",
+        "Holm p"
+      ],
+      "rows": [
+        [
+          "Momentum",
+          "21.73",
+          "16.50",
+          "0.188",
+          "0.779"
+        ],
+        [
+          "Volatility",
+          "31.84",
+          "22.43",
+          "0.156",
+          "0.779"
+        ],
+        [
+          "Policy",
+          "20.76",
+          "23.52",
+          "0.377",
+          "1.000"
+        ],
+        [
+          "Official reserves",
+          "\u221211.90",
+          "29.17",
+          "0.683",
+          "1.000"
+        ],
+        [
+          "Inflation",
+          "\u22122.97",
+          "8.22",
+          "0.717",
+          "1.000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The primary sample contains 380 monthly observations. Momentum, volatility and policy have positive point estimates. Official reserve accumulation and inflation have negative point estimates. All five corrected p values exceed 0.05. The results therefore do not establish stable linear monthly directional information in this sample. They do not establish that each effect is exactly zero or that a nonlinear relationship cannot exist."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 5   Coefficient uncertainty and economic equivalence. The left panel shows unadjusted 95% HAC intervals. The right panel shows 90% intervals, with ten basis points shaded blue and twenty basis points shaded gold. Formal equivalence decisions use corrected p values."
+    },
+    {
+      "type": "figure",
+      "name": "figure_02_effects_equivalence.png",
+      "caption": "Figure 5   Coefficient uncertainty and economic equivalence. The left panel shows unadjusted 95% HAC intervals. The right panel shows 90% intervals, with ten basis points shaded blue and twenty basis points shaded gold. Formal equivalence decisions use corrected p values."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Inflation has an estimated monthly effect of \u22122.97 basis points per initial training standard deviation. Its 90% interval runs from \u221216.49 to 10.54 basis points. The corrected equivalence p value at ten basis points is 0.393. The wider twenty basis point sensitivity supports equivalence, with corrected p value 0.038. Official reserves support equivalence at neither the primary nor the wider sensitivity margin. The appropriate primary conclusion for both families is limited precision, not proof of irrelevance."
+    }
+  ],
+  "15 Forecast combination and chronological validation": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We compare an expanding historical mean with five individual OLS forecasts and four combined models. The equal combination averages the five individual forecasts. Joint OLS includes all five predictors. Ridge includes the same information with an unpenalised intercept and a penalty on standardised slopes. The training selected combination averages only individual models passing a Holm corrected test within the current training window. If none passes, it returns the historical mean."
+    },
+    {
+      "type": "equation",
+      "text": "Ridge objective = sum of squared errors + \u03bb \u00d7 sum of squared standardised slopes"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Each forecast uses only outcomes observed by the current signal date. Estimation begins after 120 complete outcomes. The primary sample therefore produces 260 forecasts from March 2004 through October 2025. The long robustness sample produces 466 forecasts from January 1987. Actual GLD outcomes produce 130 forecasts from January 2015. These evaluation dates follow data coverage and training length, not a chosen economic regime."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Ridge penalties are 0.01, 0.1, 1, 10 and 100. Validation begins with sixty training observations and uses successive twelve month blocks. Every fold estimates its own location and scale parameters using its training observations. Within a validation block, the preceding fold training window remains fixed. The selected penalty is updated annually within the then available history. Validation outcomes never influence an earlier forecast."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Forecast R squared compares the model mean squared prediction error with the historical mean error over identical evaluation months. A negative value indicates deterioration. We use the Clark and West adjusted loss comparison for the historical mean against joint OLS, a valid nested linear comparison in this design [10]. Other combined model comparisons use paired centred block resampling of loss differences. Holm correction covers the four primary combined model comparisons."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "To assess incremental information, we reestimate joint OLS after omitting one family at a time. These omission checks do not select the primary model. Correlations and variance inflation factors describe dependence, while forecast omission losses measure whether a family contributes conditional predictive information. A weak univariate slope need not imply an unhelpful conditional predictor. Conversely, adding a weak family may increase estimation error."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A secondary four family extension excludes reserves and continues through September 2026. It uses the same historical start and estimation conventions. Because it changes the information set and available endpoint, it is reported separately from the five family common sample."
+    }
+  ],
+  "16 Forecast performance": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 12   Forecast R squared and corrected comparison p values"
+    },
+    {
+      "type": "table",
+      "caption": "Table 12   Forecast R squared and corrected comparison p values",
+      "headers": [
+        "Evaluation",
+        "Model",
+        "Forecast R squared",
+        "Holm p"
+      ],
+      "rows": [
+        [
+          "Primary spot",
+          "Equal combination",
+          "\u22120.30%",
+          "1.000"
+        ],
+        [
+          "Primary spot",
+          "Joint OLS",
+          "\u22122.94%",
+          "1.000"
+        ],
+        [
+          "Primary spot",
+          "Ridge",
+          "\u22121.52%",
+          "1.000"
+        ],
+        [
+          "Primary spot",
+          "Training selected",
+          "0.00%",
+          "1.000"
+        ],
+        [
+          "GLD",
+          "Equal combination",
+          "\u22120.20%",
+          "1.000"
+        ],
+        [
+          "GLD",
+          "Joint OLS",
+          "\u22122.54%",
+          "1.000"
+        ],
+        [
+          "GLD",
+          "Ridge",
+          "\u22121.11%",
+          "1.000"
+        ],
+        [
+          "GLD",
+          "Training selected",
+          "0.00%",
+          "1.000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The primary combined models do not outperform the historical mean. Ridge reduces the deterioration relative to joint OLS, but its forecast R squared remains negative. The training selected combination equals the mean throughout the primary evaluation because no family passes its corrected training test. This is a meaningful outcome of the prespecified selection rule, not a separate successful forecast."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 6   Cumulative reduction in squared forecast loss relative to the historical mean. Positive values indicate improvement. The two panels have different evaluation samples and should not be compared by their vertical totals."
+    },
+    {
+      "type": "figure",
+      "name": "figure_05_forecast_loss.png",
+      "caption": "Figure 6   Cumulative reduction in squared forecast loss relative to the historical mean. Positive values indicate improvement. The two panels have different evaluation samples and should not be compared by their vertical totals."
+    }
+  ],
+  "17 Dependence and variance forecasts": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 7   Pearson and Spearman dependence between the five predictors in the primary inference sample. These are predictor correlations rather than correlations between strategy returns."
+    },
+    {
+      "type": "figure",
+      "name": "figure_03_dependence.png",
+      "caption": "Figure 7   Pearson and Spearman dependence between the five predictors in the primary inference sample. These are predictor correlations rather than correlations between strategy returns."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The largest absolute off diagonal Pearson correlation is between momentum and volatility at 0.355. Variance inflation factors range from 1.04 to 1.20. Severe linear collinearity is therefore not the main explanation for the weak joint forecasts in this sample. Rolling correlations vary, which cautions against treating the full sample matrix as a permanent economic relationship. All pairwise rolling series and omission forecast results are retained in the numerical appendix."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 13   Variance forecast losses"
+    },
+    {
+      "type": "table",
+      "caption": "Table 13   Variance forecast losses",
+      "headers": [
+        "Evaluation",
+        "Loss",
+        "Constant",
+        "EWMA",
+        "Holm p"
+      ],
+      "rows": [
+        [
+          "Primary spot",
+          "MSE_variance",
+          "0.00093",
+          "0.00062",
+          "0.151"
+        ],
+        [
+          "Primary spot",
+          "QLIKE",
+          "\u22122.49681",
+          "\u22122.63235",
+          "0.151"
+        ],
+        [
+          "GLD",
+          "MSE_variance",
+          "0.00054",
+          "0.00033",
+          "0.021"
+        ],
+        [
+          "GLD",
+          "QLIKE",
+          "\u22122.73378",
+          "\u22122.87006",
+          "0.036"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "EWMA has lower primary point estimates of both variance losses, but the corrected evidence is not decisive. The ETF evaluation provides stronger variance evidence, with corrected p values of 0.021 for squared variance loss and 0.036 for QLIKE. This favourable secondary result is retained alongside the weaker primary evidence. QLIKE values can be negative because a forecast independent constant is omitted. Lower values are preferred. Variance prediction and profitable directional timing remain separate hypotheses. A favourable sizing result does not validate the return regressions, and a weak return coefficient does not invalidate a useful risk estimate."
+    }
+  ],
+  "18 Regime dates and structural stability": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "GLD inception explains why an ETF sample begins near 2005. It does not establish a change in the gold return generating process. We retain the full feasible history and assess historically motivated dates independently of trading Sharpe ratios. The candidate January 1983 follows the end of the Great Inflation in the Federal Reserve historical chronology [14]. December 2008 marks the transition to the effective lower bound [15]. January 2010 corresponds to the start of sustained annual official net buying [16]. March 2020 and March 2022 reflect emergency easing and the subsequent tightening cycle [17]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Each formal candidate comparison requires sixty observations on either side. The March 2022 candidate has only forty four later observations in the common sample and remains descriptive. At eligible dates, we test an intercept shift in returns, an intercept shift in log realised variance, and a shift in the intercept and all five coefficients of the predictive regression. Dependence robust Wald tests are corrected jointly across the twelve eligible date and specification comparisons."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table 14   Corrected fixed date stability p values"
+    },
+    {
+      "type": "table",
+      "caption": "Table 14   Corrected fixed date stability p values",
+      "headers": [
+        "First new month",
+        "Return mean",
+        "Log variance",
+        "Joint coefficients"
+      ],
+      "rows": [
+        [
+          "1983-01",
+          "1.000",
+          "0.00001",
+          "0.00004"
+        ],
+        [
+          "2008-12",
+          "1.000",
+          "1.00000",
+          "1.00000"
+        ],
+        [
+          "2010-01",
+          "1.000",
+          "1.00000",
+          "1.00000"
+        ],
+        [
+          "2020-03",
+          "0.791",
+          "1.00000",
+          "1.00000"
+        ],
+        [
+          "2022-03",
+          "Short later sample",
+          "Not tested",
+          "Not tested"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "January 1983 provides evidence of a variance shift and of coefficient differences at that specified date, while the return mean comparison is imprecise. The later dates do not reject stability after correction. This is not evidence that later economic events were irrelevant. These tests assess the specified unconditional partition and linear relationships over their available samples. The early comparison contains only seventy two prior observations and depends on the longer sample information assumptions."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We also estimate unknown dates by dynamic programming. One specification minimises the joint predictive regression residual sum of squares. Another segments the Gaussian mean and variance of monthly gold excess returns. A sixty month minimum segment and at most four breaks are imposed. BIC includes regression parameters and estimated date parameters. This implements descriptive least squares segmentation motivated by Bai and Perron [12], rather than importing their critical values into a different test."
+    }
+  ],
+  "19 Evidence from the unknown date search": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure 8   Descriptive gold risk regimes and the separate coefficient stability search. Dotted dates are the mean and variance BIC estimates. The price level is contextual and is not used for a predictive regression. The lower panel uses a search adjusted bootstrap threshold."
+    },
+    {
+      "type": "figure",
+      "name": "figure_04_regimes.png",
+      "caption": "Figure 8   Descriptive gold risk regimes and the separate coefficient stability search. Dotted dates are the mean and variance BIC estimates. The price level is contextual and is not used for a predictive regression. The lower panel uses a search adjusted bootstrap threshold."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Mean and variance segmentation selects March 1983 and September 1999. The joint coefficient specification selects no breaks under its BIC penalty. These results are compatible because a distributional risk change need not produce a sufficiently persistent change in a larger predictive model. The estimated dates are historical descriptions, not dates at which an investor could necessarily have identified a new regime."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The maximum joint coefficient Wald statistic is 24.56 in May 1984. A dependent wild bootstrap with 999 draws produces a search adjusted p value of 0.224. The multiplier persistence is twelve months and observed HAC studentisers are held fixed in the bootstrap. The quarterly search grid excludes the first and last fifteen percent of observations and requires sixty observations in each segment. It consequently does not cover the January 1983 candidate considered by the fixed date test."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The tests do not justify replacing the entire research design with one selected break year. We report the economically motivated partitions and the estimated risk regimes, retain the continuous main samples, and do not allow full sample break estimates to determine historical trading signals or training windows."
+    }
+  ],
+  "20 Interpretation and limitations": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The evidence does not support a universal ranking of the five narratives. For the chosen monthly linear specifications, directional evidence is weak after correction. Inflation is more precisely estimated than reported reserve accumulation. A wider twenty basis point margin supports a small inflation effect under the specified scaling, while the primary ten basis point statement remains inconclusive. The reserve estimate is too imprecise to establish practical irrelevance. Both conclusions depend on how the variables are measured."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Momentum is implemented both as a continuous return predictor and as a binary investment rule. Those are different tests. A threshold can change exposure without producing a large linear regression slope. Likewise, a volatility coefficient in a return regression is not a test of whether the risk estimate supports useful position sizing. These distinctions explain why a higher strategy Sharpe can coexist with weak individual coefficients and negative combined forecast R squared."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The regime evidence discourages imposing a 2005 or 2006 economic break solely because it appears in an educational backtest. The early 1980s have clearer support as a change in risk behaviour. A later descriptive date in 1999 also appears in mean and variance segmentation. The estimated date is not an independently specified causal explanation, and the coefficient search does not establish one universal predictive break. These conclusions remain conditional on segment length, penalty, uncertainty treatment and the available reconstructed data."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The most consequential data limitation is the absence of a complete historical reserve vintage archive. Delaying a revised value does not guarantee that the same value was public at the simulated date. Reports may be late, backfilled or reclassified. The aggregate also measures reported quantities, not unreported official purchases or changes in investment demand. CPI publication dates are observed only from 1994 onward, while the long sample uses a conservative assumption. Current unadjusted CPI values retain the possibility of corrections."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Price definitions and trading implementation also matter. Indicative spot BID observations are not historical executable fills, and the spot tests exclude a vehicle specific holding fee. The public spot source has different timing conventions. GLD covers a shorter history and is not available in early regimes. Monthly cash interpolation is a return accounting approximation. Short borrowing, collateral and financing terms are assumed rather than recovered from a historical securities lending archive."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The evaluation contains 260 primary forecasts and 130 GLD forecasts. Monthly tail measures rely on relatively few observations. The bootstrap is conditional on observed fitted paths and a twelve month dependence convention. Its intervals do not remove the effects of research selection or severe structural change. The unknown break test uses a fixed studentiser bootstrap and should be read as an exploratory stability diagnostic. The study does not claim exact replication of published Bai and Perron critical values."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The revised ordering begins with the investment evidence, but retains the unfavourable ETF comparison, the confidence intervals and all primary predictor tests. The monitoring extension was requested after outcomes were known. It examines reasonable alternative decision schedules and does not supply a new independent validation sample. We distinguish historical performance, sampling uncertainty and unknown future performance throughout."
+    }
+  ],
+  "21 Conclusion": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The momentum and policy rule with volatility sizing exhibits an attractive historical balance of Sharpe ratio and drawdown in the primary spot evaluation, while sacrificing compound return. This result is economically relevant and merits transparent documentation. The advantage is not reproduced in the separate GLD evaluation, and the paired primary Sharpe interval includes zero. The historical record therefore does not establish dependable future superiority."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Combining the five information families does not improve the original monthly forecasts over the historical mean. Matched one, three and six month regressions also yield no corrected primary discovery. Two older sample momentum phases are favourable in nonoverlapping checks, while the primary six month momentum bootstrap p value is 0.118. These findings concern different samples and inference methods. Monitoring and holding episode results do not create a prospective test."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The regime analysis supports separating data availability from economic change. An ETF inception date is useful for an investable validation sample. It is insufficient evidence of a change in gold economics. Historical events and formal stability diagnostics instead provide a transparent set of comparisons. The long history is retained, and estimated full sample dates do not enter the trading model."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A useful next study would recover original reserve vintages, reconstruct material CPI corrections, verify source release timestamps for the earlier period, and maintain a prospective record after the specification is frozen. Additional nonlinear or state dependent models would require a new dated analysis plan and a clear economic mechanism. Greater mathematical complexity is not warranted solely by disappointing linear results."
+    }
+  ],
+  "Research transparency": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The accompanying files retain source manifests, the frozen protocol, observation dates, code, numerical exports and figure mappings. Credentials and raw licensed observations are excluded from the proposed public package. Earlier manuscripts remain archived and the original protocol is unchanged. Dated addenda record monitoring, subperiod and horizon extensions. Version 2.5 adds verified three and six month implied volatility tests in Appendix G. These retrospective extensions follow earlier observed results and do not replace the original tests or strategy returns. The manuscript has not been submitted or published."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "OpenAI Codex assisted with source discovery, data preparation, statistical code and drafting. No artificial intelligence system is listed as an author. Responsibility for verification, interpretation and any submitted version rests with the human authors. Author names and affiliations must be supplied and checked before submission."
+    }
+  ],
+  "Replication files": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The numerical appendix supplies predictor and equivalence tests, forecast comparisons, variance losses, regime diagnostics, trading summaries, attribution and paired intervals. Monitoring, subperiod and horizon results are supplied separately. Forecast files retain the last training outcome date. Daily ledgers permit independent accounting checks. Verification receipts identify the files reviewed."
+    }
+  ],
+  "Appendix A Additional dependence evidence": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure A1   Selected sixty month predictor correlations. All ten pairwise series are included in the numerical exports. These changing relationships are descriptive and do not determine historical model selection."
+    },
+    {
+      "type": "figure",
+      "name": "figure_08_rolling_dependence.png",
+      "caption": "Figure A1   Selected sixty month predictor correlations. All ten pairwise series are included in the numerical exports. These changing relationships are descriptive and do not determine historical model selection."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table A1   Corrected primary coefficient p values by covariance lag"
+    },
+    {
+      "type": "table",
+      "caption": "Table A1   Corrected primary coefficient p values by covariance lag",
+      "headers": [
+        "Predictor",
+        "HAC 3",
+        "HAC 6",
+        "HAC 12"
+      ],
+      "rows": [
+        [
+          "Momentum",
+          "0.909",
+          "0.779",
+          "0.783"
+        ],
+        [
+          "Volatility",
+          "0.909",
+          "0.779",
+          "0.726"
+        ],
+        [
+          "Policy",
+          "1.000",
+          "1.000",
+          "1.000"
+        ],
+        [
+          "Official reserves",
+          "1.000",
+          "1.000",
+          "1.000"
+        ],
+        [
+          "Inflation",
+          "1.000",
+          "1.000",
+          "1.000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Covariance sensitivities change uncertainty rather than the slope estimates. The full long history, public price sensitivity and ETF inference tables are provided as separate numerical exports. Their p values do not substitute for the declared primary family tests."
+    }
+  ],
+  "Appendix B Separating direction from volatility sizing": [
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table B1   Monthly monitoring component comparisons"
+    },
+    {
+      "type": "table",
+      "caption": "Table B1   Monthly monitoring component comparisons",
+      "headers": [
+        "Sample",
+        "Allocation rule",
+        "CAGR",
+        "Sharpe",
+        "Drawdown"
+      ],
+      "rows": [
+        [
+          "Spot",
+          "Momentum without sizing",
+          "9.3%",
+          "0.615",
+          "\u221227.7%"
+        ],
+        [
+          "Spot",
+          "Policy without sizing",
+          "6.6%",
+          "0.641",
+          "\u221215.0%"
+        ],
+        [
+          "Spot",
+          "Momentum and policy without sizing",
+          "8.1%",
+          "0.712",
+          "\u221217.0%"
+        ],
+        [
+          "Spot",
+          "Volatility sizing only",
+          "10.9%",
+          "0.669",
+          "\u221241.5%"
+        ],
+        [
+          "Spot",
+          "Momentum and volatility sizing",
+          "9.7%",
+          "0.687",
+          "\u221227.0%"
+        ],
+        [
+          "Spot",
+          "Policy and volatility sizing",
+          "6.4%",
+          "0.657",
+          "\u221212.5%"
+        ],
+        [
+          "Spot",
+          "Momentum policy and volatility",
+          "8.3%",
+          "0.752",
+          "\u221217.1%"
+        ],
+        [
+          "GLD",
+          "Momentum without sizing",
+          "7.5%",
+          "0.532",
+          "\u221228.6%"
+        ],
+        [
+          "GLD",
+          "Policy without sizing",
+          "9.4%",
+          "0.851",
+          "\u221212.5%"
+        ],
+        [
+          "GLD",
+          "Momentum and policy without sizing",
+          "8.5%",
+          "0.729",
+          "\u221217.6%"
+        ],
+        [
+          "GLD",
+          "Volatility sizing only",
+          "10.9%",
+          "0.685",
+          "\u221221.0%"
+        ],
+        [
+          "GLD",
+          "Momentum and volatility sizing",
+          "7.8%",
+          "0.567",
+          "\u221227.9%"
+        ],
+        [
+          "GLD",
+          "Policy and volatility sizing",
+          "9.0%",
+          "0.835",
+          "\u221212.5%"
+        ],
+        [
+          "GLD",
+          "Momentum policy and volatility",
+          "8.3%",
+          "0.700",
+          "\u221217.7%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "All rows use the same calendar endpoint convention, dates and five basis point trading costs. Without sizing, the gold weight is M, F or their average. With sizing, that score is multiplied by the sixteen percent budget divided by estimated volatility, capped at one. Volatility sizing alone contains no directional signal. These contrasts describe the contribution of the allocation mappings without conditioning on a successful return regression."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The full numerical export retains every monitoring frequency and both execution policies. Results here use the newly defined calendar lookbacks, so they do not overwrite the original benchmark tables. No component or frequency is selected as the primary model after observing its performance."
+    }
+  ],
+  "Appendix C Performance across historical subperiods": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "These partitions use the original continuous monthly strategies at a sixteen percent budget and five basis point costs. Positions carry across boundaries without artificial reentry or liquidation. Drawdown resets within each block. The last block ends in October 2025."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table C1   Primary spot subperiod performance"
+    },
+    {
+      "type": "table",
+      "caption": "Table C1   Primary spot subperiod performance",
+      "headers": [
+        "Period",
+        "Hold Sharpe",
+        "Momentum volatility Sharpe",
+        "All three Sharpe",
+        "All three CAGR",
+        "All three drawdown"
+      ],
+      "rows": [
+        [
+          "2004-03 to 2008-12",
+          "0.796",
+          "0.919",
+          "0.902",
+          "12.3%",
+          "\u221212.2%"
+        ],
+        [
+          "2009 to 2014",
+          "0.356",
+          "0.644",
+          "0.668",
+          "4.7%",
+          "\u221212.3%"
+        ],
+        [
+          "2015 to 2019",
+          "0.360",
+          "0.260",
+          "0.255",
+          "2.6%",
+          "\u22129.4%"
+        ],
+        [
+          "2020 to 2025",
+          "1.033",
+          "0.828",
+          "1.015",
+          "14.1%",
+          "\u221217.1%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table C2   GLD subperiod performance"
+    },
+    {
+      "type": "table",
+      "caption": "Table C2   GLD subperiod performance",
+      "headers": [
+        "Period",
+        "Hold Sharpe",
+        "Momentum volatility Sharpe",
+        "All three Sharpe",
+        "All three CAGR",
+        "All three drawdown"
+      ],
+      "rows": [
+        [
+          "2015 to 2019",
+          "0.322",
+          "0.216",
+          "0.215",
+          "2.3%",
+          "\u221210.0%"
+        ],
+        [
+          "2020 to 2025",
+          "1.001",
+          "0.771",
+          "0.968",
+          "13.4%",
+          "\u221217.7%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table C3   Long spot subperiod performance"
+    },
+    {
+      "type": "table",
+      "caption": "Table C3   Long spot subperiod performance",
+      "headers": [
+        "Period",
+        "Hold Sharpe",
+        "Momentum volatility Sharpe",
+        "All three Sharpe",
+        "All three CAGR",
+        "All three drawdown"
+      ],
+      "rows": [
+        [
+          "1987 to 1999",
+          "\u22120.569",
+          "\u22120.295",
+          "\u22120.197",
+          "4.1%",
+          "\u22128.7%"
+        ],
+        [
+          "2000 to 2008",
+          "0.657",
+          "0.763",
+          "0.631",
+          "8.3%",
+          "\u221212.2%"
+        ],
+        [
+          "2009 to 2014",
+          "0.356",
+          "0.644",
+          "0.668",
+          "4.7%",
+          "\u221212.3%"
+        ],
+        [
+          "2015 to 2019",
+          "0.360",
+          "0.260",
+          "0.255",
+          "2.6%",
+          "\u22129.4%"
+        ],
+        [
+          "2020 to 2025",
+          "1.033",
+          "0.828",
+          "1.015",
+          "14.1%",
+          "\u221217.1%"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "All three means momentum policy and volatility sizing. Momentum volatility excludes policy. The primary spot rule exceeds buy and hold Sharpe in 2004 to 2008 and 2009 to 2014, but falls below it in 2015 to 2019 and 2020 to October 2025. The favourable aggregate result is therefore not uniform through time."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "These retrospective calendar partitions reflect the financial crisis, ETF evaluation start and pandemic era. The long history adds a calendar 2000 boundary. They are not estimated causal regimes, Sharpe optimised dates or independent research holdouts. Month counts and volatility only results remain in the numerical export."
+    }
+  ],
+  "Appendix D Return forecasts over longer horizons": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "This dated retrospective extension asks whether the five existing information families predict cumulative gold excess returns over one, three and six months. It changes the forecast horizon rather than the six and twelve month momentum lookbacks or the monitoring schedule. Gold and cash returns are compounded separately over the same future months, then subtracted. Monthly excess returns are not themselves compounded."
+    },
+    {
+      "type": "equation",
+      "text": "Forward excess return = compounded gold return \u2212 compounded cash return"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The primary comparison uses 375 identical signal dates from February 1994 through April 2025. Every six month target is observed by October 2025. The corresponding one month and three month targets end earlier. Scaling uses the initial 120 observations and reconciles to the original predictor scales. The new one month comparison has fewer observations and a different covariance lag from the original 380 observation HAC6 test, which remains unchanged."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table D1   Matched primary return tests with HAC12 uncertainty"
+    },
+    {
+      "type": "table",
+      "caption": "Table D1   Matched primary return tests with HAC12 uncertainty",
+      "headers": [
+        "Predictor",
+        "1m p",
+        "1m adj",
+        "3m p",
+        "3m adj",
+        "6m p",
+        "6m adj"
+      ],
+      "rows": [
+        [
+          "Momentum",
+          "0.3029",
+          "1.0000",
+          "0.1472",
+          "1.0000",
+          "0.0469",
+          "0.7029"
+        ],
+        [
+          "Volatility",
+          "0.1706",
+          "1.0000",
+          "0.0600",
+          "0.8398",
+          "0.1358",
+          "1.0000"
+        ],
+        [
+          "Policy",
+          "0.5548",
+          "1.0000",
+          "0.3474",
+          "1.0000",
+          "0.2529",
+          "1.0000"
+        ],
+        [
+          "Official reserves",
+          "0.6112",
+          "1.0000",
+          "0.4531",
+          "1.0000",
+          "0.5907",
+          "1.0000"
+        ],
+        [
+          "Inflation",
+          "0.7251",
+          "1.0000",
+          "0.9286",
+          "1.0000",
+          "0.9155",
+          "1.0000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Adjusted values use Holm correction across all fifteen factor and horizon tests. Six month momentum has raw p equal to 0.0469 and adjusted p equal to 0.7029. Its positive estimated cumulative effect is approximately 1.73 percentage points per initial training standard deviation. No primary factor and horizon combination passes the corrected five percent threshold. These are predictive associations rather than tests of causation or future trading profits."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure D1   Cumulative primary return effects per initial predictor standard deviation. Bars show unadjusted 95% HAC12 intervals. Horizons cover different holding periods and panel scales vary. Formal comparisons use the corrected p values in Table D1."
+    },
+    {
+      "type": "figure",
+      "name": "figure_10_horizon.png",
+      "caption": "Figure D1   Cumulative primary return effects per initial predictor standard deviation. Bars show unadjusted 95% HAC12 intervals. Horizons cover different holding periods and panel scales vary. Formal comparisons use the corrected p values in Table D1."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "HAC6 and HAC24 sensitivities are exported. Persistent predictors can still distort inference [24,25]."
+    }
+  ],
+  "Appendix D Bootstrap and nonoverlapping checks": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The block sensitivity uses 4,999 circular resamples of twenty four consecutive signal rows. Predictor and outcome pairs are resampled together. Each draw reestimates the slope and HAC12 standard error, and the studentized statistic is centred at the observed slope. Common draws are used across factors and horizons. Holm correction again covers fifteen tests within each sample. These are stationary block approximations, not an exact correction for persistent or endogenous predictors."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table D2   Primary block bootstrap return tests"
+    },
+    {
+      "type": "table",
+      "caption": "Table D2   Primary block bootstrap return tests",
+      "headers": [
+        "Predictor",
+        "3m p",
+        "3m adjusted",
+        "6m p",
+        "6m adjusted"
+      ],
+      "rows": [
+        [
+          "Momentum",
+          "0.1974",
+          "1.0000",
+          "0.1180",
+          "1.0000"
+        ],
+        [
+          "Volatility",
+          "0.0984",
+          "1.0000",
+          "0.2588",
+          "1.0000"
+        ],
+        [
+          "Policy",
+          "0.3794",
+          "1.0000",
+          "0.3138",
+          "1.0000"
+        ],
+        [
+          "Official reserves",
+          "0.4658",
+          "1.0000",
+          "0.6310",
+          "1.0000"
+        ],
+        [
+          "Inflation",
+          "0.9340",
+          "1.0000",
+          "0.9164",
+          "1.0000"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Six month primary momentum has bootstrap p equal to 0.1180 before correction. Its raw HAC p ranges from 0.0239 with six lags to 0.0697 with twenty four lags. No disclosed lag produces a corrected primary discovery. The matched GLD sample contains 245 signal dates and the long spot sample 581. Neither produces a corrected HAC12 discovery across the fifteen tests. Long sample six month momentum has raw bootstrap p equal to 0.0242 and adjusted p equal to 0.3630. These secondary results are retained without replacing the primary sample."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A separate check uses every third or sixth signal so that outcomes within a phase do not overlap. All starting phases are reported, with HAC3 uncertainty and Holm correction across fifty phase tests per sample. The long sample contains favourable six month momentum evidence in two calendar phases, shown below. These phases share much of the same history and are not independent replications."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table D3   Long sample six month momentum by nonoverlapping start phase"
+    },
+    {
+      "type": "table",
+      "caption": "Table D3   Long sample six month momentum by nonoverlapping start phase",
+      "headers": [
+        "Signal months",
+        "Observations",
+        "Raw p",
+        "Adjusted p"
+      ],
+      "rows": [
+        [
+          "December and June",
+          "97",
+          "0.0272",
+          "1.0000"
+        ],
+        [
+          "January and July",
+          "97",
+          "0.2280",
+          "1.0000"
+        ],
+        [
+          "February and August",
+          "97",
+          "0.0921",
+          "1.0000"
+        ],
+        [
+          "March and September",
+          "97",
+          "0.0003",
+          "0.0169"
+        ],
+        [
+          "April and October",
+          "97",
+          "0.0001",
+          "0.0065"
+        ],
+        [
+          "May and November",
+          "96",
+          "0.0015",
+          "0.0705"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "March and September starts and April and October starts pass the secondary phase correction. No primary or GLD phase test passes its corresponding correction. Primary six month phases contain only 62 or 63 outcomes and GLD phases 40 or 41. Changing the phase, sample or inference method can therefore change the apparent evidence. Older momentum evidence merits further study, while a robust improvement in the primary matched horizon tests remains unestablished."
+    }
+  ],
+  "Appendix E Options implied volatility and gold returns": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "GVZ measures annualised thirty day implied volatility from GLD option prices [26,27,28]. It concerns the magnitude of anticipated fluctuations rather than an expected price direction. We test whether the log of GVZ divided by one hundred predicts subsequent cumulative returns above cash at three and six months. These return horizons do not turn GVZ into a ninety or one hundred eighty day implied volatility measure."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "GLD is the primary asset for this extension because its options determine GVZ. Spot gold is secondary. We use 201 shared signal dates from August 2008 through April 2025, retaining the existing October 2025 outcome cutoff. Earlier values preceding the live index launch on 1 August 2008 are excluded. The latest nonmissing GVZ quote must strictly precede the gold signal date and be no more than five calendar days old. This conservative daily lag avoids relying on matching market closing clocks. The archived FRED series supplies the observations [26]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Gold and cash returns are compounded separately as in Appendix D. An intercept and the log implied volatility level enter each regression. Scaling uses the first 120 eligible observations. Two sided HAC12 inference is primary, with HAC6 and HAC24 sensitivities retained. Holm correction covers the two requested GVZ horizon tests within GLD. The same correction is shown separately for spot. This narrow family was specified before fitting this extension and does not account for the full adaptive research history."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table E1   GVZ level and subsequent cumulative returns above cash"
+    },
+    {
+      "type": "table",
+      "caption": "Table E1   GVZ level and subsequent cumulative returns above cash",
+      "headers": [
+        "Asset",
+        "Months",
+        "Raw p",
+        "Holm p",
+        "Block raw p"
+      ],
+      "rows": [
+        [
+          "GLD primary",
+          "3",
+          "0.2836",
+          "0.5672",
+          "0.2652"
+        ],
+        [
+          "GLD primary",
+          "6",
+          "0.5166",
+          "0.5672",
+          "0.5780"
+        ],
+        [
+          "Spot secondary",
+          "3",
+          "0.2770",
+          "0.5540",
+          "0.2570"
+        ],
+        [
+          "Spot secondary",
+          "6",
+          "0.5138",
+          "0.5540",
+          "0.5742"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Neither requested GLD test passes even the unadjusted five percent threshold. The estimated effects are approximately 0.85 cumulative percentage points per initial predictor standard deviation at both horizons, with intervals spanning zero. The studentized block test uses 4,999 paired circular resamples of twenty four consecutive signal rows and reestimates HAC12 standard errors. Its raw p values are 0.2652 and 0.5780. Spot conclusions are similar. Dependence robust inference does not eliminate all concerns from persistent predictors or overlapping outcomes."
+    }
+  ],
+  "Appendix E Matched historical volatility comparisons": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The historical comparison uses the original daily EWMA standard deviation with centre of mass sixty sessions and square root 252 annualisation. It is sampled as of the same prior reference date as GVZ. Both predictors use exactly the same eligible outcomes. The correlation between their log levels is 0.905 in GLD. Conditional estimates therefore measure a small remaining component of implied volatility and have wider intervals."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table E2   GLD comparison tests on identical signal dates"
+    },
+    {
+      "type": "table",
+      "caption": "Table E2   GLD comparison tests on identical signal dates",
+      "headers": [
+        "Predictor specification",
+        "Months",
+        "Raw p",
+        "Holm p"
+      ],
+      "rows": [
+        [
+          "Historical alone",
+          "3",
+          "0.3506",
+          "1.0000"
+        ],
+        [
+          "Historical alone",
+          "6",
+          "0.7895",
+          "1.0000"
+        ],
+        [
+          "GVZ controlling for historical",
+          "3",
+          "0.5206",
+          "1.0000"
+        ],
+        [
+          "GVZ controlling for historical",
+          "6",
+          "0.2219",
+          "0.8874"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The four comparison hypotheses form a separate secondary Holm family. Neither historical volatility alone nor the GVZ slope conditional on historical volatility establishes return predictability. All spot comparison estimates and bootstrap results are retained in the numerical exports."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure E1   GLD cumulative return effects per initial predictor standard deviation. Bars show unadjusted 95% HAC12 intervals. Conditional estimates refit both predictors. All panels use 201 shared signal dates."
+    },
+    {
+      "type": "figure",
+      "name": "figure_11_implied_volatility.png",
+      "caption": "Figure E1   GLD cumulative return effects per initial predictor standard deviation. Bars show unadjusted 95% HAC12 intervals. Conditional estimates refit both predictors. All panels use 201 shared signal dates."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Every nonoverlapping start phase is also retained for GVZ alone, with HAC3 inference and Holm correction across nine phase tests per asset. Three month phases contain 67 observations and six month phases contain 33 or 34. No phase passes the corrected threshold in either asset. These checks do not establish zero effect. They also do not test GVZ as a forecast of future variance, a portfolio sizing input, an options trading strategy or a nonlinear signal. Such claims require distinct evaluations."
+    }
+  ],
+  "Appendix F One month GVZ and joint horizon tests": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "This retrospective extension first matches thirty day GVZ approximately to the next calendar month return above cash. The comparison preserves the 201 signal dates used in Appendix E. Gold and cash are compounded separately. A second calculation uses all 206 eligible one month signals from August 2008 through September 2025. A calendar month and thirty days are close, but not exactly equal."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table F1   GVZ and next calendar month returns above cash"
+    },
+    {
+      "type": "table",
+      "caption": "Table F1   GVZ and next calendar month returns above cash",
+      "headers": [
+        "Asset",
+        "Raw p",
+        "Holm p",
+        "Block raw p",
+        "Full 206 raw p"
+      ],
+      "rows": [
+        [
+          "GLD primary",
+          "0.7683",
+          "1.0000",
+          "0.7076",
+          "0.7952"
+        ],
+        [
+          "Spot secondary",
+          "0.7936",
+          "1.0000",
+          "0.7372",
+          "0.8203"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The expanded matched GVZ family now contains one, three and six month tests. Its Holm correction therefore differs from the earlier two test family preserved in Appendix E. Neither one month test is significant before adjustment. The matched GLD effect is approximately 0.085 percentage points per initial predictor standard deviation. HAC6 and HAC24 sensitivities and the studentized block tests also remain weak."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "We then regress cumulative three, six and twelve month returns above cash on momentum and volatility, adding policy in the larger model. Momentum and policy keep their original continuous definitions. Volatility is either log GVZ or log historical EWMA. The 195 common signal dates run from August 2008 through October 2024, so every twelve month outcome is observed by October 2025. Both risk variables use the same earlier quote reference dates. Initial 120 observation scaling is fixed. These are descriptive predictive regressions rather than new traded portfolios."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table F2   Joint GLD predictor tests with HAC12 covariance"
+    },
+    {
+      "type": "table",
+      "caption": "Table F2   Joint GLD predictor tests with HAC12 covariance",
+      "headers": [
+        "Volatility",
+        "Predictor set",
+        "3m raw p",
+        "6m raw p",
+        "12m raw p"
+      ],
+      "rows": [
+        [
+          "GVZ",
+          "Momentum volatility",
+          "0.4753",
+          "0.4843",
+          "0.1745"
+        ],
+        [
+          "GVZ",
+          "Momentum volatility policy",
+          "0.5134",
+          "0.4981",
+          "0.2677"
+        ],
+        [
+          "Historical",
+          "Momentum volatility",
+          "0.6017",
+          "0.5181",
+          "0.1749"
+        ],
+        [
+          "Historical",
+          "Momentum volatility policy",
+          "0.6678",
+          "0.5967",
+          "0.2833"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The joint Wald null sets all two or three nonintercept slopes to zero. It does not average individual p values. Holm correction covers all twelve joint comparisons within asset, including both volatility definitions. Every primary adjusted value equals one. HAC24 and HAC36 sensitivities and 4,999 studentized circular block tests are retained. Spot results are similar. GVZ remains a thirty day input in these joint models and is not relabelled as longer tenor implied volatility."
+    }
+  ],
+  "Appendix F Incremental information and short phase samples": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "A joint result alone cannot identify which predictor contributes. We separately test whether volatility adds to momentum and whether policy adds to momentum plus volatility. These twelve additions form a separate Holm family within asset. All primary adjusted values equal one."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table F3   GLD conditional additions with HAC12 covariance"
+    },
+    {
+      "type": "table",
+      "caption": "Table F3   GLD conditional additions with HAC12 covariance",
+      "headers": [
+        "Volatility",
+        "Addition",
+        "3m raw p",
+        "6m raw p",
+        "12m raw p"
+      ],
+      "rows": [
+        [
+          "GVZ",
+          "Add volatility",
+          "0.2665",
+          "0.6360",
+          "0.7280"
+        ],
+        [
+          "GVZ",
+          "Add policy",
+          "0.5801",
+          "0.5046",
+          "0.4224"
+        ],
+        [
+          "Historical",
+          "Add volatility",
+          "0.3795",
+          "0.9088",
+          "0.8635"
+        ],
+        [
+          "Historical",
+          "Add policy",
+          "0.6575",
+          "0.5630",
+          "0.4666"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "All nonoverlapping start phases are reported, with HAC3 inference and correction across 84 phase comparisons per asset. Thirteen GLD and fourteen spot phase tests pass the original asymptotic correction. Every such result uses twelve month returns and only sixteen observations. The phases share the same history and are not independent replications."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table F4   Minimum corrected phase p across each complete diagnostic family"
+    },
+    {
+      "type": "table",
+      "caption": "Table F4   Minimum corrected phase p across each complete diagnostic family",
+      "headers": [
+        "Asset",
+        "HAC chi square",
+        "Adjusted HAC F",
+        "Classical F",
+        "HC3 F"
+      ],
+      "rows": [
+        [
+          "GLD",
+          "0.000064",
+          "0.113990",
+          "1.000000",
+          "0.978961"
+        ],
+        [
+          "Spot",
+          "0.000015",
+          "0.076069",
+          "1.000000",
+          "0.851357"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The alternative calibrations were added after observing the small phase p values and are explicitly post hoc. Adjusted HAC F applies the n divided by n minus k covariance correction and an F reference with q and n minus k degrees of freedom. Here q counts slopes and k includes the intercept. Classical F assumes independent Gaussian errors. HC3 allows heteroskedasticity but does not correct serial dependence. No phase passes correction under these alternatives. This sensitivity prevents treating the original tiny asymptotic values as reliable confirmation, but does not prove absence of a relationship."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Longer maturity implied volatility data exist. LSEG documents a three month gold series and historical MID_PRICE retrieval [29]. IVolatility offers historical ninety and one hundred eighty day IV indices [30]. These data had not been obtained when Appendix F was calculated. Appendix G subsequently adds verified three and six month LSEG histories with dated return and cash endpoints. Contractual expiry clocks and settlement conventions remain a separate limitation. Rescaling or averaging GVZ does not create longer tenor option information."
+    }
+  ],
+  "Appendix G Matching gold option tenors to return horizons": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "This retrospective extension uses actual three and six month gold implied volatility histories. Workspace metadata identifies XAU3MO=R as a Gold US Dollar three month ATM option and XAU6MO=R as the corresponding six month instrument. Both are LSEG calculated series. Historical MID_PRICE is retrieved through the documented data interface [29]. These ATM measures differ in construction and underlying from the GLD option strip used by GVZ. Source descriptions and retrieval hashes are retained in tenor_source_audit.json."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Both histories contain 4,765 observations from 27 July 2007 through 31 October 2025. A separate request from January 1990 through 26 July 2007 returned no observations. The daily archive has one business date gap on 2 March 2010. On 27 to 29 December 2021, both tenors and their bid and ask fields show an approximately hundredfold scale discontinuity. These three source dates are treated as missing before fitting. No rescaling or interpolation is applied. None enters a selected monthly signal, so the exclusion removes no return observation."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Spot gold is primary because the option series refer to gold in US dollars. GLD is secondary. Both use 214 shared monthly signal dates from July 2007 through April 2025. The latest joint valid quote must strictly precede the gold signal date and be no more than five calendar days old. The observed maximum age is three days. This lag avoids assuming matching quote clocks, but a dated current provider history does not prove that the same values were originally published without revision."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The primary outcome begins at the final observed gold close of the signal month and ends three or six calendar months after that date, using the last observed close on or before the scheduled endpoint. An endpoint beyond October 2025 is rejected. Thus three month IV predicts a three month return and six month IV predicts a six month return. Weekends can move the observed exit earlier. Contractual expiry timestamps, settlement lags and option holiday calendars are not reconstructed, so this is calendar tenor alignment rather than exact contractual expiry matching."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Gold and cash are compounded separately over identical observed entry and exit dates. Monthly French Treasury bill returns are distributed geometrically across the complete observed price sessions in each month. This exactly reconciles whole month cash returns but is an intramonth accounting approximation. The predictor is log annualised implied volatility in decimal units, scaled using the initial 120 eligible observations. Two sided HAC12 tests are primary and Holm correction covers the two matching tenor hypotheses. This local correction does not cover the full adaptive research history."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table G1   Matching tenor primary spot return tests"
+    },
+    {
+      "type": "table",
+      "caption": "Table G1   Matching tenor primary spot return tests",
+      "headers": [
+        "Tenor and return",
+        "Effect pp",
+        "95% interval pp",
+        "Raw p",
+        "Holm p",
+        "Block raw p"
+      ],
+      "rows": [
+        [
+          "3 months",
+          "0.459",
+          "\u22120.73 to 1.65",
+          "0.4494",
+          "0.8988",
+          "0.4308"
+        ],
+        [
+          "6 months",
+          "0.211",
+          "\u22122.17 to 2.59",
+          "0.8623",
+          "0.8988",
+          "0.8866"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "Effects are cumulative percentage points per initial predictor standard deviation. Neither primary test passes the unadjusted five percent threshold. The studentized test uses 4,999 paired circular blocks of twenty four consecutive signal rows, refitting the slope and HAC12 standard error. Its raw p values are 0.4308 and 0.8866. These results do not establish a zero effect or evaluate implied volatility as a forecast of future variance."
+    }
+  ],
+  "Appendix G Endpoint and underlying sensitivity": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "All endpoint comparisons retain the same 214 signals within asset. The month end specification uses the existing paper return convention and independently compounded cash. The quote date specification ends at the earlier implied volatility quote date plus its native tenor, retaining delayed gold entry. Its realised holding period is slightly shorter than the quoted option period. Neither sensitivity is substituted for the primary definition after observing outcomes."
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Table G2   Matching tenor return p values across all endpoint definitions"
+    },
+    {
+      "type": "table",
+      "caption": "Table G2   Matching tenor return p values across all endpoint definitions",
+      "headers": [
+        "Asset",
+        "Endpoint",
+        "3m raw p",
+        "6m raw p",
+        "3m Holm p",
+        "6m Holm p"
+      ],
+      "rows": [
+        [
+          "Spot",
+          "Signal date",
+          "0.4494",
+          "0.8623",
+          "0.8988",
+          "0.8988"
+        ],
+        [
+          "Spot",
+          "Month end",
+          "0.3712",
+          "0.7865",
+          "0.7425",
+          "0.7865"
+        ],
+        [
+          "Spot",
+          "Quote date",
+          "0.4034",
+          "0.8605",
+          "0.8067",
+          "0.8605"
+        ],
+        [
+          "GLD",
+          "Signal date",
+          "0.4609",
+          "0.8760",
+          "0.9218",
+          "0.9218"
+        ],
+        [
+          "GLD",
+          "Month end",
+          "0.3826",
+          "0.7948",
+          "0.7653",
+          "0.7948"
+        ],
+        [
+          "GLD",
+          "Quote date",
+          "0.4058",
+          "0.8624",
+          "0.8116",
+          "0.8624"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "Caption",
+      "text": "Figure G1   Primary spot cumulative effects per initial predictor standard deviation under all three endpoint conventions. Bars show unadjusted 95% HAC12 intervals. Panel scales differ. These are return associations and not implied volatility calibration tests."
+    },
+    {
+      "type": "figure",
+      "name": "figure_12_tenor_horizon.png",
+      "caption": "Figure G1   Primary spot cumulative effects per initial predictor standard deviation under all three endpoint conventions. Bars show unadjusted 95% HAC12 intervals. Panel scales differ. These are return associations and not implied volatility calibration tests."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "HAC6 and HAC24 sensitivities are retained, with no nominal five percent result in either asset or endpoint convention. Every three and six month nonoverlapping start phase is also reported, with HAC3 and Holm correction across nine comparisons per asset. All corrected phase p values equal one. Three month phases contain 71 or 72 observations and six month phases contain 35 or 36. Current histories, overlapping main outcomes and persistent predictors continue to limit inference despite these checks."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "The two tenor log levels correlate at approximately 0.987 in the signal sample. They are closely related measures rather than independent confirmations. The dated plan and verification receipt distinguish this extension from the earlier GVZ and joint model exercises. Raw licensed histories and per-signal return paths remain local. The result supplies no clear return forecasting evidence under the specified log ATM level models, while leaving risk forecasting, skew, variance premia and portfolio sizing as separate questions."
+    }
+  ],
+  "References": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[1] Moskowitz, T. J., Ooi, Y. H. and Pedersen, L. H. 2012. Time Series Momentum. Journal of Financial Economics 104, 228 to 250."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1016/j.jfineco.2011.11.003",
+      "number": 1
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[2] Moreira, A. and Muir, T. 2017. Volatility Managed Portfolios. Journal of Finance 72, 1611 to 1644."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1111/jofi.12513",
+      "number": 2
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[3] Baur, D. G., Dichtl, H., Drobetz, W. and Wendt, V. S. 2020. Investing in Gold. Market Timing or Buy and Hold. International Review of Financial Analysis 71, 101281."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1016/j.irfa.2018.11.008",
+      "number": 3
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[4] Yu, F. 2023. Macroeconomic Information, Global Economic Policy Uncertainty and Gold Futures Return Predictability. Finance Research Letters 55, 103789."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1016/j.frl.2023.103789",
+      "number": 4
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[5] Guerra, R. and Zelpo, G. 2026. Chasing El Dorado. Gold under Shifting Geopolitical and Financial Conditions. BIS Working Paper 1380."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.bis.org/publications/working-paper-1380-chasing-el-dorado-gold-under-shifting-geopolitical-and-financial-condition",
+      "number": 5
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[6] Welch, I. and Goyal, A. 2008. A Comprehensive Look at the Empirical Performance of Equity Premium Prediction. Review of Financial Studies 21, 1455 to 1508."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1093/rfs/hhm014",
+      "number": 6
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[7] Newey, W. K. and West, K. D. 1987. A Simple Positive Semi Definite Heteroskedasticity and Autocorrelation Consistent Covariance Matrix. Econometrica 55, 703 to 708."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.2307/1913610",
+      "number": 7
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[8] Holm, S. 1979. A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics 6, 65 to 70."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.jstor.org/stable/4615733",
+      "number": 8
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[9] Lakens, D. 2017. Equivalence Tests. A Practical Primer for t Tests, Correlations, and Meta Analyses. Social Psychological and Personality Science 8, 355 to 362."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1177/1948550617697177",
+      "number": 9
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[10] Clark, T. E. and West, K. D. 2007. Approximately Normal Tests for Equal Predictive Accuracy in Nested Models. Journal of Econometrics 138, 291 to 311."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1016/j.jeconom.2006.05.023",
+      "number": 10
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[11] Patton, A. J. 2011. Volatility Forecast Comparison Using Imperfect Volatility Proxies. Journal of Econometrics 160, 246 to 256."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1016/j.jeconom.2010.03.034",
+      "number": 11
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[12] Bai, J. and Perron, P. 2003. Computation and Analysis of Multiple Structural Change Models. Journal of Applied Econometrics 18, 1 to 22."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://doi.org/10.1002/jae.659",
+      "number": 12
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[13] World Gold Council. 2021. Gold Market Commentary March 2021. Published 8 April 2021."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.gold.org/goldhub/research/gold-market-commentary-march-2021",
+      "number": 13
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[14] Bryan, M. The Great Inflation. Federal Reserve History. Historical chronology through 1982."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.federalreservehistory.org/essays/great-inflation",
+      "number": 14
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[15] Federal Reserve History. The Great Recession and Its Aftermath."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+      "number": 15
+    }
+  ],
+  "References continued": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[16] World Gold Council. 2024. Gold Demand Trends Full Year 2023. Central Banks."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2023/central-banks",
+      "number": 16
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[17] Board of Governors of the Federal Reserve System. Open Market Operations. Target rate changes."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.federalreserve.gov/fomc/fundsrate.htm",
+      "number": 17
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[18] US Bureau of Labor Statistics. Consumer Price Index Archived News Releases. Publication dates and correction notes."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.bls.gov/bls/news-release/cpi.htm",
+      "number": 18
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[19] International Monetary Fund. International Financial Statistics. World physical reserve gold, RAFAGOLDV_OZT, via DBnomics."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://db.nomics.world/IMF/IFS/M.W0.RAFAGOLDV_OZT",
+      "number": 19
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[20] French, K. R. Data Library. Fama and French Three Factors. Monthly risk free and US market excess returns."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "number": 20
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[21] World Gold Council. Gold Reserves by Country. Methodology and publication schedule."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
+      "number": 21
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[22] Board of Governors of the Federal Reserve System. H15 Selected Interest Rates."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.federalreserve.gov/releases/h15/",
+      "number": 22
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[23] Sharpe, W. F. 1994. The Sharpe Ratio. Journal of Portfolio Management 21, 49 to 58."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://web.stanford.edu/~wfsharpe/art/sr/SR.htm",
+      "number": 23
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[24] Hjalmarsson, E. 2008. Inference in Long Horizon Regressions. International Finance Discussion Paper 853. Revised October 2008."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.federalreserve.gov/pubs/ifdp/2006/853/revision/ifdp853r.htm",
+      "number": 24
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[25] Boudoukh, J., Richardson, M. and Whitelaw, R. F. 2005. The Myth of Long Horizon Predictability. NBER Working Paper 11841."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.nber.org/papers/w11841",
+      "number": 25
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[26] Chicago Board Options Exchange. CBOE Gold ETF Volatility Index GVZCLS. Daily closing observations retrieved from FRED on 22 November 2026."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://fred.stlouisfed.org/series/GVZCLS",
+      "number": 26
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[27] US Securities and Exchange Commission. 2010. Release 34 61859. Proposed CBOE Gold ETF Volatility Index Options. Index introduction and calculation."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.sec.gov/files/rules/sro/cboe/2010/34-61859.pdf",
+      "number": 27
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[28] Cboe Global Indices. Volatility Index Methodology for Selected Broad Based Index Equity and ETF Volatility Indices."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "number": 28
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[29] LSEG Developer Community. 2026. How to Measure Gold Volatility Using the LSEG Data Library. Published 27 March 2026."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://developers.lseg.com/en/article-catalog/article/how-to-measure-gold-volatility-using-the-lseg-data-library",
+      "number": 29
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "text": "[30] IVolatility. Frequently Asked Questions. Historical implied volatility index terms and coverage. Accessed 22 November 2026."
+    },
+    {
+      "type": "reference_url",
+      "text": "https://www.ivolatility.com/faq/",
+      "number": 30
+    }
+  ]
+}

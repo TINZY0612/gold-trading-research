@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-11-22T07:41:14.533233+00:00",
+  "classification": "Retrospective pair completion required for coherent presentation after earlier joint outcomes were known. Adds remaining two-factor combinations, with expanded correction covering all pairs and the full model.",
+  "total_rows": 126,
+  "added_regressions": 54,
+  "family_size": 21,
+  "original_joint_estimates_preserved": true,
+  "code_sha256": "f2645ff3e97213ce46cb2b054a6eb2b5658cfc2e04d60da97b04014915997440",
+  "plan_sha256": "3aaf58c78fe57b7878c0cf24f90ae5b86ca0c43233aaff5bf43ba78e086565cf"
+}

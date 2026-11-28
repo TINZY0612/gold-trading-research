@@ -1,0 +1,911 @@
+[
+  {
+    "path": "research/gold_002/analysis/complete_joint_tests.csv",
+    "rows": 126,
+    "columns": [
+      "asset",
+      "volatility_definition",
+      "model",
+      "horizon",
+      "n",
+      "hac_lags",
+      "joint_wald",
+      "joint_df",
+      "p_joint",
+      "p_joint_boot",
+      "model_id",
+      "p_joint_holm21",
+      "p_joint_boot_holm21"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_gld_pearson.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_gld_spearman.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_long_pearson.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_long_spearman.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_public_pearson.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_public_spearman.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_release_verified_pearson.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/correlation_spot_release_verified_spearman.csv",
+    "rows": 5,
+    "columns": [
+      "",
+      "momentum",
+      "volatility",
+      "policy",
+      "reserves",
+      "inflation"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/episode_statistics.csv",
+    "rows": 96,
+    "columns": [
+      "sample",
+      "frequency",
+      "mode",
+      "strategy",
+      "all_episodes",
+      "completed_episodes",
+      "completed_active_episodes",
+      "completed_active_median_days",
+      "completed_active_mean_return",
+      "completed_active_median_return",
+      "completed_active_excess_win_rate",
+      "all_episode_compound_return"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/equivalence_tests.csv",
+    "rows": 24,
+    "columns": [
+      "sample",
+      "family",
+      "bound",
+      "beta",
+      "se",
+      "n",
+      "p_tost",
+      "ci90_low",
+      "ci90_high",
+      "smallest_bound_unadjusted",
+      "smallest_bound_bonferroni_two",
+      "approximate_power_at_zero",
+      "p_tost_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/focused_revision_2026_11_29/exposure_attribution.csv",
+    "rows": 24,
+    "columns": [
+      "first",
+      "last",
+      "component",
+      "annualised_sum_daily_returns",
+      "definition"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/focused_revision_2026_11_29/performance.csv",
+    "rows": 12,
+    "columns": [
+      "strategy",
+      "classification",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "sharpe_zero",
+      "max_drawdown",
+      "average_exposure",
+      "annual_turnover",
+      "final_wealth",
+      "total_cost_fraction_sum",
+      "max_exposure",
+      "negative_cash_assumption"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/focused_revision_2026_11_29/signal_state_diagnostics.csv",
+    "rows": 29,
+    "columns": [
+      "first",
+      "last",
+      "family",
+      "state",
+      "months",
+      "mean_gold_monthly_excess",
+      "positive_gold_months"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/focused_revision_2026_11_29/subperiod_diagnostics.csv",
+    "rows": 84,
+    "columns": [
+      "first",
+      "last",
+      "strategy",
+      "months",
+      "cagr",
+      "sharpe",
+      "arithmetic_annual_excess",
+      "annual_excess_vol",
+      "average_exposure",
+      "annual_turnover"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/forecast_comparisons.csv",
+    "rows": 54,
+    "columns": [
+      "sample",
+      "model",
+      "n",
+      "oos_r2",
+      "mspe",
+      "mean",
+      "p_one_sided",
+      "ci95_low",
+      "ci95_high",
+      "bootstrap_draws",
+      "block_months",
+      "comparison_p",
+      "comparison_p_holm",
+      "clark_west_z",
+      "clark_west_p"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/gvz_one_month_extension.csv",
+    "rows": 24,
+    "columns": [
+      "asset",
+      "sample",
+      "horizon",
+      "n",
+      "hac_lags",
+      "effect",
+      "se",
+      "p",
+      "first_signal",
+      "last_signal",
+      "p_boot",
+      "ci95_boot_low",
+      "ci95_boot_high",
+      "bootstrap_draws",
+      "block_months",
+      "p_holm3",
+      "p_boot_holm3"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/horizon_bootstrap.csv",
+    "rows": 45,
+    "columns": [
+      "sample",
+      "horizon",
+      "family",
+      "n",
+      "effect_cumulative_per_training_sd",
+      "p_boot",
+      "ci95_boot_low",
+      "ci95_boot_high",
+      "bootstrap_draws",
+      "block_months",
+      "p_boot_holm15"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/horizon_coefficients.csv",
+    "rows": 135,
+    "columns": [
+      "sample",
+      "horizon",
+      "family",
+      "hac_lags",
+      "n",
+      "first_signal",
+      "last_signal",
+      "effect_cumulative_per_training_sd",
+      "se",
+      "p",
+      "ci95_low",
+      "ci95_high",
+      "training_sd",
+      "p_holm15"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/horizon_nonoverlap.csv",
+    "rows": 150,
+    "columns": [
+      "sample",
+      "horizon",
+      "family",
+      "phase",
+      "n",
+      "hac_lags",
+      "effect_cumulative_per_training_sd",
+      "se",
+      "p",
+      "p_holm50"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/horizon_one_month_bridge.csv",
+    "rows": 15,
+    "columns": [
+      "sample",
+      "family",
+      "original_n",
+      "matched_n",
+      "original_hac12_p",
+      "matched_hac12_p",
+      "original_training_sd",
+      "matched_training_sd"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/implied_sizing_intervals.csv",
+    "rows": 42,
+    "columns": [
+      "asset",
+      "strategy",
+      "benchmark",
+      "months",
+      "bootstrap_draws",
+      "block_months",
+      "observed_delta_sharpe",
+      "observed_delta_ce_gamma3",
+      "delta_sharpe_ci95_low",
+      "delta_sharpe_ci95_high",
+      "delta_ce_gamma3_ci95_low",
+      "delta_ce_gamma3_ci95_high",
+      "delta_cagr_ci95_low",
+      "delta_cagr_ci95_high"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/implied_sizing_performance.csv",
+    "rows": 28,
+    "columns": [
+      "asset",
+      "strategy",
+      "participation",
+      "risk_source",
+      "risk_budget",
+      "cost_bps",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "sharpe_zero",
+      "max_drawdown",
+      "average_exposure",
+      "annual_turnover",
+      "final_wealth",
+      "total_cost_fraction_sum",
+      "max_exposure",
+      "negative_cash_assumption",
+      "sortino",
+      "monthly_es5_return",
+      "es5_tail_months",
+      "alpha_annual_arithmetic",
+      "alpha_se_annual",
+      "alpha_p",
+      "gold_beta",
+      "alpha_ci95_low",
+      "alpha_ci95_high",
+      "ce_excess_gamma1",
+      "ce_excess_gamma3",
+      "ce_excess_gamma5"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/implied_volatility_bootstrap.csv",
+    "rows": 12,
+    "columns": [
+      "asset",
+      "asset_role",
+      "model",
+      "horizon",
+      "n",
+      "test_family",
+      "family_size",
+      "effect_cumulative_per_training_sd",
+      "se",
+      "p_boot",
+      "ci95_boot_low",
+      "ci95_boot_high",
+      "bootstrap_draws",
+      "block_months",
+      "p_boot_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/implied_volatility_nonoverlap.csv",
+    "rows": 18,
+    "columns": [
+      "asset",
+      "horizon",
+      "phase",
+      "n",
+      "first_signal",
+      "effect_cumulative_per_training_sd",
+      "se",
+      "p",
+      "p_holm9"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/implied_volatility_results.csv",
+    "rows": 36,
+    "columns": [
+      "asset",
+      "asset_role",
+      "model",
+      "horizon",
+      "n",
+      "test_family",
+      "family_size",
+      "effect_cumulative_per_training_sd",
+      "se",
+      "hac_lags",
+      "p",
+      "ci95_low",
+      "ci95_high",
+      "p_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/joint_coefficients.csv",
+    "rows": 24,
+    "columns": [
+      "sample",
+      "family",
+      "beta",
+      "se",
+      "p"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/joint_horizon_coefficients.csv",
+    "rows": 60,
+    "columns": [
+      "asset",
+      "volatility_definition",
+      "model",
+      "horizon",
+      "predictor",
+      "n",
+      "effect",
+      "se",
+      "p_descriptive"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/joint_horizon_nonoverlap.csv",
+    "rows": 168,
+    "columns": [
+      "asset",
+      "volatility_definition",
+      "model",
+      "horizon",
+      "phase",
+      "n",
+      "wald",
+      "df",
+      "p_joint",
+      "p_joint_holm84"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/joint_horizon_tests.csv",
+    "rows": 72,
+    "columns": [
+      "asset",
+      "volatility_definition",
+      "model",
+      "horizon",
+      "n",
+      "hac_lags",
+      "joint_wald",
+      "joint_df",
+      "p_joint",
+      "incremental_wald",
+      "p_incremental",
+      "addition",
+      "r_squared",
+      "p_joint_boot",
+      "p_incremental_boot",
+      "bootstrap_draws",
+      "block_months",
+      "p_joint_holm12",
+      "p_incremental_holm12",
+      "p_joint_boot_holm12",
+      "p_incremental_boot_holm12"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/joint_phase_small_sample.csv",
+    "rows": 168,
+    "columns": [
+      "asset",
+      "volatility_definition",
+      "model",
+      "horizon",
+      "phase",
+      "n",
+      "wald",
+      "df",
+      "p_joint",
+      "p_joint_holm84",
+      "residual_df",
+      "p_classical_f",
+      "p_hac_small_f",
+      "p_hc3_f",
+      "p_classical_f_holm84",
+      "p_hac_small_f_holm84",
+      "p_hc3_f_holm84"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/known_break_tests.csv",
+    "rows": 13,
+    "columns": [
+      "date",
+      "specification",
+      "before",
+      "after",
+      "wald",
+      "p",
+      "df",
+      "p_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/macro_alpha_secondary.csv",
+    "rows": 40,
+    "columns": [
+      "sample",
+      "strategy",
+      "n",
+      "first_month",
+      "last_month",
+      "alpha_annual_arithmetic",
+      "se_annual",
+      "p",
+      "ci95_low",
+      "ci95_high",
+      "gold_beta",
+      "market_beta",
+      "treasury_beta"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/monitoring_intervals.csv",
+    "rows": 16,
+    "columns": [
+      "sample",
+      "frequency",
+      "mode",
+      "months",
+      "bootstrap_draws",
+      "block_months",
+      "observed_delta_sharpe",
+      "observed_delta_ce_gamma3",
+      "delta_sharpe_ci95_low",
+      "delta_sharpe_ci95_high",
+      "delta_ce_gamma3_ci95_low",
+      "delta_ce_gamma3_ci95_high",
+      "delta_cagr_ci95_low",
+      "delta_cagr_ci95_high"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/monitoring_summary.csv",
+    "rows": 318,
+    "columns": [
+      "sample",
+      "frequency",
+      "mode",
+      "strategy",
+      "cost_bps",
+      "risk_budget",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "sharpe_zero",
+      "max_drawdown",
+      "average_exposure",
+      "annual_turnover",
+      "final_wealth",
+      "total_cost_fraction_sum",
+      "max_exposure",
+      "negative_cash_assumption",
+      "daily_sharpe",
+      "daily_annual_vol",
+      "daily_sessions",
+      "monitoring_observations",
+      "rebalance_instructions",
+      "episodes",
+      "median_episode_days",
+      "mean_episode_return",
+      "median_episode_return",
+      "episode_win_rate"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/performance_intervals.csv",
+    "rows": 76,
+    "columns": [
+      "sample",
+      "strategy",
+      "benchmark",
+      "months",
+      "bootstrap_draws",
+      "block_months",
+      "observed_delta_sharpe",
+      "observed_delta_ce_gamma3",
+      "delta_sharpe_ci95_low",
+      "delta_sharpe_ci95_high",
+      "delta_ce_gamma3_ci95_low",
+      "delta_ce_gamma3_ci95_high",
+      "delta_cagr_ci95_low",
+      "delta_cagr_ci95_high"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/short_summary.csv",
+    "rows": 20,
+    "columns": [
+      "sample",
+      "strategy",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "max_drawdown",
+      "annual_turnover",
+      "fraction_short_sessions",
+      "average_long_exposure",
+      "average_abs_short_exposure",
+      "max_drifted_long_exposure",
+      "max_drifted_short_exposure",
+      "annual_arithmetic_long_contribution",
+      "annual_arithmetic_short_contribution",
+      "annual_arithmetic_cash_contribution",
+      "cumulative_long_net_pnl",
+      "cumulative_short_net_pnl",
+      "cumulative_cash_interest",
+      "cumulative_borrow_cost",
+      "margin_covers",
+      "final_wealth",
+      "sortino",
+      "monthly_es5_return",
+      "es5_tail_months",
+      "alpha_annual_arithmetic",
+      "alpha_se_annual",
+      "alpha_p",
+      "gold_beta",
+      "alpha_ci95_low",
+      "alpha_ci95_high",
+      "ce_excess_gamma1",
+      "ce_excess_gamma3",
+      "ce_excess_gamma5"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/strategy_comparison.csv",
+    "rows": 57,
+    "columns": [
+      "sample",
+      "strategy",
+      "label",
+      "risk_budget",
+      "cost_bps",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "sharpe_zero",
+      "max_drawdown",
+      "average_exposure",
+      "annual_turnover",
+      "final_wealth",
+      "total_cost_fraction_sum",
+      "max_exposure",
+      "negative_cash_assumption",
+      "sortino",
+      "monthly_es5_return",
+      "es5_tail_months",
+      "alpha_annual_arithmetic",
+      "alpha_se_annual",
+      "alpha_p",
+      "gold_beta",
+      "alpha_ci95_low",
+      "alpha_ci95_high",
+      "ce_excess_gamma1",
+      "ce_excess_gamma3",
+      "ce_excess_gamma5"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/strategy_intervals.csv",
+    "rows": 51,
+    "columns": [
+      "sample",
+      "strategy",
+      "benchmark",
+      "months",
+      "bootstrap_draws",
+      "block_months",
+      "observed_delta_sharpe",
+      "observed_delta_ce_gamma3",
+      "delta_sharpe_ci95_low",
+      "delta_sharpe_ci95_high",
+      "delta_ce_gamma3_ci95_low",
+      "delta_ce_gamma3_ci95_high",
+      "delta_cagr_ci95_low",
+      "delta_cagr_ci95_high"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/strategy_subperiods.csv",
+    "rows": 209,
+    "columns": [
+      "sample",
+      "strategy",
+      "first_target",
+      "last_target",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "max_drawdown",
+      "cumulative_return",
+      "positive_months"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/subperiod_performance.csv",
+    "rows": 44,
+    "columns": [
+      "sample",
+      "strategy",
+      "risk_budget",
+      "cost_bps",
+      "first_target",
+      "last_target",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "max_drawdown",
+      "cumulative_return",
+      "positive_months"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/tenor_horizon_nonoverlap.csv",
+    "rows": 18,
+    "columns": [
+      "asset",
+      "horizon",
+      "phase",
+      "n",
+      "p",
+      "effect",
+      "se",
+      "outcome_intervals_disjoint",
+      "p_holm9"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/tenor_horizon_tests.csv",
+    "rows": 36,
+    "columns": [
+      "asset",
+      "role",
+      "endpoint",
+      "horizon",
+      "ric",
+      "n",
+      "hac_lags",
+      "effect",
+      "se",
+      "p",
+      "ci95_low",
+      "ci95_high",
+      "predictor_training_sd",
+      "p_boot",
+      "ci95_boot_low",
+      "ci95_boot_high",
+      "bootstrap_draws",
+      "block_months",
+      "p_holm2",
+      "p_boot_holm2"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/trading_summary.csv",
+    "rows": 528,
+    "columns": [
+      "sample",
+      "strategy",
+      "risk_budget",
+      "cost_bps",
+      "start",
+      "end",
+      "months",
+      "cagr",
+      "annual_vol",
+      "sharpe",
+      "sharpe_zero",
+      "max_drawdown",
+      "average_exposure",
+      "annual_turnover",
+      "final_wealth",
+      "total_cost_fraction_sum",
+      "max_exposure",
+      "negative_cash_assumption",
+      "sortino",
+      "monthly_es5_return",
+      "es5_tail_months",
+      "alpha_annual_arithmetic",
+      "alpha_se_annual",
+      "alpha_p",
+      "gold_beta",
+      "alpha_ci95_low",
+      "alpha_ci95_high",
+      "ce_excess_gamma1",
+      "ce_excess_gamma3",
+      "ce_excess_gamma5"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/univariate_coefficients.csv",
+    "rows": 60,
+    "columns": [
+      "sample",
+      "family",
+      "hac_lags",
+      "n",
+      "first_target",
+      "last_target",
+      "effect_per_training_sd",
+      "se",
+      "p",
+      "ci95_low",
+      "ci95_high",
+      "training_sd",
+      "p_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/unknown_break_profile.csv",
+    "rows": 137,
+    "columns": [
+      "split",
+      "wald",
+      "unadjusted_fixed_date_p",
+      "rank",
+      "date"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/variance_comparisons.csv",
+    "rows": 8,
+    "columns": [
+      "sample",
+      "loss",
+      "constant_loss",
+      "ewma_loss",
+      "mean",
+      "p_one_sided",
+      "ci95_low",
+      "ci95_high",
+      "n",
+      "bootstrap_draws",
+      "block_months",
+      "p_holm"
+    ]
+  },
+  {
+    "path": "research/gold_002/analysis/vif.csv",
+    "rows": 20,
+    "columns": [
+      "sample",
+      "family",
+      "vif"
+    ]
+  }
+]

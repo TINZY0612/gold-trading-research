@@ -1,0 +1,14 @@
+{
+  "source": "Official FRED GVZCLS HTML, visible table plus embedded remainder with whitespace-padded numeric and missing values retained",
+  "first": "2008-06-03",
+  "last": "2026-11-19",
+  "rows": 4818,
+  "missing_value_rows": 169,
+  "visible_table_rows": 1000,
+  "embedded_remaining_rows": 3818,
+  "missing_business_dates": 0,
+  "duplicate_dates": 0,
+  "known_official_page_examples_checked": 4,
+  "independent_second_provider_available": false,
+  "normalized_sha256": "40322059cfe74709c4e138ba452dd33d0118d22bb0cbecc58f0cf9913e32b5e0"
+}

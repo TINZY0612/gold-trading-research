@@ -1,0 +1,13 @@
+{
+  "completed_utc": "2026-11-21T12:49:44.616810+00:00",
+  "classification": "User requested retrospective extension after version 1 outcomes were known. Not a new untouched preregistration.",
+  "monitoring_cases": 318,
+  "baseline_ledgers_reconciled": 104,
+  "episode_rows": 5728,
+  "original_protocol_unchanged": true,
+  "all_execution_dates_after_signals": true,
+  "episode_products_reconcile": true,
+  "monthly_nav_reconciles": true,
+  "code_sha256": "ba61ef8563a9e0e1876274a0c9984bf61afff57cd1aee9d537ad3d4a460fbaac",
+  "addendum_sha256": "18af2b70b74c29ebd8810b582a2c7a3c1a4c3a27595ca6e599dbdb44f970e45d"
+}

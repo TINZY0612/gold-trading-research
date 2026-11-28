@@ -1,0 +1,97 @@
+[
+  {
+    "id": "individual_momentum",
+    "label": "Momentum forecast",
+    "category": "individual_forecast"
+  },
+  {
+    "id": "individual_volatility",
+    "label": "Volatility forecast",
+    "category": "individual_forecast"
+  },
+  {
+    "id": "individual_policy",
+    "label": "Policy forecast",
+    "category": "individual_forecast"
+  },
+  {
+    "id": "individual_reserves",
+    "label": "Official reserves forecast",
+    "category": "individual_forecast"
+  },
+  {
+    "id": "individual_inflation",
+    "label": "Inflation forecast",
+    "category": "individual_forecast"
+  },
+  {
+    "id": "momentum_only",
+    "label": "Momentum rule",
+    "category": "rule"
+  },
+  {
+    "id": "vol_only",
+    "label": "Volatility sizing",
+    "category": "rule"
+  },
+  {
+    "id": "policy_only",
+    "label": "Policy rule",
+    "category": "rule"
+  },
+  {
+    "id": "momentum_policy",
+    "label": "Momentum and policy",
+    "category": "rule"
+  },
+  {
+    "id": "momentum_vol",
+    "label": "Momentum and volatility",
+    "category": "rule"
+  },
+  {
+    "id": "policy_vol",
+    "label": "Policy and volatility",
+    "category": "rule"
+  },
+  {
+    "id": "video_rule",
+    "label": "Momentum policy and volatility",
+    "category": "rule"
+  },
+  {
+    "id": "historical_mean",
+    "label": "Historical mean forecast",
+    "category": "combined_forecast"
+  },
+  {
+    "id": "equal_combination",
+    "label": "Equal forecast combination",
+    "category": "combined_forecast"
+  },
+  {
+    "id": "joint_ols",
+    "label": "Joint OLS forecast",
+    "category": "combined_forecast"
+  },
+  {
+    "id": "ridge",
+    "label": "Ridge forecast",
+    "category": "combined_forecast"
+  },
+  {
+    "id": "training_selected",
+    "label": "Training selected forecast",
+    "category": "combined_forecast"
+  },
+  {
+    "id": "buy_hold",
+    "label": "Buy and hold",
+    "category": "benchmark"
+  },
+  {
+    "id": "bills",
+    "label": "Treasury bills",
+    "category": "benchmark"
+  }
+]

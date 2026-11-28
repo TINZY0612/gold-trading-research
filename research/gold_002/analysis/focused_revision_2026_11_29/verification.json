@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-28T17:35:42.786042+00:00",
+  "new_pairs": 2,
+  "existing_portfolios_reconciled": 10,
+  "original_inputs_unchanged": true,
+  "chronological_forecasts_reused": true,
+  "daily_active_return_attribution_reconciled": true,
+  "additional_diagnostic": "Zero cost versions of the existing full rule and buy and hold, added after initial period inspection",
+  "code_sha256": "437c84c8e0f77a900d12ecd9e626ef4d3bc667e1727ebcc21931f2c416a3600d",
+  "classification": "Retrospective descriptive extension, no new significance claim"
+}

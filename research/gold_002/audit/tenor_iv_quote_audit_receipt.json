@@ -1,0 +1,84 @@
+[
+  {
+    "name": "tenor_identity",
+    "request": {
+      "query": "XAU6MO=R",
+      "top": 10,
+      "select": "RIC,DocumentTitle"
+    },
+    "rows": 1,
+    "columns": [
+      "index",
+      "RIC",
+      "DocumentTitle"
+    ],
+    "sha256": "fbc0db40b11665d29a1c5f361d0b69b6c24f8d0c3b462e92710c0c30565356c6",
+    "retrieved_utc": "2026-11-22T06:40:49.525086+00:00"
+  },
+  {
+    "name": "tenor_identity_three",
+    "request": {
+      "query": "XAU3MO=R",
+      "top": 10,
+      "select": "RIC,DocumentTitle"
+    },
+    "rows": 1,
+    "columns": [
+      "index",
+      "RIC",
+      "DocumentTitle"
+    ],
+    "sha256": "11d0622ba4bff13db2a53edb0ef8fb493646ee565c04a9974d32a9316c1fc52e",
+    "retrieved_utc": "2026-11-22T06:40:50.040250+00:00"
+  },
+  {
+    "name": "tenor_early_coverage",
+    "request": {
+      "universe": [
+        "XAU3MO=R",
+        "XAU6MO=R"
+      ],
+      "fields": [
+        "MID_PRICE"
+      ],
+      "interval": "1D",
+      "start": "1990-01-01",
+      "end": "2007-07-26"
+    },
+    "rows": 0,
+    "columns": [
+      "index"
+    ],
+    "sha256": "d3a8126ffd730e1eea095841475c39ef65ff258639cc0adae165d9c7cff2988f",
+    "retrieved_utc": "2026-11-22T06:40:52.345772+00:00"
+  },
+  {
+    "name": "tenor_december2021_audit",
+    "request": {
+      "universe": [
+        "XAU3MO=R",
+        "XAU6MO=R"
+      ],
+      "fields": [
+        "MID_PRICE",
+        "BID",
+        "ASK"
+      ],
+      "interval": "1D",
+      "start": "2021-12-20",
+      "end": "2022-01-05"
+    },
+    "rows": 12,
+    "columns": [
+      "Date",
+      "XAU3MO=R|MID_PRICE",
+      "XAU3MO=R|BID",
+      "XAU3MO=R|ASK",
+      "XAU6MO=R|MID_PRICE",
+      "XAU6MO=R|BID",
+      "XAU6MO=R|ASK"
+    ],
+    "sha256": "bbb2daf329686379dfab7234d2f49459842d916dbf22da12ef0a6288ed019dd2",
+    "retrieved_utc": "2026-11-22T06:40:52.619587+00:00"
+  }
+]

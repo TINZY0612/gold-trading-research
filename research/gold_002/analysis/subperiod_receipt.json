@@ -1,0 +1,12 @@
+{
+  "completed_utc": "2026-11-21T13:08:56.614063+00:00",
+  "classification": "Retrospective descriptive subperiod analysis requested after version 2 results were known. No new parameter selection.",
+  "rows": 44,
+  "all_segments_reconcile_to_daily_nav": true,
+  "segment_products_reconcile_to_full_sample": true,
+  "parameters_refitted": false,
+  "boundary_reentry_costs_added": false,
+  "original_protocol_unchanged": true,
+  "plan_sha256": "67c84af4bd6cdd1a050c06b5600ee2d44a0e4f3ddded003868255e2fbfcbd46f",
+  "code_sha256": "7455781d471d31250d2f8a802eb91cab26b1a91e68dfa4e322992a9e8558504a"
+}

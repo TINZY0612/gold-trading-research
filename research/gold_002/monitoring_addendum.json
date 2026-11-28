@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-21T12:42:32.171628+00:00",
+  "classification": "User requested retrospective extension after version 1 outcomes were known. Not a new untouched preregistration.",
+  "request": "Lead with historical investment performance. Analyse holding episodes and daily monthly quarterly and six-month monitoring.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "samples": [
+    "spot_release_verified 2004-03 through 2025-10",
+    "gld 2015-01 through 2025-10"
+  ],
+  "momentum": "Trailing 6 and 12 calendar months from each observation date, endpoint price and carry index asof date minus DateOffset(months=h). Same definition at every frequency. Differs slightly from original month-end indexing when calendar offsets fall off month-end.",
+  "frequencies": [
+    "daily",
+    "monthly",
+    "quarterly",
+    "semiannual"
+  ],
+  "calendar": "Daily every observed session. Monthly last observed session. Quarterly Mar Jun Sep Dec ends. Semiannual Jun Dec ends. All variants initialize at the pre-evaluation price date, regardless of calendar phase, then follow the stated calendar.",
+  "actions": [
+    "scheduled: rebalance at each monitoring date",
+    "state_change: rebalance only when the relevant discrete signal tuple changes. Volatility-only state_change is omitted because risk sizing has no directional sign."
+  ],
+  "state": "Momentum uses separate binary 6 and 12 month states. Policy uses F. Blend uses tuple I6,I12,F. A changed continuous volatility estimate alone does not trigger a state-change trade. Targets and shares are not refreshed between selected events.",
+  "risk_budget": 0.16,
+  "cost_bps": [
+    0,
+    5,
+    20
+  ],
+  "allocation_rules": [
+    "momentum_constant",
+    "policy_constant",
+    "blend_constant",
+    "vol_only",
+    "momentum_vol",
+    "policy_vol",
+    "video_rule"
+  ],
+  "execution": "Next observed daily close strictly after signal. Cash and terminal liquidation conventions unchanged. Keep daily marks even when no trading occurs.",
+  "measurement": "Keep original calendar-month Sharpe primary. Daily Sharpe is a separately labelled 252-session scaling sensitivity. Event returns compound daily NAV across non-overlapping execution-boundary episodes. Include cash states and first/last truncated episodes. Unequal-duration episode mean/std is not annualized or called a comparable Sharpe.",
+  "uncertainty": "Paired monthly circular bootstrap 12 month blocks 2000 draws for selected prelisted video-rule variants vs same-window buy and hold. Descriptive conditional intervals, no winner claim.",
+  "integrity": "No replacement of original primary estimates, windows, frozen inputs or p values. Report all declared monitoring frequencies even if unfavourable. No selecting frequency by highest Sharpe."
+}

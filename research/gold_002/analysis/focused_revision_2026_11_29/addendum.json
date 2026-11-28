@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-28T17:35:38.672182+00:00",
+  "status": "RETROSPECTIVE AUTHOR REQUEST",
+  "new_forecasts": {
+    "momentum_reserves_forecast": [
+      "individual_momentum",
+      "individual_reserves"
+    ],
+    "momentum_inflation_forecast": [
+      "individual_momentum",
+      "individual_inflation"
+    ]
+  },
+  "combination": "Arithmetic mean of the two frozen one month excess return forecasts",
+  "mapping": "If mean forecast positive hold min(1,0.16/historical EWMA vol), otherwise Treasury bills",
+  "execution": "Identical next close execution, cash accrual, 5 bps transaction costs and final liquidation as original study",
+  "dates": "March 2004 through October 2025",
+  "selection": "Both specified pairs reported without selection or parameter tuning",
+  "diagnostics": "Descriptive existing portfolios and exact daily arithmetic exposure and transaction cost attribution",
+  "causal_status": "Accounting decomposition and component comparisons do not identify an economic regime cause",
+  "original_sources": {
+    "analysis/forecasts_spot_release_verified.csv": "26d24e8ea37cb000cc5142638dddf1d89224203c3f7ca998ebbc59745b0e51b6",
+    "analysis/strategy_comparison.csv": "e9d6bd82c2509ef8604fc045e763a3e29545db03e05d81f9e095f118ad116cb1",
+    "analysis/strategy_ledgers.csv.gz": "69e096e603556bb6b4292d4ae2d2e3cc62be0816a6384778c739c8755df4f1ae",
+    "analysis/strategy_monthly_returns.csv.gz": "b33569c9cdc82b07dc061549befd0fef86b9270ad884368454a6db00fe51a4ad",
+    "analysis/strategy_subperiods.csv": "8ac1ea0eaa72abde7831ca523a0af37ec702e3ac2f3a072ed7e21e3b71a91087",
+    "audit/features_spot.csv": "32e8aaf54544a60fe8fbbb5c82028bcd66f95fdb8b5cc86a1ca2de4490a811b1",
+    "raw/licensed/gold_spot_daily.json": "4ae54973c64d871f0107e46484171c3abb2f489e4e3b47dd7bf3956645679a56",
+    "raw/fama_french_monthly.zip": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+  }
+}

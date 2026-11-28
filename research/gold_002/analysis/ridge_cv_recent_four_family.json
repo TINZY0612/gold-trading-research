@@ -1,0 +1,1754 @@
+[
+  {
+    "signal_month": "2004-02-29",
+    "target_year": "2004",
+    "training_n": 120,
+    "last_training_outcome": "2004-02-27",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0019070000942761878,
+      "0.1": 0.0019067067924953094,
+      "1": 0.0019038455095174531,
+      "10": 0.0018809594344826287,
+      "100": 0.001815787785889289
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2004-12-31",
+    "target_year": "2005",
+    "training_n": 130,
+    "last_training_outcome": "2004-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0019070000942761878,
+      "0.1": 0.0019067067924953094,
+      "1": 0.0019038455095174531,
+      "10": 0.0018809594344826287,
+      "100": 0.001815787785889289
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2005-12-31",
+    "target_year": "2006",
+    "training_n": 142,
+    "last_training_outcome": "2005-12-30",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0019256910627517272,
+      "0.1": 0.0019254459532593745,
+      "1": 0.0019230540933568767,
+      "10": 0.0019038666981416087,
+      "100": 0.0018480708496812239
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2006-12-31",
+    "target_year": "2007",
+    "training_n": 154,
+    "last_training_outcome": "2006-12-29",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.001967794343284107,
+      "0.1": 0.001967564298366383,
+      "1": 0.001965317721983165,
+      "10": 0.0019471749025422303,
+      "100": 0.001892808307363421
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2007-12-31",
+    "target_year": "2008",
+    "training_n": 166,
+    "last_training_outcome": "2007-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002008948611995354,
+      "0.1": 0.002008745785705643,
+      "1": 0.002006764854757457,
+      "10": 0.001990754722957937,
+      "100": 0.0019425642204826457
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2008-12-31",
+    "target_year": "2009",
+    "training_n": 178,
+    "last_training_outcome": "2008-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002118497125379717,
+      "0.1": 0.002118294148372835,
+      "1": 0.0021163098578769377,
+      "10": 0.0021001419415910337,
+      "100": 0.0020501128265136143
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2009-12-31",
+    "target_year": "2010",
+    "training_n": 190,
+    "last_training_outcome": "2009-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.00261222142395922,
+      "0.1": 0.0026119834567448967,
+      "1": 0.002609649088616156,
+      "10": 0.002590011541480167,
+      "100": 0.002515266306335059
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2010-12-31",
+    "target_year": "2011",
+    "training_n": 202,
+    "last_training_outcome": "2010-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0027062839976616884,
+      "0.1": 0.0027060589725639117,
+      "1": 0.0027038509375130666,
+      "10": 0.002685233653914334,
+      "100": 0.0026142834507048417
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2011-12-31",
+    "target_year": "2012",
+    "training_n": 214,
+    "last_training_outcome": "2011-12-30",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0026253881980841647,
+      "0.1": 0.002625181487445324,
+      "1": 0.0026231531695551143,
+      "10": 0.00260605248012509,
+      "100": 0.0025410174585448124
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2012-12-31",
+    "target_year": "2013",
+    "training_n": 226,
+    "last_training_outcome": "2012-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002875400543382165,
+      "0.1": 0.002875206996421615,
+      "1": 0.002873307412399122,
+      "10": 0.0028572572523996725,
+      "100": 0.0027952382052309262
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2013-12-31",
+    "target_year": "2014",
+    "training_n": 238,
+    "last_training_outcome": "2013-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002756250624325822,
+      "0.1": 0.002756071483019752,
+      "1": 0.0027543133208532008,
+      "10": 0.002739460500590815,
+      "100": 0.0026820690994243195
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2014-12-31",
+    "target_year": "2015",
+    "training_n": 250,
+    "last_training_outcome": "2014-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0028200490548621554,
+      "0.1": 0.0028198766157895663,
+      "1": 0.002818183888905681,
+      "10": 0.0028038600303824175,
+      "100": 0.0027482911740898965
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2015-12-31",
+    "target_year": "2016",
+    "training_n": 262,
+    "last_training_outcome": "2015-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0027595940784361367,
+      "0.1": 0.0027594329087793773,
+      "1": 0.002757850879708005,
+      "10": 0.0027444696159771957,
+      "100": 0.0026927266274963803
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2016-12-31",
+    "target_year": "2017",
+    "training_n": 274,
+    "last_training_outcome": "2016-12-30",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0027260874268505712,
+      "0.1": 0.0027259360990401493,
+      "1": 0.002724450696132701,
+      "10": 0.0027118878981297616,
+      "100": 0.0026632842171712494
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2017-12-31",
+    "target_year": "2018",
+    "training_n": 286,
+    "last_training_outcome": "2017-12-29",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0026993912991696086,
+      "0.1": 0.0026992488486518606,
+      "1": 0.002697850620466392,
+      "10": 0.0026860276914526804,
+      "100": 0.0026402965348516004
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2018-12-31",
+    "target_year": "2019",
+    "training_n": 298,
+    "last_training_outcome": "2018-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0025826441933625758,
+      "0.1": 0.0025825089659227414,
+      "1": 0.002581181602851258,
+      "10": 0.0025699552921350627,
+      "100": 0.0025264700378454415
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2019-12-31",
+    "target_year": "2020",
+    "training_n": 310,
+    "last_training_outcome": "2019-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002480104025914505,
+      "0.1": 0.00247997548551796,
+      "1": 0.0024787137529463585,
+      "10": 0.0024680419111633147,
+      "100": 0.0024266952331310617
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2020-12-31",
+    "target_year": "2021",
+    "training_n": 322,
+    "last_training_outcome": "2020-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0024368434354019065,
+      "0.1": 0.0024367182797087267,
+      "1": 0.0024354894248638966,
+      "10": 0.002425068590022297,
+      "100": 0.002384043764582728
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2021-12-31",
+    "target_year": "2022",
+    "training_n": 334,
+    "last_training_outcome": "2021-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.00244460570353866,
+      "0.1": 0.0024444862858294517,
+      "1": 0.002443313787706232,
+      "10": 0.002433372429912446,
+      "100": 0.0023943082247278244
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      },
+      {
+        "train_n": 312,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2022-12-31",
+    "target_year": "2023",
+    "training_n": 346,
+    "last_training_outcome": "2022-12-30",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.0024077564424729,
+      "0.1": 0.0024076422640810754,
+      "1": 0.0024065212091757453,
+      "10": 0.002397016038552261,
+      "100": 0.002359648502644478
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      },
+      {
+        "train_n": 312,
+        "validation_n": 12
+      },
+      {
+        "train_n": 324,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2023-12-31",
+    "target_year": "2024",
+    "training_n": 358,
+    "last_training_outcome": "2023-12-29",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002375323235269136,
+      "0.1": 0.0023752126205466447,
+      "1": 0.0023741263921705936,
+      "10": 0.0023649035461907144,
+      "100": 0.0023283061415928213
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      },
+      {
+        "train_n": 312,
+        "validation_n": 12
+      },
+      {
+        "train_n": 324,
+        "validation_n": 12
+      },
+      {
+        "train_n": 336,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2024-12-31",
+    "target_year": "2025",
+    "training_n": 370,
+    "last_training_outcome": "2024-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002330433529440564,
+      "0.1": 0.0023303273339831516,
+      "1": 0.0023292844971077166,
+      "10": 0.0023204295747345526,
+      "100": 0.0022852620971404074
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      },
+      {
+        "train_n": 312,
+        "validation_n": 12
+      },
+      {
+        "train_n": 324,
+        "validation_n": 12
+      },
+      {
+        "train_n": 336,
+        "validation_n": 12
+      },
+      {
+        "train_n": 348,
+        "validation_n": 12
+      }
+    ]
+  },
+  {
+    "signal_month": "2025-12-31",
+    "target_year": "2026",
+    "training_n": 382,
+    "last_training_outcome": "2025-12-31",
+    "penalty": 100,
+    "mse_by_lambda": {
+      "0.01": 0.002301969986721065,
+      "0.1": 0.0023018669579507665,
+      "1": 0.002300855095650687,
+      "10": 0.0022922535243430076,
+      "100": 0.0022578537420147662
+    },
+    "folds": [
+      {
+        "train_n": 60,
+        "validation_n": 12
+      },
+      {
+        "train_n": 72,
+        "validation_n": 12
+      },
+      {
+        "train_n": 84,
+        "validation_n": 12
+      },
+      {
+        "train_n": 96,
+        "validation_n": 12
+      },
+      {
+        "train_n": 108,
+        "validation_n": 12
+      },
+      {
+        "train_n": 120,
+        "validation_n": 12
+      },
+      {
+        "train_n": 132,
+        "validation_n": 12
+      },
+      {
+        "train_n": 144,
+        "validation_n": 12
+      },
+      {
+        "train_n": 156,
+        "validation_n": 12
+      },
+      {
+        "train_n": 168,
+        "validation_n": 12
+      },
+      {
+        "train_n": 180,
+        "validation_n": 12
+      },
+      {
+        "train_n": 192,
+        "validation_n": 12
+      },
+      {
+        "train_n": 204,
+        "validation_n": 12
+      },
+      {
+        "train_n": 216,
+        "validation_n": 12
+      },
+      {
+        "train_n": 228,
+        "validation_n": 12
+      },
+      {
+        "train_n": 240,
+        "validation_n": 12
+      },
+      {
+        "train_n": 252,
+        "validation_n": 12
+      },
+      {
+        "train_n": 264,
+        "validation_n": 12
+      },
+      {
+        "train_n": 276,
+        "validation_n": 12
+      },
+      {
+        "train_n": 288,
+        "validation_n": 12
+      },
+      {
+        "train_n": 300,
+        "validation_n": 12
+      },
+      {
+        "train_n": 312,
+        "validation_n": 12
+      },
+      {
+        "train_n": 324,
+        "validation_n": 12
+      },
+      {
+        "train_n": 336,
+        "validation_n": 12
+      },
+      {
+        "train_n": 348,
+        "validation_n": 12
+      },
+      {
+        "train_n": 360,
+        "validation_n": 12
+      }
+    ]
+  }
+]

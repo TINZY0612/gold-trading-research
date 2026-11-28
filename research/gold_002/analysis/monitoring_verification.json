@@ -1,0 +1,13 @@
+{
+  "verified_utc": "2026-11-21T12:52:58.115968+00:00",
+  "all_checks_passed": true,
+  "ledger_count": 104,
+  "monitoring_cases": 318,
+  "episode_rows": 5728,
+  "aggregate_episode_groups": 96,
+  "cost_ordering_verified": true,
+  "original_protocol_unchanged": true,
+  "independent_monthly_sharpe_reconciliation": true,
+  "all_episode_compounding_and_durations_reconciled": true,
+  "all_sixteen_descriptive_sharpe_intervals_include_zero": true
+}

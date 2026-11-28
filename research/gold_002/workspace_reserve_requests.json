@@ -1,0 +1,5 @@
+[
+ {"output_name":"global_gold_discovery", "action":"search", "query":"\"World\" AND \"gold\" NOT \"World Bank\"", "top":100},
+ {"output_name":"gold_ounce_discovery", "action":"search", "query":"gold ounces", "top":100},
+ {"output_name":"gold_spot_daily", "universe":"XAU=", "fields":["BID"], "interval":"1D", "start":"1975-01-01", "end":"2026-11-20"}
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "break_count": 0,
+    "bic": -3419.2962127123146,
+    "break_indices": [],
+    "objective": 1.6049417825165015,
+    "specification": "joint_coefficients",
+    "break_dates": []
+  },
+  {
+    "break_count": 1,
+    "bic": -3416.717968872702,
+    "break_indices": [
+      60
+    ],
+    "objective": 1.493848103468499,
+    "specification": "joint_coefficients",
+    "break_dates": [
+      "1982-01"
+    ]
+  },
+  {
+    "break_count": 2,
+    "bic": -3386.3769258913326,
+    "break_indices": [
+      66,
+      126
+    ],
+    "objective": 1.4579044959861154,
+    "specification": "joint_coefficients",
+    "break_dates": [
+      "1982-07",
+      "1987-07"
+    ]
+  },
+  {
+    "break_count": 3,
+    "bic": -3354.0727923258096,
+    "break_indices": [
+      66,
+      126,
+      291
+    ],
+    "objective": 1.4276001667424565,
+    "specification": "joint_coefficients",
+    "break_dates": [
+      "1982-07",
+      "1987-07",
+      "2001-04"
+    ]
+  },
+  {
+    "break_count": 4,
+    "bic": -3322.195021289144,
+    "break_indices": [
+      66,
+      126,
+      299,
+      421
+    ],
+    "objective": 1.3969090156290014,
+    "specification": "joint_coefficients",
+    "break_dates": [
+      "1982-07",
+      "1987-07",
+      "2001-12",
+      "2012-02"
+    ]
+  },
+  {
+    "break_count": 0,
+    "bic": -3434.3828108817497,
+    "break_indices": [],
+    "objective": -3447.1294504609036,
+    "specification": "return_mean_variance",
+    "break_dates": []
+  },
+  {
+    "break_count": 1,
+    "bic": -3523.2875008484634,
+    "break_indices": [
+      74
+    ],
+    "objective": -3555.1540997963484,
+    "specification": "return_mean_variance",
+    "break_dates": [
+      "1983-03"
+    ]
+  },
+  {
+    "break_count": 2,
+    "bic": -3533.6503389254426,
+    "break_indices": [
+      74,
+      272
+    ],
+    "objective": -3584.6368972420587,
+    "specification": "return_mean_variance",
+    "break_dates": [
+      "1983-03",
+      "1999-09"
+    ]
+  },
+  {
+    "break_count": 3,
+    "bic": -3529.197604109494,
+    "break_indices": [
+      74,
+      204,
+      272
+    ],
+    "objective": -3599.304121794841,
+    "specification": "return_mean_variance",
+    "break_dates": [
+      "1983-03",
+      "1994-01",
+      "1999-09"
+    ]
+  },
+  {
+    "break_count": 4,
+    "bic": -3521.255872573506,
+    "break_indices": [
+      74,
+      204,
+      272,
+      479
+    ],
+    "objective": -3610.4823496275844,
+    "specification": "return_mean_variance",
+    "break_dates": [
+      "1983-03",
+      "1994-01",
+      "1999-09",
+      "2016-12"
+    ]
+  }
+]

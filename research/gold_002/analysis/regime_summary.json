@@ -1,0 +1,30 @@
+{
+  "bic_selections": [
+    {
+      "specification": "joint_coefficients",
+      "selected_breaks": 0,
+      "dates": [],
+      "bic": -3419.2962127123146
+    },
+    {
+      "specification": "return_mean_variance",
+      "selected_breaks": 2,
+      "dates": [
+        "1983-03",
+        "1999-09"
+      ],
+      "bic": -3533.6503389254426
+    }
+  ],
+  "unknown_single_break": {
+    "max_wald": 24.555008440408642,
+    "break_index": 88,
+    "bootstrap_p": 0.224,
+    "bootstrap_draws": 999,
+    "critical95": 51.854924456210156,
+    "multiplier_persistence_months": 12,
+    "studentizer": "Observed unrestricted HAC6 covariance held fixed within bootstrap",
+    "interpretation": "Exploratory reconstructed-data stability test, not exact Bai Perron critical values or a trading trigger",
+    "date": "1984-05"
+  }
+}

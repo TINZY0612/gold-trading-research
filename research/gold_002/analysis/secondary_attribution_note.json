@@ -1,0 +1,6 @@
+{
+  "added_utc": "2026-11-21T07:28:07.215944+00:00",
+  "classification": "Secondary exploratory attribution from approved proposal, added after primary results",
+  "factors": "Gold excess return, French US market excess return and IEF adjusted total return minus FrenchRF",
+  "limitation": "IEF history limits the long-sample attribution window. These unadjusted descriptive alpha tests do not alter forecasting, feature selection or the primary conclusions."
+}

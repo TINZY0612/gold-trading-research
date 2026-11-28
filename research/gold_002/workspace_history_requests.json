@@ -1,0 +1,6 @@
+[
+ {"output_name":"lbma_pm_daily", "universe":"XAUFIXPM=", "interval":"1D", "start":"1975-01-01", "end":"2026-11-20"},
+ {"output_name":"gld_daily", "universe":"GLD.P", "interval":"1D", "start":"2004-11-01", "end":"2026-11-20"},
+ {"output_name":"world_physical_discovery", "action":"search", "query":"gold", "filter":"startswith(DocumentTitle,'World,')", "top":100},
+ {"output_name":"world_official_discovery", "action":"search", "query":"official gold reserves", "top":100}
+]

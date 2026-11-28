@@ -1,0 +1,14 @@
+{
+  "verified_utc": "2026-11-22T06:18:23.826745+00:00",
+  "all_checks_passed": true,
+  "independent_library_regressions": 96,
+  "independent_phase_tests": 168,
+  "post_hoc_small_sample_phase_diagnostics_independently_reconciled": 168,
+  "forward_targets_reconciled": 1170,
+  "joint_signals_per_asset": 195,
+  "one_month_signals_full": 206,
+  "joint_intercept_excluded": true,
+  "all_holm_adjustments_reconciled": true,
+  "original_inputs_and_protocol_unchanged": true,
+  "multivariate_studentized_bootstrap_independently_unit_tested": true
+}

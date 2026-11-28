@@ -1,0 +1,207 @@
+{
+  "version": "GOLD002-1",
+  "frozen_utc": "2026-11-21T07:16:06.261265+00:00",
+  "prior_outcome_access": "GOLD001 historical strategy outcomes already examined. This is a dated retrospective extension, not an untouched historical holdout or preregistered discovery.",
+  "data_cutoff": "2026-09-30",
+  "common_five_family_last_target": "2025-10",
+  "families": [
+    "momentum",
+    "volatility",
+    "policy",
+    "reserves",
+    "inflation"
+  ],
+  "definitions": {
+    "momentum": "Average of 6 and 12 month cumulative gold returns minus corresponding compounded cash carry proxies. Proxy accrues the prior business day published 3-month Treasury constant maturity yield using ACT/365.25.",
+    "volatility": "Log annualized daily simple return EWMA standard deviation. com60, adjustFalse, biasFalse, min63, sqrt252.",
+    "policy": "Negative mean of 20 Treasury-session 2Y yield minus asof effective funds rate observations, divided by100. Observations at least one business day before the gold signal.",
+    "reserves": "12-month percentage change in IMF world aggregate physical official reserve gold. Reference month t-3. No forward filling beyond June2025.",
+    "inflation": "Six-month change in annual unadjusted CPI inflation from CUUR0000SA0. Latest computable value with publication date on or before signal date. Archive-derived publication dates1994 onward, conservative reference plus2months before1994. Missing October2025 is never interpolated."
+  },
+  "primary_return_inference": {
+    "sample": "spot_release_verified",
+    "signal_start": "1994-02-28",
+    "outcome": "Next calendar month simple USD gold return minus realized French RF. Economic simulation executes next close and therefore does not earn the unavailable signal-close fill.",
+    "standardization": "Predictor SD over initial120 complete training outcomes, fixed for reported coefficient units and equivalence. Forecast scaling is refit on each training set.",
+    "univariate": "OLS intercept and one family. Two-sided HAC6 asymptotic normal tests. Holm across5 primary family pvalues.",
+    "sensitivity_HAC": [
+      3,
+      12
+    ],
+    "significance": 0.05,
+    "equivalence": {
+      "families": [
+        "reserves",
+        "inflation"
+      ],
+      "monthly_effect_bounds": [
+        0.0005,
+        0.001,
+        0.002
+      ],
+      "primary_bound": 0.001,
+      "method": "Two one-sided normal tests using HAC6 SE. Holm across2 families separately for each disclosed bound. Unadjusted90percent intervals shown, adjusted decisions based on pvalues.",
+      "power": "Report smallest symmetric bound supported by adjusted equivalence and normal-approximation power at zero for declared margins. Not observed posthoc power."
+    },
+    "interpretation": "A predictive association is not causation. Failure to reject zero is not evidence of equivalence."
+  },
+  "samples": {
+    "spot_long": {
+      "signal_start": "1976-12-31",
+      "initial_training": 120,
+      "evaluation_first_target": "1987-01",
+      "role": "Long-history robustness with assumed pre1994 CPI publication dates"
+    },
+    "spot_release_verified": {
+      "signal_start": "1994-02-28",
+      "initial_training": 120,
+      "evaluation_first_target": "2004-03",
+      "role": "Primary return prediction sample with archived CPI publication dates, revised values"
+    },
+    "gld": {
+      "signal_start": "2004-12-31",
+      "initial_training": 120,
+      "evaluation_first_target": "2015-01",
+      "role": "Investable ETF validation, 2005 start denotes availability and warmup, not economic regime"
+    },
+    "recent_four_family": {
+      "last_target": "2026-09",
+      "role": "Secondary extension excluding unavailable reserve series. No imputed reserves."
+    }
+  },
+  "forecasts": {
+    "models": [
+      "historical_mean",
+      "equal_combination",
+      "joint_ols",
+      "ridge",
+      "training_selected"
+    ],
+    "individuals": 5,
+    "training": "Expanding, complete outcomes whose target_observed timestamp is on or before current signal. Min120. No shuffled validation.",
+    "ridge_grid": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "ridge_objective": "sum squared residual plus lambda times sum squared standardized slopes, unpenalized intercept",
+    "ridge_cv": "Initial60 complete outcomes, successive12-month validation blocks. Fit and standardize inside each fold, tune annually in current training set only. Ties favor larger penalty.",
+    "selected": "Univariate HAC6 pvalues Holm corrected inside training. Average selected univariate forecasts. Historical mean if none.",
+    "nested_test": "Clark-West one-sided adjusted MSPE for historical mean vs jointOLS only. Other comparisons paired centered circular12-month block bootstrap.",
+    "comparison_family": "Holm across four combined forecast models within primary sample. Secondary samples identified explicitly.",
+    "bootstrap_draws": 2000,
+    "seed": 20261121
+  },
+  "variance": {
+    "prediction": "Annual variance, EWMA squared vs expanding average historical monthly mean squared daily returns times252",
+    "target": "Following calendar month mean squared daily simple returns times252. Matched units.",
+    "losses": [
+      "MSE_variance",
+      "QLIKE"
+    ],
+    "qlike": "log(h)+realized/h, constants omitted"
+  },
+  "dependence": {
+    "correlations": [
+      "Pearson",
+      "Spearman",
+      "trailing60month"
+    ],
+    "other": [
+      "VIF",
+      "leave_one_family_out_refit_jointOLS"
+    ],
+    "role": "Secondary explanatory and incremental checks, no fullsample feature selection"
+  },
+  "regimes": {
+    "availability_is_not_a_regime": true,
+    "known_candidates": [
+      {
+        "first_new_target": "1983-01",
+        "reason": "Calendar boundary after the Great Inflation ended in1982",
+        "source": "https://www.federalreservehistory.org/essays/great-inflation"
+      },
+      {
+        "first_new_target": "2008-12",
+        "reason": "Transition to effective lower bound and unconventional monetary policy",
+        "source": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
+      },
+      {
+        "first_new_target": "2010-01",
+        "reason": "Official sector became a net buyer on annual basis from2010",
+        "source": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2023/central-banks"
+      },
+      {
+        "first_new_target": "2020-03",
+        "reason": "Pandemic emergency easing",
+        "source": "https://www.federalreserve.gov/fomc/fundsrate.htm"
+      },
+      {
+        "first_new_target": "2022-03",
+        "reason": "Start of2022 tightening cycle. Short subsequent sample, descriptive only if fewer than60 observations",
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20220316.htm"
+      }
+    ],
+    "minimum_segment_months": 60,
+    "known_tests": "Long common sample. HAC6 interactions for mean, log realized variance, and all joint predictive coefficients including intercept. Holm across all eligible date by specification tests.",
+    "unknown_estimation": "Global dynamic programming least squares for joint5-family regression and Gaussian mean/variance segmentation for gold returns. Up to4 breaks, min60months, BIC with break-location parameter count. Descriptive breakpoint estimation, no unadjusted Chow pvalue at a selected break.",
+    "unknown_break_test": "Maximum HAC6 joint coefficient Wald on quarterly grid, trim15percent and min60months. Dependent wild bootstrap under pooled null, exponential multiplier persistence12months, 999draws. Exploratory stability diagnostic, not a trading input.",
+    "prohibition": "Never choose a regime date from the largest Sharpe. Fullsample estimated breaks never enter historical forecast training or trigger a trading regime retrospectively."
+  },
+  "trading": {
+    "primary_risk_budget": 0.16,
+    "budgets": [
+      0.1,
+      0.15,
+      0.16,
+      0.2
+    ],
+    "cost_bps_per_dollar_traded": [
+      0,
+      5,
+      20
+    ],
+    "primary_cost": 5,
+    "positive_forecast": "min(1,budget/vol), otherwise0",
+    "negative_forecast_secondary": "Short min(.5,budget/vol). Borrow1percent, restrictedcash102percent earning0, freecashRF, financingRFplus2percent. Independent existing daily engine.",
+    "execution": "Monthly signal at final observed close, execute next available daily close. Holdings drift between rebalances. Entry and terminal liquidation costs included.",
+    "benchmarks": [
+      "bills",
+      "buy_hold",
+      "vol_only",
+      "fixed_initial_risk",
+      "momentum_vol",
+      "video_rule"
+    ],
+    "fixed_initial_risk": "min(1,.16 / annualized monthly gold return SD over initial120 training observations), fixed thereafter.",
+    "metrics": [
+      "CAGR",
+      "annual_vol",
+      "max_drawdown",
+      "monthly_ES5",
+      "Sharpe",
+      "Sortino",
+      "gold_benchmark_alpha_HAC6",
+      "certainty_equivalent"
+    ],
+    "certainty_equivalent": "12 times monthly mean excess return less gamma/2 times monthly excess return variance. gamma3 primary,1and5 sensitivity.",
+    "uncertainty": "Paired circular12-month bootstrap2000, fixed fitted historical return paths. Conditional on realized forecasts, does not account for research selection or re-estimation.",
+    "risk_budget_note": "16percent is a prespecified reference, not a volatility estimate or promised portfolio volatility. Original15percent retained for replication."
+  },
+  "publication": "Local review only. No GitHub publication before user reviews all files. Exclude credentials and raw licensed data.",
+  "audit_limitations": [
+    "No historical vintage archive for IMF reserves. A three-month reference lag does not remove revisions, backfilled reports or aggregation changes.",
+    "Current BLS unadjusted CPI values are used. Corrections such as January through August 2000 are not reconstructed as original vintages.",
+    "Pre-1994 CPI publication dates are assumed conservatively. Results including that interval are a long-history robustness exercise, not a fully point-in-time test.",
+    "Global reported reserve quantities are not purchases and do not measure unreported demand. IMF aggregate coverage differs from WGC estimates.",
+    "Cash hurdle uses prior published 3-month constant maturity yields accrued over calendar days. It is a cash carry proxy, not a Treasury total-return index.",
+    "Realized French RF is used for return accounting and excess-return targets, not to form the primary momentum signal.",
+    "Refinitiv BID is an indicative spot quote, not the denied LBMA PM benchmark or an executable historical fill.",
+    "GLD uses public adjusted prices for full inception coverage. Refinitiv GLD.P history begins in March 2005.",
+    "All history has been available to the researcher. Chronological forecast evaluation is retrospective.",
+    "The five-family common sample ends in 2025 because the reserve snapshot ends in June 2025. No forward-filled reserve values extend the study into 2026."
+  ],
+  "input_hashes_sha256": "5252a428781c25bd8fd3ff2c0ab7079ee40244a04a2d146cec34d8ed940be2dd"
+}

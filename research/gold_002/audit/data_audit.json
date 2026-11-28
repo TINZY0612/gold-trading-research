@@ -1,0 +1,123 @@
+{
+  "phase": "DATA AUDIT",
+  "completed_utc": "2026-11-21T07:16:04.168047+00:00",
+  "outcome": "Inputs assembled with explicit vintage limitations. No predictive hypothesis tests run by this script.",
+  "common_samples": {
+    "spot": {
+      "first_signal": "1976-12-31",
+      "last_signal": "2025-09-30",
+      "first_target": "1977-01",
+      "last_target": "2025-10",
+      "months": 586
+    },
+    "spot_public": {
+      "first_signal": "1976-12-31",
+      "last_signal": "2025-09-30",
+      "first_target": "1977-01",
+      "last_target": "2025-10",
+      "months": 586
+    },
+    "gld": {
+      "first_signal": "2004-12-31",
+      "last_signal": "2025-09-30",
+      "first_target": "2005-01",
+      "last_target": "2025-10",
+      "months": 250
+    }
+  },
+  "primary_gold": {
+    "source": "Refinitiv XAU= daily BID",
+    "first": "1975-01-02",
+    "last": "2026-11-20",
+    "rows": 13363,
+    "nonpositive": 0,
+    "largest_calendar_gap_days": 6
+  },
+  "crosschecks": {
+    "spot_monthly_return_correlation": 0.9897088475199531,
+    "spot_monthly_difference_std": 0.007682062286816316,
+    "gld_overlap": 5431,
+    "gld_fraction_equal": 0.8109003866691217,
+    "gld_workspace_start": "2005-03-01",
+    "gld_public_start": "2004-11-18"
+  },
+  "reserves": {
+    "series": "IMF/IFS/M.W0.RAFAGOLDV_OZT via DBnomics",
+    "units": "Millions fine troy ounces",
+    "tonnes_conversion": 31.1034768,
+    "last_reference": "2025-06",
+    "consecutive_months_from_1975": 606,
+    "snapshot_indexed_at": "2025-08-26",
+    "is_wgc_purchase_estimate": false
+  },
+  "cpi": {
+    "series": "CUUR0000SA0",
+    "first": "1970-01",
+    "last": "2026-10",
+    "missing_values": [
+      "2025-10"
+    ],
+    "verified_release_count": 393,
+    "pre1994_rule": "Reference month plus two months, first calendar day. Conservative assumed lag, not verified historical publication date."
+  },
+  "implemented_lag_checks": "PASS",
+  "inherited_audit": {
+    "as_of": "2026-11-21",
+    "cutoff": "2026-09-30",
+    "gold_start": "1968-04-01",
+    "gold_end": "2026-11-18",
+    "gold_observations": 14732,
+    "removed_weekend_quotes": 58,
+    "gold_max_calendar_gap_days": 7,
+    "gold_missing_values": 0,
+    "gold_duplicate_dates": 0,
+    "gold_history_source": "GoldPrice.com: publisher identifies LBMA fixes and Metals.dev continuation; not a uniform original benchmark series",
+    "historical_crosscheck_n": 13291,
+    "historical_crosscheck_fraction_identical": 0.9805883680686178,
+    "historical_crosscheck_abs_99pct": 0.00012232415902135862,
+    "historical_crosscheck_over_0_1pct": {
+      "1968-05-16": -0.023668639053254448
+    },
+    "treasury_source": "Federal Reserve H15 official daily CSV; independently identical to DBnomics mirror over shared observations",
+    "fed_funds_source": "Federal Reserve H15 via DBnomics; effective rate, not target midpoint",
+    "dgs2_start": "1976-06-01",
+    "dff_end": "2026-11-09",
+    "rf_end": "2026-09",
+    "rf_publisher_notes": [
+      "This file was created using the 202609 CRSP database.",
+      "The 1-month TBill rate data until 202405 are from Ibbotson Associates. Starting from 202406, the 1-month TBill rate is from ICE BofA US 1-Month Treasury Bill Index. ",
+      "The annual TBill return is compounded from the monthly T-bill rates from January to December. ",
+      "",
+      ",Mkt-RF,SMB,HML,RF",
+      "192607,   2.89,  -2.42,  -2.75,   0.22",
+      "192608,   2.64,  -1.44,   4.13,   0.25",
+      "192609,   0.38,  -1.36,   0.05,   0.23"
+    ],
+    "gld_start": "2004-11-18",
+    "gld_end": "2026-11-19",
+    "spot_gld_monthly_return_correlation": 0.975691388027242,
+    "spot_gld_monthly_tracking_difference_std": 0.0111097343570389,
+    "cash_daily_interpolation": "Realized one-month bill return is distributed geometrically across observed price sessions within the month; exactly reconciles to published RF. This is a return-accounting proxy, not an intramonth cash trading model.",
+    "limitations": [
+      "Hybrid spot source and source-close timing differences",
+      "Publisher public CSV required expired-TLS fallback; independent overlap audit performed",
+      "No point-in-time vintage archive of small historical data revisions",
+      "No original video source code or exact volatility window",
+      "No fabricated pre-June-1976 2Y signal",
+      "Spot baseline excludes custody and vehicle holding expense; GLD robustness embeds expenses",
+      "Uncapped and short diagnostic assume RF financing / rebate and no borrow spread"
+    ]
+  },
+  "limitations": [
+    "No historical vintage archive for IMF reserves. A three-month reference lag does not remove revisions, backfilled reports or aggregation changes.",
+    "Current BLS unadjusted CPI values are used. Corrections such as January through August 2000 are not reconstructed as original vintages.",
+    "Pre-1994 CPI publication dates are assumed conservatively. Results including that interval are a long-history robustness exercise, not a fully point-in-time test.",
+    "Global reported reserve quantities are not purchases and do not measure unreported demand. IMF aggregate coverage differs from WGC estimates.",
+    "Cash hurdle uses prior published 3-month constant maturity yields accrued over calendar days. It is a cash carry proxy, not a Treasury total-return index.",
+    "Realized French RF is used for return accounting and excess-return targets, not to form the primary momentum signal.",
+    "Refinitiv BID is an indicative spot quote, not the denied LBMA PM benchmark or an executable historical fill.",
+    "GLD uses public adjusted prices for full inception coverage. Refinitiv GLD.P history begins in March 2005.",
+    "All history has been available to the researcher. Chronological forecast evaluation is retrospective.",
+    "The five-family common sample ends in 2025 because the reserve snapshot ends in June 2025. No forward-filled reserve values extend the study into 2026."
+  ]
+}

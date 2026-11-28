@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-22T05:51:20.441741+00:00",
+  "classification": "Retrospective GVZ extension requested after historical-volatility outcomes were known. The narrow primary family does not adjust the full adaptive research history.",
+  "question": "Does options-implied volatility predict next three and six month cumulative gold returns above compounded cash?",
+  "primary_asset": "gld",
+  "primary_reason": "GVZ is constructed from GLD options. Spot is an explicitly secondary underlying proxy.",
+  "secondary_asset": "spot",
+  "primary_predictor": "Natural log of GVZ/100. GVZ is annualized 30-day options-implied volatility, not 90-day or180-day implied volatility.",
+  "signal_start": "2008-08",
+  "live_launch_date": "2008-08-01",
+  "last_outcome_month": "2025-10",
+  "horizons": [
+    3,
+    6
+  ],
+  "matching": "Identical monthly signal dates across the two horizons within each asset. All forward targets fully observed by October2025, retaining the existing paper outcome cutoff.",
+  "availability": "Use latest nonmissing GVZ date strictly before the gold signal date. Reject more than five calendar days of staleness. No same-day GVZ close and no prelaunch values.",
+  "historical_comparison": "EWMA(com60,adjustFalse,biasFalse,min63)*sqrt252 historical volatility from that asset daily returns, sampled asof the same earlier GVZ reference date. Natural log. Same eligible signal dates and targets.",
+  "scaling": "Initial120 eligible predictor observations within asset, fixed for interpretation. No forecast model fitted or traded.",
+  "primary_hypotheses": "Univariate logGVZ slope equals zero at each horizon, two-sided HAC12 normal tests. Holm across exactly2 requested hypotheses in primary GLD study. Same correction separately shown for secondary spot.",
+  "secondary_hypotheses": "Historical volatility univariate and GVZ slope conditional on historical volatility at3and6months. Holm across4 secondary hypotheses per asset. Do not report conditional historical-volatility coefficient as an independently tested discovery.",
+  "sensitivities": "HAC6 and HAC24, reported with the same family definitions. 4999 circular paired24-month blocks with reestimated HAC12 studentizers. Primary corrected across2 and secondary across4, separately within asset.",
+  "nonoverlap": "Every3rd or6th observation, all3and6phases shown for GVZ only. HAC3 and Holm across9 phase comparisons per asset. Small phase samples and persistence remain limitations.",
+  "source": "Official FRED GVZCLS HTML table archive. First1000 visible rows plus complementary embedded remaining observations. No mirror used and no independent provider crosscheck claimed. Normal TLS verification retained.",
+  "source_files_sha256": {
+    "gvz_fred_table.html": "d4334fb1bdc9605e7b26df35f5bd6f8f4165813b989f0ca86e35ed508fbbb1a1",
+    "gvz_normalized.csv": "40322059cfe74709c4e138ba452dd33d0118d22bb0cbecc58f0cf9913e32b5e0",
+    "download_manifest.json": "e3833d86fa0be70c75fcde9856b8e1ca11e7da89f9a3b9913150131ea36d076e",
+    "parsing_receipt.json": "404579a33ac612c9b4dc16ee8938649695c6af07f0c1bd1d5e99a5c7b22029ca"
+  },
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "no_trading_claim": "This tests return predictability of the implied-volatility factor. It does not replace the original portfolio sizing estimator or establish a profitable options trade.",
+  "references": [
+    "https://fred.stlouisfed.org/series/GVZCLS/",
+    "https://www.sec.gov/files/rules/sro/cboe/2010/34-61859.pdf",
+    "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf"
+  ],
+  "data_audit_amendment_utc": "2026-11-22T05:54:21.694975+00:00",
+  "data_audit_amendment": "The initial data-continuity assertion stopped before regressions. Corrected import of left-padded sub-10 and missing values in the same archived official HTML. No statistical choices changed and no association results were produced before the repair."
+}

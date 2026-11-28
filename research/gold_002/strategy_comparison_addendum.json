@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-22T07:18:23.865853+00:00",
+  "classification": "Retrospective presentation extension after all version2.5 results were known. Adds trading records for existing individual chronological forecasts and complete original rule components. No new return model fitting or parameter optimisation.",
+  "samples": [
+    "spot_release_verified",
+    "gld",
+    "spot_long"
+  ],
+  "risk_budget": 0.16,
+  "cost_bps": 5,
+  "individual_factors": [
+    "momentum",
+    "volatility",
+    "policy",
+    "reserves",
+    "inflation"
+  ],
+  "forecast_mapping": "Use existing saved individual and combined one-month chronological forecast. Positive forecast holds min(1,0.16/historical EWMA vol), otherwise cash. Original forecasts and weights are not refitted or tuned.",
+  "rule_mapping": "Use original monthly feature M and F on original forecast evaluation dates. Momentum M, policy F, momentum policy (M+F)/2, volatility min(1,budget/vol), and each directional rule with inverse historical volatility sizing, capped at1.",
+  "execution": "Existing independently audited simulator, next observed close, drifting weights between rebalances, cash accrual and five basis point cost per dollar traded, terminal liquidation. No leverage.",
+  "ranking": "Descriptive historical Sharpe ranking in original primary spot window only, among prelisted candidates and buy and hold, excluding cash whose excess Sharpe is undefined. Tie break CAGR then identifier. Report GLD and long history rankings separately. A selected winner is not a prospective discovery.",
+  "inference": "Paired twelve month block bootstrap intervals from realised paths,2000 draws. Nominal intervals condition on fitted paths and do not correct the research selection history.",
+  "charts": "Every candidate shown against buy and hold and cash on cumulative net wealth plots, for each of the three samples, in readable small panels. Include daily drawdown comparison and subperiod summaries.",
+  "original_protocol_sha256": "01a3a751706f46e70a571cb5312fca365df6fd13356be43fde9f089443125ab9",
+  "input_hashes": {
+    "analysis/forecasts_spot_release_verified.csv": "26d24e8ea37cb000cc5142638dddf1d89224203c3f7ca998ebbc59745b0e51b6",
+    "analysis/forecasts_gld.csv": "1c6e972d01fc3d31df837be64ed1759d4d0b6b24a43c8b97579af4d967acfa24",
+    "analysis/forecasts_spot_long.csv": "2a7514f801587b55ece9b560d528b7d99f926bcb34f268a2c22bd6ac3b8bb1f2",
+    "audit/features_spot.csv": "32e8aaf54544a60fe8fbbb5c82028bcd66f95fdb8b5cc86a1ca2de4490a811b1",
+    "audit/features_gld.csv": "e81159594ce3b4abdd6bcbfdb987667af1f1fea3f7b76c970d2f43f4f9a1b3e8",
+    "subperiod_addendum.json": "67c84af4bd6cdd1a050c06b5600ee2d44a0e4f3ddded003868255e2fbfcbd46f"
+  }
+}
